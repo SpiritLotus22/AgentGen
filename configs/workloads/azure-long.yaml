@@ -1,0 +1,16 @@
+name: synthetic-long-context
+sources: [data/processed/quickstart-azure]
+requests: 100
+selection: {seed: 20261216, time_limit_s: 20}
+input_length: {mean: 55000, p90: 160000, p99: 380000}
+output_length: {mean: 555}
+joint:
+  isl_osl_correlation: {target: -0.30, absolute_tolerance: 0.03}
+execution: {profiles: [length_open_loop], context_limit: 512000}
+recipes:
+  - []
+  - - method: length_map
+      side: input
+      quantum: 100
+      knots: [[0, 10000], [1300, 30000], [1378, 160000], [2200, 200000], [4096, 380000], [5000, 430000]]
+    - {method: length_shift, output_delta: 305}

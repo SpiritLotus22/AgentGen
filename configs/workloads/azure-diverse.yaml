@@ -1,0 +1,14 @@
+base:
+  name: independent-source-sets
+  sources: [data/processed/quickstart-azure]
+  requests: 100
+  selection: {seed: 20261216, time_limit_s: 8}
+  preserve:
+    mode: joint
+    input_edges: [0, 1001, 5000]
+    output_edges: [0, 251, 1100]
+    absolute_tolerance: 0.005
+  arrival: {process: poisson, rate: 2, seed: 20261216}
+replicates: 3
+selection_mode: disjoint
+maximize: pearson

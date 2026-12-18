@@ -1,0 +1,8 @@
+{
+  "service_us": 20000,
+  "arms": [
+    {"name": "immediate", "missing_think_us": 0},
+    {"name": "pause", "missing_think_us": 1000000},
+    {"name": "long", "missing_think_us": 10000000}
+  ]
+}

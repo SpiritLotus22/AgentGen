@@ -1,0 +1,15 @@
+# Compare two prefix-control schedules for the same independent real Token Trace.
+prefix_tokens: 256
+page_size: 16
+window_us: 1000000
+intentional:
+  - paired.position
+  - reuse_distance.p95
+  - prefix.peak_tokens
+preserve:
+  paired.input_tokens: 0
+  paired.output_length: 0
+  arrival.slots: 0
+  interarrival_us.ks: 0
+  joint.tv: 0
+  prefix.reuse_ratio: 0

@@ -1,0 +1,10 @@
+name: intact-agent
+sources: [data/processed/agent-causal]
+sessions: 6
+selection: {seed: 20261216, min_unique: 6}
+session:
+  mean_requests: {target: 10, absolute_tolerance: 2}
+arrival: {process: poisson, driver: session, seed: 20261216}
+refine:
+  budget: 512
+  metrics: [input_length.ks, output_length.ks, joint.spearman, input_length.p95, output_length.p95]

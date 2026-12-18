@@ -1,0 +1,2741 @@
+{
+  "repo": "HarvardMadSys/freeinference_agentic_trace",
+  "revision": "2b795dbf5eac490a7c081906fdce6cc7a184b7ef",
+  "info": {
+    "id": 1405271133,
+    "node_id": "R_kgDOU8K8XQ",
+    "name": "freeinference_agentic_trace",
+    "full_name": "HarvardMadSys/freeinference_agentic_trace",
+    "private": false,
+    "owner": {
+      "login": "HarvardMadSys",
+      "id": 206458167,
+      "node_id": "O_kgDODE5NNw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206458167?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/HarvardMadSys",
+      "html_url": "https://github.com/HarvardMadSys",
+      "followers_url": "https://api.github.com/users/HarvardMadSys/followers",
+      "following_url": "https://api.github.com/users/HarvardMadSys/following{/other_user}",
+      "gists_url": "https://api.github.com/users/HarvardMadSys/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/HarvardMadSys/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/HarvardMadSys/subscriptions",
+      "organizations_url": "https://api.github.com/users/HarvardMadSys/orgs",
+      "repos_url": "https://api.github.com/users/HarvardMadSys/repos",
+      "events_url": "https://api.github.com/users/HarvardMadSys/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/HarvardMadSys/received_events",
+      "type": "Organization",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "html_url": "https://github.com/HarvardMadSys/freeinference_agentic_trace",
+    "description": "Agent serving trace from https://freeinference.org",
+    "fork": false,
+    "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace",
+    "forks_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/forks",
+    "keys_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/teams",
+    "hooks_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/hooks",
+    "issue_events_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/issues/events{/number}",
+    "events_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/events",
+    "assignees_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/assignees{/user}",
+    "branches_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/branches{/branch}",
+    "tags_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/tags",
+    "blobs_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/tags{/sha}",
+    "git_refs_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/refs{/sha}",
+    "trees_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees{/sha}",
+    "statuses_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/statuses/{sha}",
+    "languages_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/languages",
+    "stargazers_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/stargazers",
+    "contributors_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/contributors",
+    "subscribers_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/subscribers",
+    "subscription_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/subscription",
+    "commits_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/commits{/sha}",
+    "git_commits_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/commits{/sha}",
+    "comments_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/comments{/number}",
+    "issue_comment_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/issues/comments{/number}",
+    "contents_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/contents/{+path}",
+    "compare_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/compare/{base}...{head}",
+    "merges_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/merges",
+    "archive_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/{archive_format}{/ref}",
+    "downloads_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/downloads",
+    "issues_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/issues{/number}",
+    "pulls_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/pulls{/number}",
+    "milestones_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/milestones{/number}",
+    "notifications_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/notifications{?since,all,participating}",
+    "labels_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/labels{/name}",
+    "releases_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/releases{/id}",
+    "deployments_url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/deployments",
+    "created_at": "2026-10-05T06:41:25Z",
+    "updated_at": "2026-11-28T14:09:18Z",
+    "pushed_at": "2026-11-05T03:27:51Z",
+    "git_url": "git://github.com/HarvardMadSys/freeinference_agentic_trace.git",
+    "ssh_url": "git@github.com:HarvardMadSys/freeinference_agentic_trace.git",
+    "clone_url": "https://github.com/HarvardMadSys/freeinference_agentic_trace.git",
+    "svn_url": "https://github.com/HarvardMadSys/freeinference_agentic_trace",
+    "homepage": "https://agent-traces.freeinference.org/",
+    "size": 6957,
+    "stargazers_count": 21,
+    "watchers_count": 21,
+    "language": "Python",
+    "has_issues": true,
+    "has_projects": true,
+    "has_downloads": false,
+    "has_wiki": false,
+    "has_pages": false,
+    "has_discussions": false,
+    "forks_count": 1,
+    "mirror_url": null,
+    "archived": false,
+    "disabled": false,
+    "open_issues_count": 0,
+    "license": null,
+    "allow_forking": true,
+    "is_template": false,
+    "web_commit_signoff_required": false,
+    "has_pull_requests": true,
+    "pull_request_creation_policy": "all",
+    "topics": [
+      "agent-traces",
+      "agentic",
+      "agentic-systems",
+      "agents",
+      "llm",
+      "llm-workload",
+      "workloads"
+    ],
+    "visibility": "public",
+    "forks": 1,
+    "open_issues": 0,
+    "watchers": 21,
+    "default_branch": "main",
+    "temp_clone_token": null,
+    "custom_properties": {},
+    "organization": {
+      "login": "HarvardMadSys",
+      "id": 206458167,
+      "node_id": "O_kgDODE5NNw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206458167?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/HarvardMadSys",
+      "html_url": "https://github.com/HarvardMadSys",
+      "followers_url": "https://api.github.com/users/HarvardMadSys/followers",
+      "following_url": "https://api.github.com/users/HarvardMadSys/following{/other_user}",
+      "gists_url": "https://api.github.com/users/HarvardMadSys/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/HarvardMadSys/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/HarvardMadSys/subscriptions",
+      "organizations_url": "https://api.github.com/users/HarvardMadSys/orgs",
+      "repos_url": "https://api.github.com/users/HarvardMadSys/repos",
+      "events_url": "https://api.github.com/users/HarvardMadSys/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/HarvardMadSys/received_events",
+      "type": "Organization",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "network_count": 1,
+    "subscribers_count": 0
+  },
+  "tree": {
+    "sha": "2b795dbf5eac490a7c081906fdce6cc7a184b7ef",
+    "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/2b795dbf5eac490a7c081906fdce6cc7a184b7ef",
+    "tree": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a152f7715df1b2e03fe75ff28b409bd9fded1c40",
+        "size": 588,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a152f7715df1b2e03fe75ff28b409bd9fded1c40"
+      },
+      {
+        "path": "Makefile",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ee428245537bad2364ca8c380490dca2a27b28ba",
+        "size": 1298,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/ee428245537bad2364ca8c380490dca2a27b28ba"
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "543e8b74f5f1ac6c203d88b0a3218a1a250e2456",
+        "size": 7311,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/543e8b74f5f1ac6c203d88b0a3218a1a250e2456"
+      },
+      {
+        "path": "data",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ff5e8c0fc8994b26313c1f850664e02a4ff63c18",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/ff5e8c0fc8994b26313c1f850664e02a4ff63c18"
+      },
+      {
+        "path": "data/v1",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "366a993f33e408b1a1d929d29eb7aedbdad848b7",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/366a993f33e408b1a1d929d29eb7aedbdad848b7"
+      },
+      {
+        "path": "data/v1/release",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+      },
+      {
+        "path": "data/v1/release/.gitkeep",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "data/v1/simulation",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "111d69869b9db955d96df027d556fa15a10dd717",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/111d69869b9db955d96df027d556fa15a10dd717"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-17_2026-05-23",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "bf8fd8250d26ee5a633aeb284f4d754d7bd32cd1",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/bf8fd8250d26ee5a633aeb284f4d754d7bd32cd1"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-17_2026-05-23/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8a7b911ede91abe84ae63597ac40a551f8be858c",
+        "size": 8215,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/8a7b911ede91abe84ae63597ac40a551f8be858c"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-17_2026-05-23/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0a1c252caa654c2c32e22a82a17c1aed3946d705",
+        "size": 41554,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0a1c252caa654c2c32e22a82a17c1aed3946d705"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-17_2026-05-23/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "925a0a7a15ce00ab585eca11a2ec4feea163690a",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/925a0a7a15ce00ab585eca11a2ec4feea163690a"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-17_2026-05-23/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0acf0e4c7994f2d0c8ecb3dfd2be8ae2acb59b71",
+        "size": 6312,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0acf0e4c7994f2d0c8ecb3dfd2be8ae2acb59b71"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-17_2026-05-23/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6ab7a75d978296bb8a832e732f1809125d193227",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6ab7a75d978296bb8a832e732f1809125d193227"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-24_2026-05-30",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3cd7f123117d8026432a3b9cd546f7ab501fd929",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/3cd7f123117d8026432a3b9cd546f7ab501fd929"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-24_2026-05-30/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d2d42d4ce00999fa41df6b5899a262ec324156a7",
+        "size": 8193,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d2d42d4ce00999fa41df6b5899a262ec324156a7"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-24_2026-05-30/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "621d46ff2649e43771ec22e16463d7abda2b6f0d",
+        "size": 36477,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/621d46ff2649e43771ec22e16463d7abda2b6f0d"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-24_2026-05-30/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0b97c03a9bb7b17993fd699ef73c3e5dcb472d19",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0b97c03a9bb7b17993fd699ef73c3e5dcb472d19"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-24_2026-05-30/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "daade31ee954d24692a62cc106151da4de2c9b83",
+        "size": 6327,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/daade31ee954d24692a62cc106151da4de2c9b83"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-24_2026-05-30/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dab87408d742a25632a3388e9b86a69dbec921e6",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dab87408d742a25632a3388e9b86a69dbec921e6"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-31_2026-06-06",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9e542b09d6154fa875c48316d76161f218527441",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/9e542b09d6154fa875c48316d76161f218527441"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-31_2026-06-06/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a62d014f1f6d6934204d61dc78389e85174a331e",
+        "size": 8196,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a62d014f1f6d6934204d61dc78389e85174a331e"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-31_2026-06-06/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "40e4ff924d4a6f5e7f209824465e73fa6114ecfc",
+        "size": 26825,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/40e4ff924d4a6f5e7f209824465e73fa6114ecfc"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-31_2026-06-06/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "26d0d7e59019c2c927817638ad3894ac0a9d3d2a",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/26d0d7e59019c2c927817638ad3894ac0a9d3d2a"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-31_2026-06-06/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c16e976d83308a366a5cbe76e7d4b1c8f1e3e08d",
+        "size": 6819,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c16e976d83308a366a5cbe76e7d4b1c8f1e3e08d"
+      },
+      {
+        "path": "data/v1/simulation/2026-05-31_2026-06-06/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc54e99ca544537ed5d7ca8d3f6a9b3034c3cc4d",
+        "size": 3651,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fc54e99ca544537ed5d7ca8d3f6a9b3034c3cc4d"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-07_2026-06-13",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "90480343941eee08d14719812ad429e8d02f5c92",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/90480343941eee08d14719812ad429e8d02f5c92"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-07_2026-06-13/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9e64a402b4ba23785fe504fc94e836e842c884a3",
+        "size": 8193,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9e64a402b4ba23785fe504fc94e836e842c884a3"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-07_2026-06-13/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fb25ce728e8ac07b2e22ffd15b95e9157d2366a2",
+        "size": 24228,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fb25ce728e8ac07b2e22ffd15b95e9157d2366a2"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-07_2026-06-13/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d53db028f8a9ed7d4a2c40954e316dc318b5d0d",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7d53db028f8a9ed7d4a2c40954e316dc318b5d0d"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-07_2026-06-13/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7cb59c44c869927b79af6f86e88265cf25ca538e",
+        "size": 6270,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7cb59c44c869927b79af6f86e88265cf25ca538e"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-07_2026-06-13/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "972ff42a3a8d4a9bccc8ea252d839044ab52cfb6",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/972ff42a3a8d4a9bccc8ea252d839044ab52cfb6"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-14_2026-06-20",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "70371c550cedabfe321a9584b232d08914c357ab",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/70371c550cedabfe321a9584b232d08914c357ab"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-14_2026-06-20/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c092046f69fc978a2db81737b80359fa95d577f4",
+        "size": 8193,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c092046f69fc978a2db81737b80359fa95d577f4"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-14_2026-06-20/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "98cfcbf81b93256e23064f20bfd1b22c12bda0ab",
+        "size": 94845,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/98cfcbf81b93256e23064f20bfd1b22c12bda0ab"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-14_2026-06-20/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6fb262cccea348f8f23b86e0087825f31b505a19",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6fb262cccea348f8f23b86e0087825f31b505a19"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-14_2026-06-20/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "79098f4437dad414181c880333b686720fbc26ee",
+        "size": 7015,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/79098f4437dad414181c880333b686720fbc26ee"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-14_2026-06-20/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ee3fb91d913870744ff7d5aea8c17bab8da7f90b",
+        "size": 3651,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/ee3fb91d913870744ff7d5aea8c17bab8da7f90b"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-21_2026-06-27",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "acf1ad0423825fe73a1bafebaa9c49dc319ca70f",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/acf1ad0423825fe73a1bafebaa9c49dc319ca70f"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-21_2026-06-27/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "85e5622afff5896d51f7ab7f65277864aaa9c550",
+        "size": 8225,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/85e5622afff5896d51f7ab7f65277864aaa9c550"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-21_2026-06-27/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d6144084f6b7507dea5fbaf2cd366f731e33b7f7",
+        "size": 141599,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d6144084f6b7507dea5fbaf2cd366f731e33b7f7"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-21_2026-06-27/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0fd7ee32bd00d746aaa8120ff13700e7e36e3332",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0fd7ee32bd00d746aaa8120ff13700e7e36e3332"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-21_2026-06-27/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5a6893cb9b5dce74eedc5f265a3765b814421d61",
+        "size": 7196,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5a6893cb9b5dce74eedc5f265a3765b814421d61"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-21_2026-06-27/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f684d2451a990bb760718793d525cbdf49ead59d",
+        "size": 3651,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f684d2451a990bb760718793d525cbdf49ead59d"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-28_2026-07-04",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "730b1b67f6d44ef90068cfc22482bc2ef5f84b12",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/730b1b67f6d44ef90068cfc22482bc2ef5f84b12"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-28_2026-07-04/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5859323b40358a5604760ccaa1da4369dc7d8839",
+        "size": 8230,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5859323b40358a5604760ccaa1da4369dc7d8839"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-28_2026-07-04/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "17444a02a900e9ee18719809f66cf767b8e22116",
+        "size": 118299,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/17444a02a900e9ee18719809f66cf767b8e22116"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-28_2026-07-04/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2a87fccff00b53514692ef8c77446440ca528003",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2a87fccff00b53514692ef8c77446440ca528003"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-28_2026-07-04/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "220eb1f4079d4256c4268c1a4e071912dd83ab3c",
+        "size": 6395,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/220eb1f4079d4256c4268c1a4e071912dd83ab3c"
+      },
+      {
+        "path": "data/v1/simulation/2026-06-28_2026-07-04/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0a3bc6a0b28ac195d963ca7472fbeb47d22cf2d9",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0a3bc6a0b28ac195d963ca7472fbeb47d22cf2d9"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-05_2026-07-11",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9017b356daa016fc5796e59a2f947e0dec5d5b4c",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/9017b356daa016fc5796e59a2f947e0dec5d5b4c"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-05_2026-07-11/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0c13a0557f06419bd34962656b9bdf03088c470b",
+        "size": 8240,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0c13a0557f06419bd34962656b9bdf03088c470b"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-05_2026-07-11/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "af9ceedb2d453653b295dbd043e0d4682816fa3a",
+        "size": 173014,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/af9ceedb2d453653b295dbd043e0d4682816fa3a"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-05_2026-07-11/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "41a751b8d209cb48a16f2fae1949b8de0494b3fa",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/41a751b8d209cb48a16f2fae1949b8de0494b3fa"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-05_2026-07-11/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f899776aa60c96672052d9033cf99e45a9e97398",
+        "size": 7172,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f899776aa60c96672052d9033cf99e45a9e97398"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-05_2026-07-11/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ce436c95b297754e0de43319ae63ae9cd77860fb",
+        "size": 3651,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/ce436c95b297754e0de43319ae63ae9cd77860fb"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-12_2026-07-18",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ae21b7f308cb67d3cd6bd584113812d3252bcd09",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/ae21b7f308cb67d3cd6bd584113812d3252bcd09"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-12_2026-07-18/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c70010e5593e8fe09485fd8816a923cbeaffc3ec",
+        "size": 8237,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c70010e5593e8fe09485fd8816a923cbeaffc3ec"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-12_2026-07-18/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b524becbb90ee5a5259c2c62d371e282ddf7aa87",
+        "size": 180676,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b524becbb90ee5a5259c2c62d371e282ddf7aa87"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-12_2026-07-18/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e432e043c8a3d94a4600c903196c354b1602bbc5",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e432e043c8a3d94a4600c903196c354b1602bbc5"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-12_2026-07-18/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a7cfbc6b02bb899c463e6c181c1daf34826ca485",
+        "size": 6339,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a7cfbc6b02bb899c463e6c181c1daf34826ca485"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-12_2026-07-18/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "897279c1f0866dbba2a3c237afdb3e729c313433",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/897279c1f0866dbba2a3c237afdb3e729c313433"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-19_2026-07-25",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b5451c10062948571c95760a10dec7345903fe52",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/b5451c10062948571c95760a10dec7345903fe52"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-19_2026-07-25/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f4d78b3d45e03fbc7c85820a3b60058dbc70ca26",
+        "size": 8264,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f4d78b3d45e03fbc7c85820a3b60058dbc70ca26"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-19_2026-07-25/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "19382c9342ec0aa769e0b73f08b245c384440880",
+        "size": 203240,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/19382c9342ec0aa769e0b73f08b245c384440880"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-19_2026-07-25/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "768cc5f26b1cbcf3579d28cd33492f53c2330ca5",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/768cc5f26b1cbcf3579d28cd33492f53c2330ca5"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-19_2026-07-25/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2094b8cad48bd73b16b493288db6fc957ff65dc5",
+        "size": 6386,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2094b8cad48bd73b16b493288db6fc957ff65dc5"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-19_2026-07-25/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dfda96544a233506bd5d63f24dfb83b861222e58",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dfda96544a233506bd5d63f24dfb83b861222e58"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-26_2026-08-01",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1b519285ade6f6ccac4b73a32ae80f125280cb08",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/1b519285ade6f6ccac4b73a32ae80f125280cb08"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-26_2026-08-01/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cef86e0fc99e543a9fa80edf5c72f4dd67532cbd",
+        "size": 8237,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/cef86e0fc99e543a9fa80edf5c72f4dd67532cbd"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-26_2026-08-01/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "582325495fcd110cef700ae95860673ef86b6417",
+        "size": 202886,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/582325495fcd110cef700ae95860673ef86b6417"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-26_2026-08-01/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "29a534e64d74212da91dc2194853658b2d40e775",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/29a534e64d74212da91dc2194853658b2d40e775"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-26_2026-08-01/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3488ead81f27ded1a391ad0bbe7108c9bd40e552",
+        "size": 6406,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3488ead81f27ded1a391ad0bbe7108c9bd40e552"
+      },
+      {
+        "path": "data/v1/simulation/2026-07-26_2026-08-01/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b556675b27fdd2f468b0eac55066528a54a9fd65",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b556675b27fdd2f468b0eac55066528a54a9fd65"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-02_2026-08-08",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "29b6a4e9afde68c26afc2c6b021f0f02680f10e0",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/29b6a4e9afde68c26afc2c6b021f0f02680f10e0"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-02_2026-08-08/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c6604dc22cf7e878038f0db2398bf4384f46ebc6",
+        "size": 8245,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c6604dc22cf7e878038f0db2398bf4384f46ebc6"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-02_2026-08-08/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f1ca09b56e1dd8b6332d4fc0b539b3a81bc7e337",
+        "size": 191891,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f1ca09b56e1dd8b6332d4fc0b539b3a81bc7e337"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-02_2026-08-08/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5ed5e21cf3c432f77d43c547ced81be5d376af6e",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5ed5e21cf3c432f77d43c547ced81be5d376af6e"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-02_2026-08-08/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a128573f0caeacc9c1026ffe00cac32c2e5a33ea",
+        "size": 6419,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a128573f0caeacc9c1026ffe00cac32c2e5a33ea"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-02_2026-08-08/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fb84eb88bd84e43672d6db27975a6302a006808e",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fb84eb88bd84e43672d6db27975a6302a006808e"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-09_2026-08-15",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1b45739fb1ddb10c61453b57bfa4ef7f8962d564",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/1b45739fb1ddb10c61453b57bfa4ef7f8962d564"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-09_2026-08-15/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75bc151baa72245e5ce3baa0fe60c61806ac3656",
+        "size": 8264,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/75bc151baa72245e5ce3baa0fe60c61806ac3656"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-09_2026-08-15/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a0febba76d5668057db01d835bc1782b7dd235ae",
+        "size": 434822,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a0febba76d5668057db01d835bc1782b7dd235ae"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-09_2026-08-15/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fd28061487bd5a199fb2d9aebd26fd711fe20dd1",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fd28061487bd5a199fb2d9aebd26fd711fe20dd1"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-09_2026-08-15/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "02165bcc754fe1841b1c86a44954b76f68c2823f",
+        "size": 6403,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/02165bcc754fe1841b1c86a44954b76f68c2823f"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-09_2026-08-15/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "35e72ff5d20fa70de8b4116c6177e48fe6297cbf",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/35e72ff5d20fa70de8b4116c6177e48fe6297cbf"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-16_2026-08-22",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e289aa7dda945e04d33e55a758679ee4f2c3f5e6",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/e289aa7dda945e04d33e55a758679ee4f2c3f5e6"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-16_2026-08-22/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d515d320d10d6f792ae7d6ea2a00a9825bf639ff",
+        "size": 8296,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d515d320d10d6f792ae7d6ea2a00a9825bf639ff"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-16_2026-08-22/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4da7a7b39739cc407bb7bf8de92954971bc46428",
+        "size": 339576,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/4da7a7b39739cc407bb7bf8de92954971bc46428"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-16_2026-08-22/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b5a3674bea738a50b286ee28ced2e7f7498c41e7",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b5a3674bea738a50b286ee28ced2e7f7498c41e7"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-16_2026-08-22/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b82c6272d8bc1a43db5eb0f0c3809b17f5c64137",
+        "size": 6434,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b82c6272d8bc1a43db5eb0f0c3809b17f5c64137"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-16_2026-08-22/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75c5787eef069cfe5b23c5c93a8618002ad2b91a",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/75c5787eef069cfe5b23c5c93a8618002ad2b91a"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-23_2026-08-29",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3d9d682c53684810c0725fb5ed33d7f5882827a1",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/3d9d682c53684810c0725fb5ed33d7f5882827a1"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-23_2026-08-29/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2db10c439a12b2fa7ebd0dbef6e3c2b57c367f85",
+        "size": 8267,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2db10c439a12b2fa7ebd0dbef6e3c2b57c367f85"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-23_2026-08-29/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "222594d5884399f5d2650159561ee81a7e89209f",
+        "size": 391805,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/222594d5884399f5d2650159561ee81a7e89209f"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-23_2026-08-29/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dff957f20861e34bd6db99d35e6b44ab1e1aa72d",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dff957f20861e34bd6db99d35e6b44ab1e1aa72d"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-23_2026-08-29/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "02ae484ce472780d164a6b41f58fedeb113880cd",
+        "size": 6973,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/02ae484ce472780d164a6b41f58fedeb113880cd"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-23_2026-08-29/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d85eba7afb9845065d63a1ee4ce070e656431ab4",
+        "size": 3651,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d85eba7afb9845065d63a1ee4ce070e656431ab4"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-30_2026-09-05",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f8fc1eee8cd07182a9aec03e6d47dcfa1b22e9b4",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/f8fc1eee8cd07182a9aec03e6d47dcfa1b22e9b4"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-30_2026-09-05/cheaper_reads.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3af35c084ce8cbdf7ce1e2a9996bc658231d3409",
+        "size": 8267,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3af35c084ce8cbdf7ce1e2a9996bc658231d3409"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-30_2026-09-05/request_misses.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "00c72556c4b0c8eaa02f419fce20fd2e3187cc0b",
+        "size": 517683,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/00c72556c4b0c8eaa02f419fce20fd2e3187cc0b"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-30_2026-09-05/sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b985d992602715cb79f7b6f95eb45b62530cea8d",
+        "size": 479,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b985d992602715cb79f7b6f95eb45b62530cea8d"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-30_2026-09-05/tallies.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "441a99e77d524bc23a0a1fdf6f85e1a2f0b97d2f",
+        "size": 6429,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/441a99e77d524bc23a0a1fdf6f85e1a2f0b97d2f"
+      },
+      {
+        "path": "data/v1/simulation/2026-08-30_2026-09-05/totals.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6fdf7861d3ed9cb8f50f10adb4d184383316bf18",
+        "size": 3602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6fdf7861d3ed9cb8f50f10adb4d184383316bf18"
+      },
+      {
+        "path": "export",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "965da3ed1c08ea467ddfce902269ba48bb091b25",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/965da3ed1c08ea467ddfce902269ba48bb091b25"
+      },
+      {
+        "path": "export/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9444795cc888497a12219dda21b9d71c7154e36d",
+        "size": 102,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9444795cc888497a12219dda21b9d71c7154e36d"
+      },
+      {
+        "path": "export/__main__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5539b3292a2b5673dab46bd0f6d972fda09c8c92",
+        "size": 10466,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5539b3292a2b5673dab46bd0f6d972fda09c8c92"
+      },
+      {
+        "path": "export/build_steps.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c324fe0e8cc7f4e5b3d210230bda50db9cee1ba3",
+        "size": 8058,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c324fe0e8cc7f4e5b3d210230bda50db9cee1ba3"
+      },
+      {
+        "path": "export/configs",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8b1b4e7c564b7251b5dba9f9819534428046a8c2",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/8b1b4e7c564b7251b5dba9f9819534428046a8c2"
+      },
+      {
+        "path": "export/configs/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d23ef3c96c671c516807fab46e9a67ef26af782",
+        "size": 2484,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7d23ef3c96c671c516807fab46e9a67ef26af782"
+      },
+      {
+        "path": "export/configs/compaction_notes.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cbbd47088bdd28f8c16deb64ce767990539c6696",
+        "size": 862,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/cbbd47088bdd28f8c16deb64ce767990539c6696"
+      },
+      {
+        "path": "export/configs/exclusions.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c41e98cf1a0ea79f48d74dc2736e155db39ce4d9",
+        "size": 557,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c41e98cf1a0ea79f48d74dc2736e155db39ce4d9"
+      },
+      {
+        "path": "export/configs/harnesses.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5a4a4061d44f0e68bf4ceebdafb722f3dc05be1d",
+        "size": 2750,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5a4a4061d44f0e68bf4ceebdafb722f3dc05be1d"
+      },
+      {
+        "path": "export/configs/outcome_rules.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0cddaf4174918e8a22523f4e6b501f87fee8666f",
+        "size": 959,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0cddaf4174918e8a22523f4e6b501f87fee8666f"
+      },
+      {
+        "path": "export/configs/public_tool_words.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2357520198a188b95522a1fd043c30796d4ff6c2",
+        "size": 116322,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2357520198a188b95522a1fd043c30796d4ff6c2"
+      },
+      {
+        "path": "export/configs/tool_categories.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5af14315e2138a17f5b83a3cb86abc204ab0e348",
+        "size": 5355,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5af14315e2138a17f5b83a3cb86abc204ab0e348"
+      },
+      {
+        "path": "export/configs/tool_names.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c29502c8f8822b10e3042647ac5c3f8b1d3ea63f",
+        "size": 3156,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c29502c8f8822b10e3042647ac5c3f8b1d3ea63f"
+      },
+      {
+        "path": "export/log_records",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "1da861b70657adc97319b8adbc9a42591ecb89bc",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/1da861b70657adc97319b8adbc9a42591ecb89bc"
+      },
+      {
+        "path": "export/log_records/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7e6b7ddf79502bb6a81c338ac348d292bf27ef6d",
+        "size": 68,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7e6b7ddf79502bb6a81c338ac348d292bf27ef6d"
+      },
+      {
+        "path": "export/log_records/call_ids.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f67d1d8cd7fd35611a63eda864a12e925c827357",
+        "size": 1963,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f67d1d8cd7fd35611a63eda864a12e925c827357"
+      },
+      {
+        "path": "export/log_records/fields.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49fc86d5c5f6fd3bf168f3ac5cac92735b742df6",
+        "size": 7204,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/49fc86d5c5f6fd3bf168f3ac5cac92735b742df6"
+      },
+      {
+        "path": "export/log_records/harness.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0d653c5f630eb617498406c6efccd584cd003ca0",
+        "size": 3816,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0d653c5f630eb617498406c6efccd584cd003ca0"
+      },
+      {
+        "path": "export/log_records/log_files.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7796fb3319719597779953c98cfea666d90304a9",
+        "size": 9231,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7796fb3319719597779953c98cfea666d90304a9"
+      },
+      {
+        "path": "export/log_records/messages.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8229072b54136ffccd737c6f04278ebf9be8648e",
+        "size": 6648,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/8229072b54136ffccd737c6f04278ebf9be8648e"
+      },
+      {
+        "path": "export/log_records/rendering.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "52c9489ac698ea75f9b9554391f3593d3cbe8651",
+        "size": 4649,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/52c9489ac698ea75f9b9554391f3593d3cbe8651"
+      },
+      {
+        "path": "export/log_records/responses.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0c3b997d96c5c005b4c4e3bba6e714e69057a940",
+        "size": 7826,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0c3b997d96c5c005b4c4e3bba6e714e69057a940"
+      },
+      {
+        "path": "export/parallel.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "861bbb32defd2c048e7d71ecb0a4a42b9b78a1fd",
+        "size": 6239,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/861bbb32defd2c048e7d71ecb0a4a42b9b78a1fd"
+      },
+      {
+        "path": "export/paths.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "055ac25b285967aee3c686fc5721f3a8ffc8e8ad",
+        "size": 7420,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/055ac25b285967aee3c686fc5721f3a8ffc8e8ad"
+      },
+      {
+        "path": "export/privacy",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "88084660ce7c56a1580f296c6ce42aa1a7860fd1",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/88084660ce7c56a1580f296c6ce42aa1a7860fd1"
+      },
+      {
+        "path": "export/privacy/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bde02988359fdb62904803b1b933479909d9d3e4",
+        "size": 180,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/bde02988359fdb62904803b1b933479909d9d3e4"
+      },
+      {
+        "path": "export/privacy/privacy_check.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ec4278dae011393a518a2020f6b5f701d0c9d289",
+        "size": 6519,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/ec4278dae011393a518a2020f6b5f701d0c9d289"
+      },
+      {
+        "path": "export/privacy/pseudonyms.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2298984656fc8d0c3a5e07cdc680d3769f0ceeda",
+        "size": 3326,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2298984656fc8d0c3a5e07cdc680d3769f0ceeda"
+      },
+      {
+        "path": "export/privacy/public_words.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "af1f4f5094e78e35760aa3175add4d278a8d5839",
+        "size": 10355,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/af1f4f5094e78e35760aa3175add4d278a8d5839"
+      },
+      {
+        "path": "export/privacy/stand_ins.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "456dea6f16c63fdb9b21b14356c8a2d391bf9b4f",
+        "size": 5228,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/456dea6f16c63fdb9b21b14356c8a2d391bf9b4f"
+      },
+      {
+        "path": "export/privacy/tool_columns.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8a97f8fca24649cfa28896964ab59b9f8384e5c8",
+        "size": 6422,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/8a97f8fca24649cfa28896964ab59b9f8384e5c8"
+      },
+      {
+        "path": "export/providers.example.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f23d89a44e29da6233debb2ea6f871f150a7ebaf",
+        "size": 445,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f23d89a44e29da6233debb2ea6f871f150a7ebaf"
+      },
+      {
+        "path": "export/release",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6122f91a0ca8f5c2334b8aec8bd587eded5c06a1",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/6122f91a0ca8f5c2334b8aec8bd587eded5c06a1"
+      },
+      {
+        "path": "export/release/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc375ce2b269306797f7d932864386fd54c767f0",
+        "size": 139,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fc375ce2b269306797f7d932864386fd54c767f0"
+      },
+      {
+        "path": "export/release/build.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "78356c430c93ea8e3c147381cc522cdc29a93968",
+        "size": 7955,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/78356c430c93ea8e3c147381cc522cdc29a93968"
+      },
+      {
+        "path": "export/release/exclusions.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4724011b555e87da8774029c4b7268326caabe1b",
+        "size": 1849,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/4724011b555e87da8774029c4b7268326caabe1b"
+      },
+      {
+        "path": "export/release/requests_table.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "632907cfa8cd74a9e33680a33729c03bffbc21e3",
+        "size": 11317,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/632907cfa8cd74a9e33680a33729c03bffbc21e3"
+      },
+      {
+        "path": "export/release/run_record.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "de73de35f1d0a2ca24b0b459f48b019fb30f104d",
+        "size": 3015,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/de73de35f1d0a2ca24b0b459f48b019fb30f104d"
+      },
+      {
+        "path": "export/release/tool_calls_table.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3430664a5e3bb727fe9a391a59bba564d4ed0d34",
+        "size": 2625,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3430664a5e3bb727fe9a391a59bba564d4ed0d34"
+      },
+      {
+        "path": "export/reports",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a6559682996edb22acb799d3de53dd4d4e78567e",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/a6559682996edb22acb799d3de53dd4d4e78567e"
+      },
+      {
+        "path": "export/reports/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b4f900711f45c90fb6d33187eaf024f7a99df3e8",
+        "size": 151,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b4f900711f45c90fb6d33187eaf024f7a99df3e8"
+      },
+      {
+        "path": "export/reports/anonymisation_report.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1ceeaa31b9328651045f68cba3da1091e880b95a",
+        "size": 6078,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/1ceeaa31b9328651045f68cba3da1091e880b95a"
+      },
+      {
+        "path": "export/reports/reference_comparison.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "93024c687a8a8efc75c4e44950d6d56db712d1ad",
+        "size": 9704,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/93024c687a8a8efc75c4e44950d6d56db712d1ad"
+      },
+      {
+        "path": "export/request_inputs",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "7c8e2c7518de417a74d38abdc7aa4681e59a4263",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/7c8e2c7518de417a74d38abdc7aa4681e59a4263"
+      },
+      {
+        "path": "export/request_inputs/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0bc5a49000cb770b33234b691a48b72aa96971fd",
+        "size": 198,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0bc5a49000cb770b33234b691a48b72aa96971fd"
+      },
+      {
+        "path": "export/request_inputs/digests.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5c9f80a9b8905ad53b0c6457ea4b6eb17070d6af",
+        "size": 7750,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5c9f80a9b8905ad53b0c6457ea4b6eb17070d6af"
+      },
+      {
+        "path": "export/request_inputs/system_prompts.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75e35a601a6f50f98566361379b2555add59c026",
+        "size": 3835,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/75e35a601a6f50f98566361379b2555add59c026"
+      },
+      {
+        "path": "export/request_inputs/transitions.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "03f0b70074ec24444b706fa9aed73638d6aed544",
+        "size": 7945,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/03f0b70074ec24444b706fa9aed73638d6aed544"
+      },
+      {
+        "path": "export/sessions",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6226c2b22b52c44a3a295521c9e840d84b28bffb",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/6226c2b22b52c44a3a295521c9e840d84b28bffb"
+      },
+      {
+        "path": "export/sessions/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "31e778c79cf9b48a65f0f44ade8dc935e2d38487",
+        "size": 128,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/31e778c79cf9b48a65f0f44ade8dc935e2d38487"
+      },
+      {
+        "path": "export/sessions/chains.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f0853aab5b0c8150ce94b11a6bb563f9918978d3",
+        "size": 6212,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f0853aab5b0c8150ce94b11a6bb563f9918978d3"
+      },
+      {
+        "path": "export/sessions/extract.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e69e2a29b49cae6430b30b29356c72e8ad0b9ed2",
+        "size": 6734,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e69e2a29b49cae6430b30b29356c72e8ad0b9ed2"
+      },
+      {
+        "path": "export/sessions/link.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "086f36c5884232deb21753a496727ec1de717535",
+        "size": 5505,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/086f36c5884232deb21753a496727ec1de717535"
+      },
+      {
+        "path": "export/sessions/relabel.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "775daec83733c61da7bcae4ff49d1cf204881785",
+        "size": 3636,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/775daec83733c61da7bcae4ff49d1cf204881785"
+      },
+      {
+        "path": "export/sessions/release_sessions.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "993335aac4bc3cc93789e50158c9c0af7ee5fcdb",
+        "size": 11410,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/993335aac4bc3cc93789e50158c9c0af7ee5fcdb"
+      },
+      {
+        "path": "export/sessions/signals.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dfa7f769d0fe9a8333d7d4b212236ed2b61c823e",
+        "size": 8349,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dfa7f769d0fe9a8333d7d4b212236ed2b61c823e"
+      },
+      {
+        "path": "export/sessions/spawns.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c9debc9052ba3d2ec11c42bededc73b8acd95bc3",
+        "size": 8236,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c9debc9052ba3d2ec11c42bededc73b8acd95bc3"
+      },
+      {
+        "path": "export/settings.example.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f9fbd69b5072f4bf403e7ed8b043560793c2f6d9",
+        "size": 939,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f9fbd69b5072f4bf403e7ed8b043560793c2f6d9"
+      },
+      {
+        "path": "export/settings.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75f4ef5f17d73d6f0dc08e0a84a3451c0ef34e9f",
+        "size": 2169,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/75f4ef5f17d73d6f0dc08e0a84a3451c0ef34e9f"
+      },
+      {
+        "path": "export/tool_calls",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ea3a9dd55b502225532626d9c33d57bd524caf85",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/ea3a9dd55b502225532626d9c33d57bd524caf85"
+      },
+      {
+        "path": "export/tool_calls/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fef8ad8518e36f628c7f778d4094891ab499523e",
+        "size": 176,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fef8ad8518e36f628c7f778d4094891ab499523e"
+      },
+      {
+        "path": "export/tool_calls/arguments.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "787030de79dc9ae06f3ee8ab39cef6832db839a2",
+        "size": 11908,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/787030de79dc9ae06f3ee8ab39cef6832db839a2"
+      },
+      {
+        "path": "export/tool_calls/calls.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5e8ccaeb9f333743b7711138897a88c15672fd79",
+        "size": 14442,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5e8ccaeb9f333743b7711138897a88c15672fd79"
+      },
+      {
+        "path": "export/tool_calls/categories.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "203d5ffab644ee7ff8d7fe4e2c7d2ec394cae042",
+        "size": 7807,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/203d5ffab644ee7ff8d7fe4e2c7d2ec394cae042"
+      },
+      {
+        "path": "export/tool_calls/commands.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4a0a4424d9e89178658f4c31afaae53b5c7ca90d",
+        "size": 2053,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/4a0a4424d9e89178658f4c31afaae53b5c7ca90d"
+      },
+      {
+        "path": "export/tool_calls/outcomes.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "31368c085a7766270b7fb198bb5ff70980c5f2ed",
+        "size": 4644,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/31368c085a7766270b7fb198bb5ff70980c5f2ed"
+      },
+      {
+        "path": "export/tool_calls/results.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc53d4568da78880025e4969a0064cd16d57c696",
+        "size": 7976,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fc53d4568da78880025e4969a0064cd16d57c696"
+      },
+      {
+        "path": "export/tool_calls/shell.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a916fd92bc5570aab436df61ff3d8d5ff18f2e85",
+        "size": 10996,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a916fd92bc5570aab436df61ff3d8d5ff18f2e85"
+      },
+      {
+        "path": "export/tool_calls/tool_turns.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d143b0aecf89af055729166899dfbfe2f8b65735",
+        "size": 3959,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d143b0aecf89af055729166899dfbfe2f8b65735"
+      },
+      {
+        "path": "figures",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "118506bc59fdccf7e7bb09a9172fc8c2b64cbd0e",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/118506bc59fdccf7e7bb09a9172fc8c2b64cbd0e"
+      },
+      {
+        "path": "figures/v1",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "27cf6807889d65e0ff068a138272c6397e70965d",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/27cf6807889d65e0ff068a138272c6397e70965d"
+      },
+      {
+        "path": "figures/v1/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "20ddb6ffd0c42b4eb060eec7c1a23e35a9a9fbf2",
+        "size": 4351,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/20ddb6ffd0c42b4eb060eec7c1a23e35a9a9fbf2"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "7ad4eed1c32e6da7c69f099f5eaff6bce8b307d6",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/7ad4eed1c32e6da7c69f099f5eaff6bce8b307d6"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/input_per_request.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "58af884349e1ded471fde04c4e8aea8a442796b5",
+        "size": 24676,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/58af884349e1ded471fde04c4e8aea8a442796b5"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/input_per_request.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0142bae54dc5e4ca0c0f1c06e6c4739b4406c654",
+        "size": 108084,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0142bae54dc5e4ca0c0f1c06e6c4739b4406c654"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/prefill_against_storage.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "70ea1947e453566aeb998f925e24fb3122a44382",
+        "size": 18363,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/70ea1947e453566aeb998f925e24fb3122a44382"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/prefill_against_storage.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0a96ea5cd23b9548623bed77a7ac1fdc35427878",
+        "size": 129283,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0a96ea5cd23b9548623bed77a7ac1fdc35427878"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/session_duration.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "05211d165fd4635562e099719778bb165110b951",
+        "size": 18387,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/05211d165fd4635562e099719778bb165110b951"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/session_duration.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e383e5ccef1d7d8cea8eb584bea3798b790d2d51",
+        "size": 105379,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e383e5ccef1d7d8cea8eb584bea3798b790d2d51"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/trajectory_mix_benchmark.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6d526e264b9ba359977fa14b8958d00320bda0ba",
+        "size": 14809,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6d526e264b9ba359977fa14b8958d00320bda0ba"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/trajectory_mix_benchmark.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "533b4375dc93d964c03c885d2c0b05383c88e0a2",
+        "size": 113104,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/533b4375dc93d964c03c885d2c0b05383c88e0a2"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/trajectory_mix_human.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1345bfe02f75be9f7dd97e48aa2a44c6d5ed6fdb",
+        "size": 14878,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/1345bfe02f75be9f7dd97e48aa2a44c6d5ed6fdb"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/trajectory_mix_human.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "17237babaf38541bd6b3ba15ad92afef6feb9bde",
+        "size": 110576,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/17237babaf38541bd6b3ba15ad92afef6feb9bde"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/turn_duration.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "821be557638658b9ccfbd399dada5ed5df4dc7bd",
+        "size": 18835,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/821be557638658b9ccfbd399dada5ed5df4dc7bd"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/turn_duration.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "94bc69ed9a59274c74e2e54ee1577cfcc6c9b755",
+        "size": 94412,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/94bc69ed9a59274c74e2e54ee1577cfcc6c9b755"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/user_prompt_size.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "872126c158c3301480a1af1a4d8372d8981c5977",
+        "size": 21930,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/872126c158c3301480a1af1a4d8372d8981c5977"
+      },
+      {
+        "path": "figures/v1/benchmark_vs_production/user_prompt_size.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dd79aa01af71330fd65ee54835f21790c8e987c9",
+        "size": 105003,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dd79aa01af71330fd65ee54835f21790c8e987c9"
+      },
+      {
+        "path": "figures/v1/dataset",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "dc1891543c3cc999634de81a65003c7f1bdb6174",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/dc1891543c3cc999634de81a65003c7f1bdb6174"
+      },
+      {
+        "path": "figures/v1/dataset/trace_summary.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "876c74175adc8a8dd728c462931fba04f39f464d",
+        "size": 209,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/876c74175adc8a8dd728c462931fba04f39f464d"
+      },
+      {
+        "path": "figures/v1/dataset/trace_summary.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6b4055ad0524308afed9f52ce51e52929806721c",
+        "size": 22766,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6b4055ad0524308afed9f52ce51e52929806721c"
+      },
+      {
+        "path": "figures/v1/dataset/trace_summary.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dbaa64e04e7e954865ecec08d37caab89db701f5",
+        "size": 161552,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dbaa64e04e7e954865ecec08d37caab89db701f5"
+      },
+      {
+        "path": "figures/v1/dataset/trace_summary_by_harness.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a39779b9ca459ff39bdacf7832f3359fa333ce06",
+        "size": 351,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a39779b9ca459ff39bdacf7832f3359fa333ce06"
+      },
+      {
+        "path": "figures/v1/prefix_caching",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0aa9360eade78c3d425f37b9d0b633c6973f07a5",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/0aa9360eade78c3d425f37b9d0b633c6973f07a5"
+      },
+      {
+        "path": "figures/v1/prefix_caching/api_cost.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "efdac6bdce3ac1a669c137861b3d4249dfed8e17",
+        "size": 12494,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/efdac6bdce3ac1a669c137861b3d4249dfed8e17"
+      },
+      {
+        "path": "figures/v1/prefix_caching/api_cost.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3db666b93275d324827f9f00c8952ef939d804e6",
+        "size": 81876,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3db666b93275d324827f9f00c8952ef939d804e6"
+      },
+      {
+        "path": "figures/v1/prefix_caching/cheaper_reads_cost.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dbd694b7287f847de124a42f3703ecfe9923b2f5",
+        "size": 15335,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dbd694b7287f847de124a42f3703ecfe9923b2f5"
+      },
+      {
+        "path": "figures/v1/prefix_caching/cheaper_reads_cost.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4223c1942746f22f49cb8a26efe550b5f07c3c07",
+        "size": 111409,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/4223c1942746f22f49cb8a26efe550b5f07c3c07"
+      },
+      {
+        "path": "figures/v1/prefix_caching/cheaper_reads_prefill.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4e235fe78aa9056d0a0968cfe41ef7e247b6e97f",
+        "size": 14703,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/4e235fe78aa9056d0a0968cfe41ef7e247b6e97f"
+      },
+      {
+        "path": "figures/v1/prefix_caching/cheaper_reads_prefill.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "040f8ff339a2a6b87cfff2e8d57e228056090f61",
+        "size": 97634,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/040f8ff339a2a6b87cfff2e8d57e228056090f61"
+      },
+      {
+        "path": "figures/v1/prefix_caching/dead_over_active_by_policy.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "15db293dfc1825165313054c3078dd7b8265aae8",
+        "size": 12907,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/15db293dfc1825165313054c3078dd7b8265aae8"
+      },
+      {
+        "path": "figures/v1/prefix_caching/dead_over_active_by_policy.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d7f2f9c5af55e3a9122e1016d019fae70b2dd3fc",
+        "size": 98120,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d7f2f9c5af55e3a9122e1016d019fae70b2dd3fc"
+      },
+      {
+        "path": "figures/v1/prefix_caching/gap_by_cause.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "67c259cc311fc62dff7d4a908035f3936472353f",
+        "size": 32992,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/67c259cc311fc62dff7d4a908035f3936472353f"
+      },
+      {
+        "path": "figures/v1/prefix_caching/gap_by_cause.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7b83c831766d5d4795f282fd5ee188b633439014",
+        "size": 123437,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7b83c831766d5d4795f282fd5ee188b633439014"
+      },
+      {
+        "path": "figures/v1/prefix_caching/hit_ratio_after_transition.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "681383f0ae6342b0aba77abc37d12f2ecb78cd4f",
+        "size": 14561,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/681383f0ae6342b0aba77abc37d12f2ecb78cd4f"
+      },
+      {
+        "path": "figures/v1/prefix_caching/hit_ratio_after_transition.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "162d0232d2714a9394bce5587dfef3511135c298",
+        "size": 82461,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/162d0232d2714a9394bce5587dfef3511135c298"
+      },
+      {
+        "path": "figures/v1/prefix_caching/hit_ratio_by_gap_bin.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aa3ac3b1af0b0d60b0d9d728c9225e89f7768479",
+        "size": 20797,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/aa3ac3b1af0b0d60b0d9d728c9225e89f7768479"
+      },
+      {
+        "path": "figures/v1/prefix_caching/hit_ratio_by_gap_bin.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "68eb87623ffb8b04ceed70c2f59c5a4c3471f279",
+        "size": 115060,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/68eb87623ffb8b04ceed70c2f59c5a4c3471f279"
+      },
+      {
+        "path": "figures/v1/prefix_caching/infrastructure_cost.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5a2aeae24c884a78ae841daab0c955cdade1bf7e",
+        "size": 12151,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5a2aeae24c884a78ae841daab0c955cdade1bf7e"
+      },
+      {
+        "path": "figures/v1/prefix_caching/infrastructure_cost.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ca3dd080ebe9591d292fb756463433b92a4773ca",
+        "size": 85933,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/ca3dd080ebe9591d292fb756463433b92a4773ca"
+      },
+      {
+        "path": "figures/v1/prefix_caching/infrastructure_cost_by_policy.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "26f236ef2bc275bf7eacf1d502d92288c23922c6",
+        "size": 12179,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/26f236ef2bc275bf7eacf1d502d92288c23922c6"
+      },
+      {
+        "path": "figures/v1/prefix_caching/infrastructure_cost_by_policy.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a15b9343a4343365f7ff1514d53a088b15daccac",
+        "size": 94349,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a15b9343a4343365f7ff1514d53a088b15daccac"
+      },
+      {
+        "path": "figures/v1/prefix_caching/mean_hit_ratio_by_cause.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eacf8154ad712720bcfe99915f30e9816de2c297",
+        "size": 11062,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/eacf8154ad712720bcfe99915f30e9816de2c297"
+      },
+      {
+        "path": "figures/v1/prefix_caching/mean_hit_ratio_by_cause.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cfab5f38f3b955c4c1d4b385ab773aea6d613d2d",
+        "size": 54654,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/cfab5f38f3b955c4c1d4b385ab773aea6d613d2d"
+      },
+      {
+        "path": "figures/v1/prefix_caching/mutations_by_cause.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7968f6cda767bc5126a7ff925f397366691f445d",
+        "size": 803,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7968f6cda767bc5126a7ff925f397366691f445d"
+      },
+      {
+        "path": "figures/v1/prefix_caching/mutations_by_cause.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "318339222bef6c2339d6ddc2509e0b22a72c4e68",
+        "size": 27410,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/318339222bef6c2339d6ddc2509e0b22a72c4e68"
+      },
+      {
+        "path": "figures/v1/prefix_caching/mutations_by_cause.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eb1fef495b5783d76c5401c1cfd9aced691dbf35",
+        "size": 98478,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/eb1fef495b5783d76c5401c1cfd9aced691dbf35"
+      },
+      {
+        "path": "figures/v1/prefix_caching/prefill_against_storage.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dea30e3489e895b0b0d7a0473d63318ed61c228e",
+        "size": 15941,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dea30e3489e895b0b0d7a0473d63318ed61c228e"
+      },
+      {
+        "path": "figures/v1/prefix_caching/prefill_against_storage.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0b9ad1f384d43bb8e09e0697adeab4b9179c3522",
+        "size": 107691,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0b9ad1f384d43bb8e09e0697adeab4b9179c3522"
+      },
+      {
+        "path": "figures/v1/prefix_caching/retained_over_active.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "57f4a1fc5c81c650333b9cd8f10452f166dc8fef",
+        "size": 10914,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/57f4a1fc5c81c650333b9cd8f10452f166dc8fef"
+      },
+      {
+        "path": "figures/v1/prefix_caching/retained_over_active.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d4acb74aed2973b1d3afff8db5630d77ba063432",
+        "size": 80124,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d4acb74aed2973b1d3afff8db5630d77ba063432"
+      },
+      {
+        "path": "figures/v1/prefix_caching/retention_by_provider.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dca4ea9dbc6b891d2f68bf49ce155c48bee4a9a5",
+        "size": 11735,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dca4ea9dbc6b891d2f68bf49ce155c48bee4a9a5"
+      },
+      {
+        "path": "figures/v1/prefix_caching/retention_by_provider.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d385f282262a43879e4181a5f1364c35ad4cb3e8",
+        "size": 83101,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d385f282262a43879e4181a5f1364c35ad4cb3e8"
+      },
+      {
+        "path": "figures/v1/sessions",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3e70aeae312529ea779edd4161b75906c7cf3dfd",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/3e70aeae312529ea779edd4161b75906c7cf3dfd"
+      },
+      {
+        "path": "figures/v1/sessions/context_share_by_role.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e54d5aa6c9c68f48aa8ee305446380655b30a3e9",
+        "size": 14622,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e54d5aa6c9c68f48aa8ee305446380655b30a3e9"
+      },
+      {
+        "path": "figures/v1/sessions/context_share_by_role.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7fdbffaa3d706c03b9819e6a37386dfe3726f2aa",
+        "size": 154752,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7fdbffaa3d706c03b9819e6a37386dfe3726f2aa"
+      },
+      {
+        "path": "figures/v1/sessions/context_share_by_role_with_definitions.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75a4da948228d757fe5a57f0075e95bf49beba09",
+        "size": 14747,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/75a4da948228d757fe5a57f0075e95bf49beba09"
+      },
+      {
+        "path": "figures/v1/sessions/context_share_by_role_with_definitions.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ed0a0d921ca76d0f0d5e266f17570e0fc89e8e46",
+        "size": 145362,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/ed0a0d921ca76d0f0d5e266f17570e0fc89e8e46"
+      },
+      {
+        "path": "figures/v1/sessions/cost_share_by_session.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "551a562c44211cbda213b3fb479cbbe59f3c5a55",
+        "size": 17688,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/551a562c44211cbda213b3fb479cbbe59f3c5a55"
+      },
+      {
+        "path": "figures/v1/sessions/cost_share_by_session.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7b8a48cb9550fa3756cddb35643717e492c30f26",
+        "size": 98300,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7b8a48cb9550fa3756cddb35643717e492c30f26"
+      },
+      {
+        "path": "figures/v1/sessions/counts_per_session.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4314526df5b044bdfc7f8eb9c060a95d00acc6b5",
+        "size": 21006,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/4314526df5b044bdfc7f8eb9c060a95d00acc6b5"
+      },
+      {
+        "path": "figures/v1/sessions/counts_per_session.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a01258417e1d9b3d77ec2d572c9cc24374831091",
+        "size": 105949,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a01258417e1d9b3d77ec2d572c9cc24374831091"
+      },
+      {
+        "path": "figures/v1/sessions/session_time_breakdown.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d517afadee83e6d135c73013be3223b2bb402af0",
+        "size": 23649,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d517afadee83e6d135c73013be3223b2bb402af0"
+      },
+      {
+        "path": "figures/v1/sessions/session_time_breakdown.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b7ee9f2c6750bdaf8479967bbd9781d9f649562e",
+        "size": 104459,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b7ee9f2c6750bdaf8479967bbd9781d9f649562e"
+      },
+      {
+        "path": "figures/v1/sessions/speedup_if_twice_as_fast.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6be69e455ed1d10250d62673e8a3718fefa928aa",
+        "size": 13602,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6be69e455ed1d10250d62673e8a3718fefa928aa"
+      },
+      {
+        "path": "figures/v1/sessions/speedup_if_twice_as_fast.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d313e29f1b92734ac16e122940c88d9599a6ea03",
+        "size": 48092,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d313e29f1b92734ac16e122940c88d9599a6ea03"
+      },
+      {
+        "path": "figures/v1/sessions/token_growth_by_step.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e2d6c92bc4432304a0770aeb5e9d4eaf8f940e9b",
+        "size": 13258,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e2d6c92bc4432304a0770aeb5e9d4eaf8f940e9b"
+      },
+      {
+        "path": "figures/v1/sessions/token_growth_by_step.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9e5518b7762bc1eebcd474436294dc9b51352a0a",
+        "size": 115442,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9e5518b7762bc1eebcd474436294dc9b51352a0a"
+      },
+      {
+        "path": "figures/v1/sessions/tokens_per_request.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4f76c41d0bb05aa3ad1c85ffcd73e60cd5dcde3a",
+        "size": 34995,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/4f76c41d0bb05aa3ad1c85ffcd73e60cd5dcde3a"
+      },
+      {
+        "path": "figures/v1/sessions/tokens_per_request.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "100a51e0751adca2503875fa854d89977eaf97b5",
+        "size": 115288,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/100a51e0751adca2503875fa854d89977eaf97b5"
+      },
+      {
+        "path": "figures/v1/sessions/ttft_decomposition_kimi-k2.7-code.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bc1635dbb6fbe95bb346679e36ac1c27c695658c",
+        "size": 29880,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/bc1635dbb6fbe95bb346679e36ac1c27c695658c"
+      },
+      {
+        "path": "figures/v1/sessions/ttft_decomposition_kimi-k2.7-code.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3dbd109cf2a10a7d85a41c9989c7b3e3e74b63cf",
+        "size": 105760,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3dbd109cf2a10a7d85a41c9989c7b3e3e74b63cf"
+      },
+      {
+        "path": "figures/v1/sessions/ttft_decomposition_minimax-m2.7.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc9568d708e4445079ea672e87883ab89b076166",
+        "size": 29177,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fc9568d708e4445079ea672e87883ab89b076166"
+      },
+      {
+        "path": "figures/v1/sessions/ttft_decomposition_minimax-m2.7.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "52743745f56141cd5d4787bfd5eb0a3fb68948e9",
+        "size": 108657,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/52743745f56141cd5d4787bfd5eb0a3fb68948e9"
+      },
+      {
+        "path": "figures/v1/sessions/turn_and_session_duration.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8512663a123ccb4fbf88ebafff276c221f2b4bdd",
+        "size": 18473,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/8512663a123ccb4fbf88ebafff276c221f2b4bdd"
+      },
+      {
+        "path": "figures/v1/sessions/turn_and_session_duration.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "52e962e437cd2aa627debeda292dbaf9113222f6",
+        "size": 98660,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/52e962e437cd2aa627debeda292dbaf9113222f6"
+      },
+      {
+        "path": "figures/v1/tools",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "36b35c8cab72a6d19b66f22c3235a28cbac4042b",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/36b35c8cab72a6d19b66f22c3235a28cbac4042b"
+      },
+      {
+        "path": "figures/v1/tools/batching_profile.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "88c61b32f1199abbde182870487961c66005f2fc",
+        "size": 277,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/88c61b32f1199abbde182870487961c66005f2fc"
+      },
+      {
+        "path": "figures/v1/tools/batching_profile.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e61e04bbe1450918cb7778a2de5549c675ca0ab2",
+        "size": 17472,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e61e04bbe1450918cb7778a2de5549c675ca0ab2"
+      },
+      {
+        "path": "figures/v1/tools/batching_profile.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2b890002f3416da4434035f451c375fb90542172",
+        "size": 61996,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2b890002f3416da4434035f451c375fb90542172"
+      },
+      {
+        "path": "figures/v1/tools/calls_per_request_by_category.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "24fe9e4df01fb7cf568705c783bf992bd14a3f5f",
+        "size": 13196,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/24fe9e4df01fb7cf568705c783bf992bd14a3f5f"
+      },
+      {
+        "path": "figures/v1/tools/calls_per_request_by_category.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0e32ebd60d6977890cc8dcfd4bdccb393e4fa97f",
+        "size": 83084,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0e32ebd60d6977890cc8dcfd4bdccb393e4fa97f"
+      },
+      {
+        "path": "figures/v1/tools/example_commands.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0e659771f54576d205a48a7e2efcb9511baae77e",
+        "size": 727,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0e659771f54576d205a48a7e2efcb9511baae77e"
+      },
+      {
+        "path": "figures/v1/tools/example_commands.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a1339623e8e10494db54b511dfc17699458f3111",
+        "size": 25856,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a1339623e8e10494db54b511dfc17699458f3111"
+      },
+      {
+        "path": "figures/v1/tools/example_commands.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "74f49ebb09b07b464c37a429997e5b6b4828b813",
+        "size": 184914,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/74f49ebb09b07b464c37a429997e5b6b4828b813"
+      },
+      {
+        "path": "figures/v1/tools/latency_by_batch_width.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b27d37e1eb9194f41aa0cab66eaca4b91cbedea1",
+        "size": 12216,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b27d37e1eb9194f41aa0cab66eaca4b91cbedea1"
+      },
+      {
+        "path": "figures/v1/tools/latency_by_batch_width.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b57f9cdd9c7320cc583b74aea5d4ef089031e882",
+        "size": 84550,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b57f9cdd9c7320cc583b74aea5d4ef089031e882"
+      },
+      {
+        "path": "figures/v1/tools/latency_by_category.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a0a0428e425c468939e3ec8da9e38bd25bfc2528",
+        "size": 16819,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a0a0428e425c468939e3ec8da9e38bd25bfc2528"
+      },
+      {
+        "path": "figures/v1/tools/latency_by_category.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2a2f488c69435688624017670dfb334a8ed03a7a",
+        "size": 153406,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2a2f488c69435688624017670dfb334a8ed03a7a"
+      },
+      {
+        "path": "figures/v1/tools/result_tokens_by_category.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dbcbc1ec0ce52034a036c1bba3bd9643d7ff1ef8",
+        "size": 15491,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/dbcbc1ec0ce52034a036c1bba3bd9643d7ff1ef8"
+      },
+      {
+        "path": "figures/v1/tools/result_tokens_by_category.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cfd2c7cc1aabf2e5236732302957eeb6788049d7",
+        "size": 146743,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/cfd2c7cc1aabf2e5236732302957eeb6788049d7"
+      },
+      {
+        "path": "figures/v1/tools/tool_overview.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fa098a5440d42e220145e5232f2ec631f7522f41",
+        "size": 2335,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/fa098a5440d42e220145e5232f2ec631f7522f41"
+      },
+      {
+        "path": "figures/v1/tools/tool_overview.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0589352b495cb6a839b88677ed1049bc9fd12309",
+        "size": 23256,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0589352b495cb6a839b88677ed1049bc9fd12309"
+      },
+      {
+        "path": "figures/v1/tools/tool_overview.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "35e3091673e57346d792012be5b398a593677b5e",
+        "size": 215048,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/35e3091673e57346d792012be5b398a593677b5e"
+      },
+      {
+        "path": "paper",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "75915a762a33de2ad9847d51af0eb29f212ea8cb",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/75915a762a33de2ad9847d51af0eb29f212ea8cb"
+      },
+      {
+        "path": "paper/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c8547a00c0b22651714ecbd630cfd8913fdafca2",
+        "size": 11344,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c8547a00c0b22651714ecbd630cfd8913fdafca2"
+      },
+      {
+        "path": "paper/__main__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d3adb6e2c48c6f56bac941d12755e902b66ce3f",
+        "size": 3945,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/1d3adb6e2c48c6f56bac941d12755e902b66ce3f"
+      },
+      {
+        "path": "paper/benchmark_vs_production",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4cda0bbf92405183bd54a4f2613659ae94ad9141",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/4cda0bbf92405183bd54a4f2613659ae94ad9141"
+      },
+      {
+        "path": "paper/benchmark_vs_production/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "04b6ed55a5f7cb91dcc24da43957a112700e442d",
+        "size": 3496,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/04b6ed55a5f7cb91dcc24da43957a112700e442d"
+      },
+      {
+        "path": "paper/benchmark_vs_production/comparison.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "af0c2110afbf8abd98908a71529ff986a238dfb8",
+        "size": 5179,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/af0c2110afbf8abd98908a71529ff986a238dfb8"
+      },
+      {
+        "path": "paper/benchmark_vs_production/trajectories.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e6c2f3e0bbaccc58a2223a74964518d87751e7a4",
+        "size": 1431,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e6c2f3e0bbaccc58a2223a74964518d87751e7a4"
+      },
+      {
+        "path": "paper/dataset",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2c1d8dab2130adf8d10374efdbf51c3aa65480df",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/2c1d8dab2130adf8d10374efdbf51c3aa65480df"
+      },
+      {
+        "path": "paper/dataset/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "171a68e6aaae90be4faaed9cc57ab63bdeb1f467",
+        "size": 514,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/171a68e6aaae90be4faaed9cc57ab63bdeb1f467"
+      },
+      {
+        "path": "paper/dataset/trace_summary.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9330871c148c6ba99339965377fe442ff46b446e",
+        "size": 4285,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9330871c148c6ba99339965377fe442ff46b446e"
+      },
+      {
+        "path": "paper/inputs.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2252b28821fb81d478def99592aa76eb6a069635",
+        "size": 440,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2252b28821fb81d478def99592aa76eb6a069635"
+      },
+      {
+        "path": "paper/metrics",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "491afc8b676b0514019251c95e7ba664a527a80c",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/491afc8b676b0514019251c95e7ba664a527a80c"
+      },
+      {
+        "path": "paper/metrics/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3c4db1974e17a1d4ebe349a2768e6fdac9ab5250",
+        "size": 95,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3c4db1974e17a1d4ebe349a2768e6fdac9ab5250"
+      },
+      {
+        "path": "paper/metrics/binning.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d5989bbb0f13a567dfbcc842d77be7d7bc068570",
+        "size": 2784,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d5989bbb0f13a567dfbcc842d77be7d7bc068570"
+      },
+      {
+        "path": "paper/metrics/cache_costs.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9a6e5d45676bf458a3c8a159314c54e62dd6964f",
+        "size": 6205,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9a6e5d45676bf458a3c8a159314c54e62dd6964f"
+      },
+      {
+        "path": "paper/metrics/gaps.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "13e178332ecf6c8ac57d08141ac6edb2ada25b7c",
+        "size": 6207,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/13e178332ecf6c8ac57d08141ac6edb2ada25b7c"
+      },
+      {
+        "path": "paper/metrics/latency.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9f8bcd1fa430518a56554be3c92e16613f9908b7",
+        "size": 5971,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9f8bcd1fa430518a56554be3c92e16613f9908b7"
+      },
+      {
+        "path": "paper/metrics/mutations.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "60715a53a25b5a36b50a9d8bf1727d313d6f732e",
+        "size": 2649,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/60715a53a25b5a36b50a9d8bf1727d313d6f732e"
+      },
+      {
+        "path": "paper/metrics/prices.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "67acaac64ce0f0e765696aab1c26c6189557d8fd",
+        "size": 714,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/67acaac64ce0f0e765696aab1c26c6189557d8fd"
+      },
+      {
+        "path": "paper/metrics/summary.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c3ae32c85732cdf700496c66082beb6f30a32b4",
+        "size": 1670,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7c3ae32c85732cdf700496c66082beb6f30a32b4"
+      },
+      {
+        "path": "paper/metrics/tokens.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a005dcc52f53ff04c5823fdacab0069d4ba58601",
+        "size": 3951,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a005dcc52f53ff04c5823fdacab0069d4ba58601"
+      },
+      {
+        "path": "paper/metrics/tools.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e4b23dcd127b131a845a7878897b98eee1cd3de8",
+        "size": 10723,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/e4b23dcd127b131a845a7878897b98eee1cd3de8"
+      },
+      {
+        "path": "paper/metrics/trajectories.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "71eb3db6d6769678f7528976b687193033e80947",
+        "size": 4522,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/71eb3db6d6769678f7528976b687193033e80947"
+      },
+      {
+        "path": "paper/metrics/turns.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6c6cc33766b5b6cc7083b0666cdb929bf03091cf",
+        "size": 2022,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6c6cc33766b5b6cc7083b0666cdb929bf03091cf"
+      },
+      {
+        "path": "paper/plot_style",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8bceb0197755d70d8d8c075a0fc0591b64355c8f",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/8bceb0197755d70d8d8c075a0fc0591b64355c8f"
+      },
+      {
+        "path": "paper/plot_style/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bcb5a806a49c8da442622634e820069f23664d09",
+        "size": 159,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/bcb5a806a49c8da442622634e820069f23664d09"
+      },
+      {
+        "path": "paper/plot_style/axes.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7dabe2df7a5589cb3283f2534934df84a5780aba",
+        "size": 8052,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/7dabe2df7a5589cb3283f2534934df84a5780aba"
+      },
+      {
+        "path": "paper/plot_style/marks.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cc983133504cc203b66cbf86de0a0980085c39da",
+        "size": 5228,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/cc983133504cc203b66cbf86de0a0980085c39da"
+      },
+      {
+        "path": "paper/plot_style/style.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a34abd3557e588775226923fc1efa0fe999b7447",
+        "size": 6113,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/a34abd3557e588775226923fc1efa0fe999b7447"
+      },
+      {
+        "path": "paper/plot_style/tables.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0681c3698b37086d144fea699d62f666a21563c1",
+        "size": 1850,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0681c3698b37086d144fea699d62f666a21563c1"
+      },
+      {
+        "path": "paper/prefix_caching",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4c5865d0fdd031e4831e3ab2bf68418945d9dcce",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/4c5865d0fdd031e4831e3ab2bf68418945d9dcce"
+      },
+      {
+        "path": "paper/prefix_caching/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6497a24bd8fb5b3e394ee255dfe37f2ba237c2fd",
+        "size": 5273,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/6497a24bd8fb5b3e394ee255dfe37f2ba237c2fd"
+      },
+      {
+        "path": "paper/prefix_caching/cache_retention.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "81f74149dcbd0a9ceb1f06a3fc90c4e7539260f8",
+        "size": 9516,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/81f74149dcbd0a9ceb1f06a3fc90c4e7539260f8"
+      },
+      {
+        "path": "paper/prefix_caching/cheaper_reads.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3309cf826c295531df38768a08442d2fb7b471b6",
+        "size": 3236,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3309cf826c295531df38768a08442d2fb7b471b6"
+      },
+      {
+        "path": "paper/prefix_caching/context_mutations.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "198e86aec1a1005aba903130e8df6ddf3d828dd1",
+        "size": 2815,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/198e86aec1a1005aba903130e8df6ddf3d828dd1"
+      },
+      {
+        "path": "paper/prefix_caching/reuse.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "427486dafc8a35ae0f7da42f0cb68452c7a75d7b",
+        "size": 5144,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/427486dafc8a35ae0f7da42f0cb68452c7a75d7b"
+      },
+      {
+        "path": "paper/sessions",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c4f3f9d9b8db4104153c5e67f5d33721a2def8a8",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/c4f3f9d9b8db4104153c5e67f5d33721a2def8a8"
+      },
+      {
+        "path": "paper/sessions/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d148510294c2b7105fdf57023be7385103c94a57",
+        "size": 1612,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/d148510294c2b7105fdf57023be7385103c94a57"
+      },
+      {
+        "path": "paper/sessions/latency.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0371a2f5cb26efcbebeb4ea786256dd87fa4ea29",
+        "size": 5029,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/0371a2f5cb26efcbebeb4ea786256dd87fa4ea29"
+      },
+      {
+        "path": "paper/sessions/structure.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8262a2431257644a1e67b10af0c8cb7ec6c84d01",
+        "size": 2669,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/8262a2431257644a1e67b10af0c8cb7ec6c84d01"
+      },
+      {
+        "path": "paper/sessions/tokens.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "71a85c949fc9fc2ffc67bc1fb5e3ee27b7b370ef",
+        "size": 5302,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/71a85c949fc9fc2ffc67bc1fb5e3ee27b7b370ef"
+      },
+      {
+        "path": "paper/tools",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "20e67ff28814fd53b73f3c4a7e1b5f0f15e91eb0",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/20e67ff28814fd53b73f3c4a7e1b5f0f15e91eb0"
+      },
+      {
+        "path": "paper/tools/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5a9f15fd0da9c9e3ed24d4c731ac5cb007837790",
+        "size": 1507,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5a9f15fd0da9c9e3ed24d4c731ac5cb007837790"
+      },
+      {
+        "path": "paper/tools/batching.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1f6545710d1d85e8eef4106020f365ca2f7386d0",
+        "size": 4608,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/1f6545710d1d85e8eef4106020f365ca2f7386d0"
+      },
+      {
+        "path": "paper/tools/overview.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5cbc9f95dd0232acfabdd943689da9c44aca2bbc",
+        "size": 8758,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5cbc9f95dd0232acfabdd943689da9c44aca2bbc"
+      },
+      {
+        "path": "pyproject.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d7c8511f9be5cae3bdaa32f22d9a53adc3fe78f",
+        "size": 1267,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/1d7c8511f9be5cae3bdaa32f22d9a53adc3fe78f"
+      },
+      {
+        "path": "release",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "fd709e06acbbefd29ce7460844c50165c0c7a8b5",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/fd709e06acbbefd29ce7460844c50165c0c7a8b5"
+      },
+      {
+        "path": "release/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9c12990c71b9cd8c54dc7e4ae4abf81e88310976",
+        "size": 184,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9c12990c71b9cd8c54dc7e4ae4abf81e88310976"
+      },
+      {
+        "path": "release/__main__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "44b72b0f3fa41208de2e44e4cc7fe97d1e670929",
+        "size": 4246,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/44b72b0f3fa41208de2e44e4cc7fe97d1e670929"
+      },
+      {
+        "path": "release/convert.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "04b7458900ffb11c2f8e8ecb53153b59bf739575",
+        "size": 4097,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/04b7458900ffb11c2f8e8ecb53153b59bf739575"
+      },
+      {
+        "path": "release/download.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bad0b9c559fe7239fb1a826ccba04d753bda5c19",
+        "size": 5385,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/bad0b9c559fe7239fb1a826ccba04d753bda5c19"
+      },
+      {
+        "path": "release/population.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9979328e2d651b67c380e16e19c7e40f05b9e7c6",
+        "size": 2207,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/9979328e2d651b67c380e16e19c7e40f05b9e7c6"
+      },
+      {
+        "path": "release/reader.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2c7bf1181e9263e28d9c100b7f42603b6e937dfb",
+        "size": 6580,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/2c7bf1181e9263e28d9c100b7f42603b6e937dfb"
+      },
+      {
+        "path": "release/schema.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c88097b18063e1f13193deb446b5bfe086de48e1",
+        "size": 6126,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/c88097b18063e1f13193deb446b5bfe086de48e1"
+      },
+      {
+        "path": "release/trace_lines.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3dcfcc31744e521bd8428031e7867d6ae09acfa5",
+        "size": 15129,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/3dcfcc31744e521bd8428031e7867d6ae09acfa5"
+      },
+      {
+        "path": "simulation",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ce6f8e8b2711d04661f7ee6af9dc2f8e4f2df888",
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/trees/ce6f8e8b2711d04661f7ee6af9dc2f8e4f2df888"
+      },
+      {
+        "path": "simulation/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bf61f33ec50206e30accdc3585cad38f4f8b6b51",
+        "size": 115,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/bf61f33ec50206e30accdc3585cad38f4f8b6b51"
+      },
+      {
+        "path": "simulation/__main__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "34c9249c84636611d38dce3f5c4f90e7c1557b0a",
+        "size": 2916,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/34c9249c84636611d38dce3f5c4f90e7c1557b0a"
+      },
+      {
+        "path": "simulation/block_reads.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "be3de21aaefecf62b30d63fca717919ba9ba938d",
+        "size": 4560,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/be3de21aaefecf62b30d63fca717919ba9ba938d"
+      },
+      {
+        "path": "simulation/cache.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5cdedc5f83dcdc3f5c3e93a7342eddb169b64575",
+        "size": 6542,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/5cdedc5f83dcdc3f5c3e93a7342eddb169b64575"
+      },
+      {
+        "path": "simulation/cheaper_reads.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b11a3b0eacf3f661ae1f2306bd2ba1962439a6a3",
+        "size": 10394,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b11a3b0eacf3f661ae1f2306bd2ba1962439a6a3"
+      },
+      {
+        "path": "simulation/simulate.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f31a6cb0b0beb9d94dd41de17572b3230ca20bf2",
+        "size": 5562,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/f31a6cb0b0beb9d94dd41de17572b3230ca20bf2"
+      },
+      {
+        "path": "simulation/weekly_files.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b6dd46ae7cb438a2691b31a707c08b19b748d23e",
+        "size": 6726,
+        "url": "https://api.github.com/repos/HarvardMadSys/freeinference_agentic_trace/git/blobs/b6dd46ae7cb438a2691b31a707c08b19b748d23e"
+      }
+    ],
+    "truncated": false
+  }
+}

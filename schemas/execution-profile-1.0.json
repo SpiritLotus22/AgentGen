@@ -1,0 +1,214 @@
+{
+  "$defs": {
+    "InitialStateRecipe": {
+      "additionalProperties": false,
+      "description": "Versioned, finite initialization recipe; no runtime cache-hit assertions.",
+      "properties": {
+        "version": {
+          "const": "1",
+          "default": "1",
+          "title": "Version",
+          "type": "string"
+        },
+        "mode": {
+          "default": "cold",
+          "enum": [
+            "cold",
+            "warmup",
+            "session_offset",
+            "explicit_context"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "measurement_start_us": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Measurement Start Us"
+        },
+        "measurement_end_us": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Measurement End Us"
+        },
+        "primer_request_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Primer Request Ids",
+          "type": "array"
+        },
+        "session_turn_offsets": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "title": "Session Turn Offsets",
+          "type": "object"
+        },
+        "random_seed": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Random Seed"
+        },
+        "random_algorithm": {
+          "const": "numpy.PCG64-session-offset-v1",
+          "default": "numpy.PCG64-session-offset-v1",
+          "title": "Random Algorithm",
+          "type": "string"
+        },
+        "offsets_resolved": {
+          "default": false,
+          "title": "Offsets Resolved",
+          "type": "boolean"
+        },
+        "boundary_times": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "title": "Boundary Times",
+          "type": "object"
+        },
+        "context_sequence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Sequence Ids",
+          "type": "array"
+        }
+      },
+      "title": "InitialStateRecipe",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "profiles": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Profiles",
+      "type": "array"
+    },
+    "target_model": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Target Model"
+    },
+    "tokenizer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Tokenizer"
+    },
+    "template": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Template"
+    },
+    "context_limit": {
+      "anyOf": [
+        {
+          "exclusiveMinimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Context Limit"
+    },
+    "output_policy": {
+      "default": "fixed_length_for_reference_simulation",
+      "enum": [
+        "fixed_length_for_reference_simulation",
+        "live_generation",
+        "backend_fixed_length",
+        "approximate"
+      ],
+      "title": "Output Policy",
+      "type": "string"
+    },
+    "context_policy": {
+      "default": "fixed_input",
+      "enum": [
+        "fixed_input",
+        "live_output"
+      ],
+      "title": "Context Policy",
+      "type": "string"
+    },
+    "mtp": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Mtp"
+    },
+    "initial_state": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/InitialStateRecipe"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "title": "ExecutionProfile",
+  "type": "object"
+}

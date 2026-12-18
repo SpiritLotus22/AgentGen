@@ -1,0 +1,32 @@
+[
+  {
+    "source": "agentx",
+    "raw": "data/raw/agentx/23f152f6f0f9399a85901b89a6458def0ef16729/continuation-30m.jsonl",
+    "revision": "23f152f6f0f9399a85901b89a6458def0ef16729",
+    "corpus": "data/processed/agentx-weka8-15",
+    "sha256": "3670d1e4efd86012b5b637035f50819ee16c46a44c65ce0f70bd6eb2dd825491",
+    "requests": 794,
+    "sessions": 8,
+    "start_byte": 34728312,
+    "bytes": 11719596,
+    "requested_bytes": 31457280
+  },
+  {
+    "source": "bailian",
+    "raw": "data/raw/bailian/5f7439c51ec248a0c585f7d90a41a6f57773b912/qwen_coder_blksz_16.jsonl",
+    "revision": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+    "corpus": "data/processed/bailian-coder",
+    "sha256": "3d74974cebb7bccb69b1ca6ea210a44d9a3033443c0271ed015327284dea1aff",
+    "requests": 43011,
+    "sessions": 26406
+  },
+  {
+    "source": "bailian",
+    "raw": "data/raw/bailian/5f7439c51ec248a0c585f7d90a41a6f57773b912/qwen_traceB_blksz_16.jsonl",
+    "revision": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+    "corpus": "data/processed/bailian-traceb",
+    "sha256": "68e3f98e2d601d60d0abf4b89bc8a3654372abab7b1cde6373a13d0054379d59",
+    "requests": 172800,
+    "sessions": 172800
+  }
+]

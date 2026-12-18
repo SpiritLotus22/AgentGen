@@ -1,0 +1,704 @@
+{
+  "schema_version": "oracle-1",
+  "description": "Implementation-independent test vectors, not canonical input schema. Numeric contracts: nearest-rank, population variance, right-continuous ECDF; explicit units.",
+  "cases": [
+    {
+      "id": "mixed_units",
+      "description": "Equal session weights are not equal request/token weights.",
+      "sessions": [
+        {
+          "id": "A",
+          "category": "chat",
+          "requests": [
+            {
+              "isl": 100,
+              "osl": 10
+            },
+            {
+              "isl": 300,
+              "osl": 30
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "category": "agent",
+          "requests": [
+            {
+              "isl": 700,
+              "osl": 70
+            }
+          ]
+        }
+      ],
+      "select": [
+        "A",
+        "B"
+      ],
+      "expected": {
+        "session_count": 2,
+        "request_count": 3,
+        "session_share_agent": 0.5,
+        "request_share_agent": 0.3333333333333333,
+        "input_token_share_agent": 0.6363636363636364,
+        "output_token_share_agent": 0.6363636363636364,
+        "isl_mean": 366.6666666666667,
+        "isl_p50": 300,
+        "isl_p90": 700,
+        "osl_mean": 36.666666666666664,
+        "chat_request_conditional_isl_mean": 200
+      }
+    },
+    {
+      "id": "quantile_ties",
+      "values": [
+        0,
+        5,
+        5,
+        5,
+        10,
+        100
+      ],
+      "expected": {
+        "mean": 20.833333333333332,
+        "population_variance": 1261.8055555555557,
+        "p50": 5,
+        "p90": 100,
+        "p95": 100,
+        "p99": 100,
+        "cdf_at_0": 0.16666666666666666,
+        "cdf_at_5": 0.6666666666666666,
+        "cdf_strictly_below_5": 0.16666666666666666,
+        "tail_gt_5": 0.3333333333333333,
+        "tail_ge_5": 0.8333333333333334,
+        "quantile_p50_exact_5_satisfied": true,
+        "cdf_at_5_equals_0_5": false
+      }
+    },
+    {
+      "id": "missing_vs_zero",
+      "rows": [
+        {
+          "id": 1,
+          "osl": 0,
+          "provenance": "observed",
+          "task": "chat"
+        },
+        {
+          "id": 2,
+          "osl": null,
+          "provenance": "unknown",
+          "task": null
+        },
+        {
+          "id": 3,
+          "osl": 6,
+          "provenance": "sampled",
+          "task": "chat"
+        }
+      ],
+      "expected": {
+        "eligible": 3,
+        "valid_including_sampled": 2,
+        "coverage_including_sampled": 0.6666666666666666,
+        "mean_including_sampled": 3,
+        "observed_only_count": 1,
+        "observed_only_mean": 0,
+        "unknown_count": 1,
+        "sampled_count": 1,
+        "condition_agent_status": "unavailable"
+      }
+    },
+    {
+      "id": "length_semantics",
+      "records": [
+        {
+          "id": "a",
+          "source_full_input_length": null,
+          "source_uncached_input_length": 4,
+          "source_output_length": 2
+        },
+        {
+          "id": "b",
+          "planned_input_length": 3,
+          "target_token_ids": [
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "expected": {
+        "a_length_open_loop_valid_without_reconstruction": false,
+        "a_source_full_length": null,
+        "b_exact_length_consistent": false,
+        "b_actual_payload_length": 4
+      }
+    },
+    {
+      "id": "joint_dependence",
+      "left": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "right": [
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "expected": {
+        "isl_marginal_ks": 0,
+        "osl_marginal_ks": 0,
+        "isl_marginal_w1": 0,
+        "osl_marginal_w1": 0,
+        "pearson_left": 1,
+        "pearson_right": -1,
+        "joint_probability_both_ge_9_left": 0.5,
+        "joint_probability_both_ge_9_right": 0
+      }
+    },
+    {
+      "id": "finite_selection",
+      "sessions": [
+        {
+          "id": "A",
+          "isl": [
+            10,
+            30
+          ],
+          "osl": [
+            1,
+            3
+          ],
+          "source": "X"
+        },
+        {
+          "id": "B",
+          "isl": [
+            50,
+            50
+          ],
+          "osl": [
+            5,
+            5
+          ],
+          "source": "Y"
+        },
+        {
+          "id": "C",
+          "isl": [
+            10,
+            10
+          ],
+          "osl": [
+            1,
+            1
+          ],
+          "source": "X"
+        },
+        {
+          "id": "D",
+          "isl": [
+            90,
+            90
+          ],
+          "osl": [
+            9,
+            9
+          ],
+          "source": "Y"
+        }
+      ],
+      "target": {
+        "sampling_unit": "session",
+        "without_replacement": true,
+        "exact_sessions": 2,
+        "request_isl_mean": 35,
+        "request_isl_p50": 30,
+        "source_Y_request_share": 0.5
+      },
+      "expected": {
+        "feasible": true,
+        "only_unordered_selection": [
+          "A",
+          "B"
+        ],
+        "request_count": 4,
+        "request_isl_mean": 35,
+        "request_isl_p50": 30,
+        "request_isl_p95": 50,
+        "request_osl_mean": 3.5,
+        "source_Y_request_share": 0.5
+      }
+    },
+    {
+      "id": "infeasible_support",
+      "candidate_isl": [
+        10,
+        20,
+        40
+      ],
+      "target": {
+        "request_isl_mean": 100,
+        "tolerance_absolute": 0,
+        "allow_transform": false,
+        "with_replacement": true
+      },
+      "expected": {
+        "status": "proven_infeasible",
+        "upper_bound_mean": 40
+      }
+    },
+    {
+      "id": "finite_count_infeasible",
+      "sessions": [
+        {
+          "id": "A",
+          "requests": 2
+        },
+        {
+          "id": "B",
+          "requests": 4
+        }
+      ],
+      "target": {
+        "preserve_complete_sessions": true,
+        "exact_requests": 3,
+        "allow_transform": false,
+        "with_replacement": true
+      },
+      "expected": {
+        "status": "proven_infeasible",
+        "proof": "All attainable request counts are even."
+      }
+    },
+    {
+      "id": "weight_concentration",
+      "normalized_weights": [
+        0.5,
+        0.25,
+        0.25,
+        0
+      ],
+      "occurrence_source_ids": [
+        "a",
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": {
+        "weight_ess": 2.6666666666666665,
+        "max_weight": 0.5,
+        "eligible_units": 4,
+        "occurrences": 4,
+        "unique_source_units": 3,
+        "duplicate_fraction_occurrences_beyond_first": 0.25
+      }
+    },
+    {
+      "id": "prefix_nonadjacent",
+      "block_size": 4,
+      "namespace": "n1",
+      "sequences": {
+        "R1": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "R2": [
+          "A",
+          "B",
+          "F",
+          "G",
+          "H"
+        ],
+        "R3": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "I"
+        ]
+      },
+      "expected": {
+        "lcp_R1_R2_blocks": 2,
+        "lcp_R2_R3_blocks": 2,
+        "lcp_R1_R3_blocks": 4,
+        "best_previous_R3_blocks": 4,
+        "best_previous_R3_tokens": 16,
+        "runtime_hit_known": false
+      }
+    },
+    {
+      "id": "prefix_namespace",
+      "source_a": {
+        "namespace": "A",
+        "block_size": 4,
+        "hash_kind": "cumulative_prefix",
+        "ids": [
+          1,
+          2,
+          3
+        ]
+      },
+      "source_b": {
+        "namespace": "B",
+        "block_size": 4,
+        "hash_kind": "cumulative_prefix",
+        "ids": [
+          1,
+          2,
+          3
+        ]
+      },
+      "policy": "independent_composition",
+      "expected": {
+        "observed_cross_source_sharing": "unknown",
+        "artifact_policy_cross_source_sharing": false,
+        "materialized_shared_blocks_at_source_granularity": 0,
+        "true_token_content_recovered": false
+      }
+    },
+    {
+      "id": "clone_policy",
+      "block_size": 4,
+      "source_session": {
+        "id": "s",
+        "requests": [
+          {
+            "id": "r1",
+            "blocks": [
+              "global:G",
+              "group:H",
+              "private:X"
+            ]
+          },
+          {
+            "id": "r2",
+            "blocks": [
+              "global:G",
+              "group:H",
+              "private:X",
+              "private:Y"
+            ]
+          }
+        ]
+      },
+      "policy": {
+        "global": "preserve",
+        "group": "preserve",
+        "private": "isolate_per_occurrence"
+      },
+      "copies": 2,
+      "expected": {
+        "unique_session_ids": 2,
+        "unique_request_ids": 4,
+        "within_copy_r1_r2_lcp_blocks": 3,
+        "cross_copy_r1_r1_lcp_blocks": 2,
+        "cross_copy_r2_r2_lcp_blocks": 2,
+        "shared_private_identity": false
+      }
+    },
+    {
+      "id": "context_resize",
+      "source": {
+        "r1_input": [
+          1,
+          2
+        ],
+        "r1_output": [
+          3,
+          4
+        ],
+        "r2_input": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "inheritance": {
+          "output_request": "r1",
+          "input_request": "r2",
+          "input_span_half_open": [
+            2,
+            4
+          ],
+          "output_span_half_open": [
+            0,
+            2
+          ]
+        }
+      },
+      "transform": {
+        "r1_output": [
+          3,
+          4,
+          6
+        ],
+        "policy": "retain_all_output"
+      },
+      "expected": {
+        "r1_osl": 3,
+        "r2_input": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          5
+        ],
+        "r2_isl": 6,
+        "source_immutable": true,
+        "unknown_inheritance_without_explicit_counterfactual": "reject_or_require_reconstruction"
+      }
+    },
+    {
+      "id": "cycle_graph",
+      "nodes": [
+        "a",
+        "b"
+      ],
+      "edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "a"
+        ]
+      ],
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "id": "parallel_dag",
+      "time_unit": "ms",
+      "session_start": 0,
+      "turn1": {
+        "nodes": [
+          {
+            "id": "r1",
+            "type": "llm",
+            "duration": 10
+          },
+          {
+            "id": "tool",
+            "type": "external_tool",
+            "duration": 6
+          },
+          {
+            "id": "sub",
+            "type": "llm",
+            "duration": 4
+          },
+          {
+            "id": "join",
+            "type": "barrier",
+            "duration": 0
+          },
+          {
+            "id": "r2",
+            "type": "llm",
+            "duration": 5
+          }
+        ],
+        "edges": [
+          [
+            "r1",
+            "tool"
+          ],
+          [
+            "r1",
+            "sub"
+          ],
+          [
+            "tool",
+            "join"
+          ],
+          [
+            "sub",
+            "join"
+          ],
+          [
+            "join",
+            "r2"
+          ]
+        ],
+        "sink": "r2"
+      },
+      "think_time": 7,
+      "turn2": {
+        "nodes": [
+          {
+            "id": "r3",
+            "type": "llm",
+            "duration": 2
+          }
+        ],
+        "edges": [],
+        "sink": "r3"
+      },
+      "expected": {
+        "starts": {
+          "r1": 0,
+          "tool": 10,
+          "sub": 10,
+          "join": 16,
+          "r2": 16,
+          "r3": 28
+        },
+        "finishes": {
+          "r1": 10,
+          "tool": 16,
+          "sub": 14,
+          "join": 16,
+          "r2": 21,
+          "r3": 30
+        },
+        "turn1_finish": 21,
+        "turn2_start": 28
+      },
+      "counterfactual": {
+        "change_duration": {
+          "r1": 20
+        },
+        "expected": {
+          "starts": {
+            "r1": 0,
+            "tool": 20,
+            "sub": 20,
+            "join": 26,
+            "r2": 26,
+            "r3": 38
+          },
+          "finishes": {
+            "r1": 20,
+            "tool": 26,
+            "sub": 24,
+            "join": 26,
+            "r2": 31,
+            "r3": 40
+          }
+        }
+      }
+    },
+    {
+      "id": "recorded_vs_causal",
+      "time_unit": "ms",
+      "observed": {
+        "r1_arrival": 0,
+        "r1_duration": 10,
+        "r2_arrival": 16,
+        "external_wait": 6
+      },
+      "injected_r1_duration": 20,
+      "expected": {
+        "recorded_open_loop_r2_arrival": 16,
+        "causal_r2_ready": 26,
+        "do_not_add_wait_to_recorded_r2": true
+      }
+    },
+    {
+      "id": "timestamp_ties",
+      "time_unit": "ms",
+      "source_resolution_ms": 3000,
+      "timestamps": [
+        0,
+        0,
+        3000,
+        3000,
+        6000
+      ],
+      "expected": {
+        "n": 5,
+        "unique_timestamps": 3,
+        "interarrival": [
+          0,
+          3000,
+          0,
+          3000
+        ],
+        "interarrival_mean": 1500,
+        "interarrival_population_cv": 1,
+        "fine_grained_arrival_known": false
+      }
+    },
+    {
+      "id": "reference_cache",
+      "access_model": "single independent block per access, fully associative LRU, initially empty, unit size",
+      "sequence": [
+        "A",
+        "B",
+        "A",
+        "C",
+        "A",
+        "B"
+      ],
+      "expected": {
+        "reuse_distance_distinct_intervening": [
+          null,
+          null,
+          1,
+          null,
+          1,
+          2
+        ],
+        "capacity_1_hits": 0,
+        "capacity_2_hits": 2,
+        "capacity_3_hits": 3,
+        "capacity_1_miss_ratio": 1,
+        "capacity_2_miss_ratio": 0.6666666666666666,
+        "capacity_3_miss_ratio": 0.5,
+        "not_actual_serving_cache": true
+      }
+    },
+    {
+      "id": "distribution_distance",
+      "a": [
+        0,
+        2
+      ],
+      "b": [
+        1,
+        3
+      ],
+      "expected": {
+        "ks": 0.5,
+        "w1": 1
+      }
+    }
+  ]
+}

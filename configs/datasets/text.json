@@ -1,0 +1,35 @@
+[
+  {
+    "source": "squad",
+    "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+    "repo": "rajpurkar/squad",
+    "path": "plain_text/train-00000-of-00001.parquet",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+    "bytes": 14458314,
+    "raw": "data/raw/squad/7b6d24c440a36b6815f21b70d25016731768db1f/train-00000-of-00001.parquet",
+    "corpus": "data/processed/squad-train"
+  },
+  {
+    "source": "squad",
+    "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+    "repo": "rajpurkar/squad",
+    "path": "plain_text/validation-00000-of-00001.parquet",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "8c6646d36bd5a95061e076788cf3161d11f6f3e7d625dac7a83bbed0a49f69f7",
+    "bytes": 1819889,
+    "raw": "data/raw/squad/7b6d24c440a36b6815f21b70d25016731768db1f/validation-00000-of-00001.parquet",
+    "corpus": "data/processed/squad-validation"
+  },
+  {
+    "source": "humaneval",
+    "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+    "repo": "openai/openai_humaneval",
+    "path": "openai_humaneval/test-00000-of-00001.parquet",
+    "license": "MIT",
+    "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+    "bytes": 83920,
+    "raw": "data/raw/humaneval/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/test-00000-of-00001.parquet",
+    "corpus": "data/processed/humaneval-test"
+  }
+]

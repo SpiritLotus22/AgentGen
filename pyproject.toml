@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentgen"
+version = "1.0.1"
+description = "Structure-aware, statistically controlled LLM workload construction"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "pydantic>=2.10,<3", "numpy>=2,<3", "scipy>=1.14,<2",
+  "pyarrow>=18", "duckdb>=1.1,<2", "PyYAML>=6,<7", "httpx>=0.28,<1",
+  "tokenizers>=0.21,<1", "zstandard>=0.23,<1",
+  "jinja2>=3.1.5,<4",
+]
+
+[project.urls]
+Repository = "https://github.com/SpiritLotus22/AgentGen"
+Documentation = "https://github.com/SpiritLotus22/AgentGen/blob/main/docs/USAGE.md"
+
+[project.scripts]
+agentgen = "agentgen.cli:main"
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.9,<4"]
+
+[dependency-groups]
+dev = ["pytest>=8", "hypothesis>=6", "psutil>=6", "ruff>=0.11", "hatchling==1.33.0"]
+integration = ["ruamel.yaml>=0.18", "rich>=13", "orjson>=3", "msgspec>=0.19", "pydantic-settings>=2.10", "aiofiles>=24", "jinja2>=3.1.5", "cyclopts==4.25.3", "aiohttp>=3", "pillow>=12", "ffmpeg-python>=0.2"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentgen"]
+
+# Keep historical reports, local datasets and audit checkouts out of source releases.
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src/agentgen", "/tests", "/schemas",
+    "/examples", "/configs/quickstart-azure.json", "/configs/workloads",
+    "/configs/radix/squad.json", "/configs/radix/rag.yaml", "/configs/radix/prefix-trees.yaml",
+    "/configs/radix/fidelity.yaml",
+    "/scripts/verify_aiperf.py", "/scripts/install_locked.py",
+    "/README.md", "/CONTRIBUTING.md", "/docs/*.md", "/uv.lock",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "real_data: requires downloaded immutable data",
+    "performance: explicit scale/resource test",
+    "integration: requires the pinned third-party AIPerf checkout and integration dependencies",
+]
+
+[tool.ruff.lint]
+extend-select = ["E4", "E7", "E9", "F", "I", "B023"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

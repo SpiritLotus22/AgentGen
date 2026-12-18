@@ -1,0 +1,29 @@
+{
+  "name": "wildchat-frozen-histories",
+  "sources": [
+    "outputs/chat/corpus"
+  ],
+  "target": {
+    "count": 65,
+    "sampling_unit": "session",
+    "count_unit": "sampling_unit",
+    "seed": 20261216,
+    "with_replacement": false
+  },
+  "execution": {
+    "profiles": [
+      "content_replay"
+    ],
+    "tokenizer": "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775",
+    "output_policy": "live_generation",
+    "template": "sha256:cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+  },
+  "arrival": {
+    "process": "poisson",
+    "rate": 5,
+    "driver": "session",
+    "seed": 20261216
+  },
+  "sampling_method": "random",
+  "max_metadata_requests": 50000
+}

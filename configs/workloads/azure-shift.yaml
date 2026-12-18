@@ -1,0 +1,9 @@
+name: explicit-length-counterfactual
+sources: [data/processed/quickstart-azure]
+requests: 100
+selection: {seed: 20261216, time_limit_s: 10}
+input_length: {mean: 55100, p90: 55378, p99: 58096}
+output_length: {mean: 250}
+recipes:
+  - []
+  - [{method: length_shift, input_delta: 54000}]

@@ -1,0 +1,11 @@
+# Pass --reference data/processed/quickstart-azure to use the full observed clock.
+method: bootstrap
+rate: reference
+seed: 20261218
+block_gaps: 8
+budget: 256
+bin_us: 1000000
+bounds:
+  fano: [1.0, 2.0]
+  acf1: [0.1, 0.4]
+  gap_ks: [0, 0.1]

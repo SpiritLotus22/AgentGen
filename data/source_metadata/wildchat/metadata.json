@@ -1,0 +1,629 @@
+{
+  "repo": "allenai/WildChat-1M",
+  "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+  "info": {
+    "_id": "66347aa61500e67c72dedeb0",
+    "id": "allenai/WildChat-1M",
+    "author": "allenai",
+    "sha": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+    "lastModified": "2026-12-04T06:39:26.000Z",
+    "private": false,
+    "gated": false,
+    "disabled": false,
+    "tags": [
+      "task_categories:text-generation",
+      "task_categories:question-answering",
+      "license:odc-by",
+      "size_categories:100K<n<1M",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2405.01470",
+      "arxiv:2409.03753",
+      "arxiv:2406.13706",
+      "region:us",
+      "instruction-finetuning"
+    ],
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for WildChat\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\n\nPaper: https://arxiv.org/abs/2405.01470\n\nInteractive Search Tool: https://wildvisualizer.com (paper)\n\nLicense: ODC-BY\n\nLanguage(s) (NLP): multi-lingual\n\nPoint of Contact: Yuntian Deng\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nWildChat is a collection of 1 million conversations between human users and ChatGPT, alongside demographic data, including state, country, hashed IP addresses, and request headers. We collected WildChat\u2026 See the full description on the dataset page: https://huggingface.co/datasets/allenai/WildChat-1M.",
+    "downloads": 46875,
+    "likes": 516,
+    "cardData": {
+      "license": "odc-by",
+      "size_categories": [
+        "1M<n<10M"
+      ],
+      "task_categories": [
+        "text-generation",
+        "question-answering",
+        "text2text-generation"
+      ],
+      "pretty_name": "WildChat-1M",
+      "dataset_info": {
+        "features": [
+          {
+            "name": "conversation_hash",
+            "dtype": "string"
+          },
+          {
+            "name": "model",
+            "dtype": "string"
+          },
+          {
+            "name": "timestamp",
+            "dtype": "timestamp[us, tz=UTC]"
+          },
+          {
+            "name": "conversation",
+            "list": [
+              {
+                "name": "content",
+                "dtype": "string"
+              },
+              {
+                "name": "country",
+                "dtype": "string"
+              },
+              {
+                "name": "hashed_ip",
+                "dtype": "string"
+              },
+              {
+                "name": "header",
+                "struct": [
+                  {
+                    "name": "accept-language",
+                    "dtype": "string"
+                  },
+                  {
+                    "name": "user-agent",
+                    "dtype": "string"
+                  }
+                ]
+              },
+              {
+                "name": "language",
+                "dtype": "string"
+              },
+              {
+                "name": "redacted",
+                "dtype": "bool"
+              },
+              {
+                "name": "role",
+                "dtype": "string"
+              },
+              {
+                "name": "state",
+                "dtype": "string"
+              },
+              {
+                "name": "timestamp",
+                "dtype": "timestamp[us, tz=UTC]"
+              },
+              {
+                "name": "toxic",
+                "dtype": "bool"
+              },
+              {
+                "name": "turn_identifier",
+                "dtype": "int64"
+              }
+            ]
+          },
+          {
+            "name": "turn",
+            "dtype": "int64"
+          },
+          {
+            "name": "language",
+            "dtype": "string"
+          },
+          {
+            "name": "openai_moderation",
+            "list": [
+              {
+                "name": "categories",
+                "struct": [
+                  {
+                    "name": "harassment",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "harassment/threatening",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "harassment_threatening",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "hate",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "hate/threatening",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "hate_threatening",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "self-harm",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "self-harm/instructions",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "self-harm/intent",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "self_harm",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "self_harm_instructions",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "self_harm_intent",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "sexual",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "sexual/minors",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "sexual_minors",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "violence",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "violence/graphic",
+                    "dtype": "bool"
+                  },
+                  {
+                    "name": "violence_graphic",
+                    "dtype": "bool"
+                  }
+                ]
+              },
+              {
+                "name": "category_scores",
+                "struct": [
+                  {
+                    "name": "harassment",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "harassment/threatening",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "harassment_threatening",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "hate",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "hate/threatening",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "hate_threatening",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "self-harm",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "self-harm/instructions",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "self-harm/intent",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "self_harm",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "self_harm_instructions",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "self_harm_intent",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "sexual",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "sexual/minors",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "sexual_minors",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "violence",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "violence/graphic",
+                    "dtype": "float64"
+                  },
+                  {
+                    "name": "violence_graphic",
+                    "dtype": "float64"
+                  }
+                ]
+              },
+              {
+                "name": "flagged",
+                "dtype": "bool"
+              }
+            ]
+          },
+          {
+            "name": "detoxify_moderation",
+            "list": [
+              {
+                "name": "identity_attack",
+                "dtype": "float64"
+              },
+              {
+                "name": "insult",
+                "dtype": "float64"
+              },
+              {
+                "name": "obscene",
+                "dtype": "float64"
+              },
+              {
+                "name": "severe_toxicity",
+                "dtype": "float64"
+              },
+              {
+                "name": "sexual_explicit",
+                "dtype": "float64"
+              },
+              {
+                "name": "threat",
+                "dtype": "float64"
+              },
+              {
+                "name": "toxicity",
+                "dtype": "float64"
+              }
+            ]
+          },
+          {
+            "name": "toxic",
+            "dtype": "bool"
+          },
+          {
+            "name": "redacted",
+            "dtype": "bool"
+          },
+          {
+            "name": "state",
+            "dtype": "string"
+          },
+          {
+            "name": "country",
+            "dtype": "string"
+          },
+          {
+            "name": "hashed_ip",
+            "dtype": "string"
+          },
+          {
+            "name": "header",
+            "struct": [
+              {
+                "name": "accept-language",
+                "dtype": "string"
+              },
+              {
+                "name": "user-agent",
+                "dtype": "string"
+              }
+            ]
+          }
+        ],
+        "splits": [
+          {
+            "name": "train",
+            "num_bytes": 6844304675.030628,
+            "num_examples": 837987
+          }
+        ],
+        "download_size": 3360224054,
+        "dataset_size": 6844304675.030628
+      },
+      "configs": [
+        {
+          "config_name": "default",
+          "data_files": [
+            {
+              "split": "train",
+              "path": "data/train-*"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "instruction-finetuning"
+      ]
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE.md"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "data/train-00000-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00001-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00002-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00003-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00004-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00005-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00006-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00007-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00008-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00009-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00010-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00011-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00012-of-00014.parquet"
+      },
+      {
+        "rfilename": "data/train-00013-of-00014.parquet"
+      }
+    ],
+    "createdAt": "2024-05-03T05:48:22.000Z",
+    "usedStorage": 19197846119
+  },
+  "tree": [
+    {
+      "type": "directory",
+      "oid": "8a2a96ed033c65ca9fba0672b5b14a1ec631f86a",
+      "size": 0,
+      "path": "data"
+    },
+    {
+      "type": "file",
+      "oid": "28df5f900b358436f0267334b3e3e9af33f917ba",
+      "size": 2307,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "734f874fb9d604f6dc075b84076e546c2dd46599",
+      "size": 19947,
+      "path": "LICENSE.md"
+    },
+    {
+      "type": "file",
+      "oid": "61242a8834255c49fc7a3abe785428c1fb84011f",
+      "size": 11259,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "65b875f48f2714d5ffb2cdb45015fae185e31b59",
+      "size": 230174129,
+      "lfs": {
+        "oid": "26f20268b34238aa38fe898eed618232c1f6be52371ea398e1bbd983f15c1882",
+        "size": 230174129,
+        "pointerSize": 134
+      },
+      "xetHash": "3a9d8c140e21824ec28550cd3aeb4b5ba219ffdeb354dabe0a0f12ddc5085f0d",
+      "path": "data/train-00000-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "81640c7e877d8848f6fa6034828b0b17b24a164e",
+      "size": 215399142,
+      "lfs": {
+        "oid": "f10fa35bb52703baad5e3177d3382d63b855fce9e9d1b9ab1fe2f0e762464f2a",
+        "size": 215399142,
+        "pointerSize": 134
+      },
+      "xetHash": "9aa9f69a7cf2b8d7e0bc807d81be4b98923e314b7dce6ceaa0cc6d39d9d10a5e",
+      "path": "data/train-00001-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f86f77d85219500deb27530464d118ce4eeaef40",
+      "size": 205701692,
+      "lfs": {
+        "oid": "9a4912ec14c1012970f57b6710518dda17dbf6cdfb9b6e694880f5456b0b031f",
+        "size": 205701692,
+        "pointerSize": 134
+      },
+      "xetHash": "1a5bb2b0b4fb24929fda23734640331701edf3469ba1df631f26e48d02c514ce",
+      "path": "data/train-00002-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "76012c1a5359fbcf196606084e7c7563af8a077e",
+      "size": 216891660,
+      "lfs": {
+        "oid": "3f2d50ee227e32848f6c4fdb0f8ea543b379b2219bec72be9446e232d3d2a670",
+        "size": 216891660,
+        "pointerSize": 134
+      },
+      "xetHash": "3111df9c078671223f73124c099c9f2ce3b2b2207ddd0131824d0cd6dc37dc75",
+      "path": "data/train-00003-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "bac6d1090c2ddd929c95b404fc52f6d2ca0da78c",
+      "size": 208292393,
+      "lfs": {
+        "oid": "08c7e0c31edc120606d67cfa82486471d82945a7a414761501ea44b1ab0cd804",
+        "size": 208292393,
+        "pointerSize": 134
+      },
+      "xetHash": "ca6cbb547a7be0d78202a8adaaedff8436a1a66a5755f99ff4796f83e100e654",
+      "path": "data/train-00004-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5d59cf772b285628fb55fdf07a4d642368d52a30",
+      "size": 200855598,
+      "lfs": {
+        "oid": "1caab40d8d4f01d76d8e1fa03e80f31b2f4d8b8b4c47cb3aa0280f4467e04555",
+        "size": 200855598,
+        "pointerSize": 134
+      },
+      "xetHash": "c5cf0465af3e776f1324d7b9acedfd7bcc3fc8b1a8009a12af66b561bbe0ad26",
+      "path": "data/train-00005-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "30de23395b2429e804f6f17582dea385a5f06ac4",
+      "size": 189507683,
+      "lfs": {
+        "oid": "0bd2fff31c74feb6b44b0397b4e7ab6285dd69ccbe4cc8b5f19c42cdbf691303",
+        "size": 189507683,
+        "pointerSize": 134
+      },
+      "xetHash": "bfc131053f58af7098dfad19899f977166e8ab6e014be1bea1bcf58c92af1167",
+      "path": "data/train-00006-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "bafb66ebb92bb8abf704e7197da121cab75376f5",
+      "size": 188410403,
+      "lfs": {
+        "oid": "f498ea6771be5bf00d259ec76bd9fba51ceaa99c76147a0bb95fd7fa1769b984",
+        "size": 188410403,
+        "pointerSize": 134
+      },
+      "xetHash": "c5005b6666555e179a8867df76eca919e07beed481eab35a46e35a22098b4a90",
+      "path": "data/train-00007-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5a8b239c87b5732db366cbf7944dc5ec7fa1db78",
+      "size": 180994027,
+      "lfs": {
+        "oid": "a69578183dde5de1aa94134da2d7c2d13f00d88a577ef91140a492fbbbf10792",
+        "size": 180994027,
+        "pointerSize": 134
+      },
+      "xetHash": "720ecfb25dc1290dbcc209b0ac7cb494427e927b39da54a89d19919ce3621ef5",
+      "path": "data/train-00008-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "381e9c16b43cc9fe7c433d20fd34918de3b4986e",
+      "size": 268963848,
+      "lfs": {
+        "oid": "d2eb8868323274c60c9fd5437eaf2159a08ac278598b1197bc20ac04c633648a",
+        "size": 268963848,
+        "pointerSize": 134
+      },
+      "xetHash": "ba7292ca06b2ec35cd5e798793baa33576af1285313f1e0ddb4b585a38d766e2",
+      "path": "data/train-00009-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f3a6f39a9d72688c1db37f9df27331ea614c86ac",
+      "size": 336477988,
+      "lfs": {
+        "oid": "328b0d702d91ffd47e51aff2de56d74d0f2b874a31f2530f1948474a582f0467",
+        "size": 336477988,
+        "pointerSize": 134
+      },
+      "xetHash": "d7cca0fa7d8219c8b57b16191d5b8e856e1d38d74a2d5e9c5a0c3314834f65fa",
+      "path": "data/train-00010-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b06f084534ce7d16557af6b1f73558ed1dd8ccd4",
+      "size": 299818606,
+      "lfs": {
+        "oid": "a458b915aeab7a4a81bd18770f33c3ebb908c91e67d916db5525819c88dbe778",
+        "size": 299818606,
+        "pointerSize": 134
+      },
+      "xetHash": "60b345b21818b5167a6e87929bf0494df09ad16a732743c05ae6fd64ea13962f",
+      "path": "data/train-00011-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8a8e646b32eed027d43659cde625dca9cca87782",
+      "size": 282697282,
+      "lfs": {
+        "oid": "5353f1a829ac86de165c2fb537a30d7d756259dbe37a8a0fa6ec791321a37d6e",
+        "size": 282697282,
+        "pointerSize": 134
+      },
+      "xetHash": "7646909dd31829ad4231b39ed9b94c5bd93ffb4a7b5469877608095253eb36b3",
+      "path": "data/train-00012-of-00014.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "471ea1d0d7148523063db2d274ad6f1de76dfcf6",
+      "size": 336039603,
+      "lfs": {
+        "oid": "440be579bf012a6e98d179b8dd0bedd73634e5527f7000c067d19c88b5cefa6c",
+        "size": 336039603,
+        "pointerSize": 134
+      },
+      "xetHash": "be3a47914a96b4d4ca981f047b234d6622dfd742893c5c9ac9192e54bdb46755",
+      "path": "data/train-00013-of-00014.parquet"
+    }
+  ]
+}

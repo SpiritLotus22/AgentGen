@@ -1,0 +1,806 @@
+{
+  "$defs": {
+    "ArrivalSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "process": {
+          "enum": [
+            "recorded",
+            "poisson",
+            "gamma",
+            "piecewise",
+            "window_bootstrap",
+            "repeat_jitter"
+          ],
+          "title": "Process",
+          "type": "string"
+        },
+        "driver": {
+          "default": "request",
+          "enum": [
+            "request",
+            "session",
+            "turn"
+          ],
+          "title": "Driver",
+          "type": "string"
+        },
+        "seed": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "rate": {
+          "default": 1.0,
+          "minimum": 0,
+          "title": "Rate",
+          "type": "number"
+        },
+        "cv": {
+          "default": 1.0,
+          "minimum": 0,
+          "title": "Cv",
+          "type": "number"
+        },
+        "count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Count"
+        },
+        "horizon_us": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Horizon Us"
+        },
+        "start_us": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Start Us",
+          "type": "integer"
+        },
+        "first_at_zero": {
+          "default": false,
+          "title": "First At Zero",
+          "type": "boolean"
+        },
+        "max_events": {
+          "default": 1000000,
+          "exclusiveMinimum": 0,
+          "title": "Max Events",
+          "type": "integer"
+        },
+        "recorded_us": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Recorded Us",
+          "type": "array"
+        },
+        "time_info": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TimeInfo"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "alignment": {
+          "default": "preserve",
+          "enum": [
+            "preserve",
+            "zero"
+          ],
+          "title": "Alignment",
+          "type": "string"
+        },
+        "segments": {
+          "items": {
+            "$ref": "#/$defs/RateSegment"
+          },
+          "title": "Segments",
+          "type": "array"
+        },
+        "windows": {
+          "items": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array"
+          },
+          "title": "Windows",
+          "type": "array"
+        },
+        "window_width_us": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Window Width Us"
+        },
+        "window_count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Window Count"
+        },
+        "jitter_us": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Jitter Us",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "process"
+      ],
+      "title": "ArrivalSpec",
+      "type": "object"
+    },
+    "ExecutionProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "profiles": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Profiles",
+          "type": "array"
+        },
+        "target_model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Model"
+        },
+        "tokenizer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tokenizer"
+        },
+        "template": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Template"
+        },
+        "context_limit": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Limit"
+        },
+        "output_policy": {
+          "default": "fixed_length_for_reference_simulation",
+          "enum": [
+            "fixed_length_for_reference_simulation",
+            "live_generation",
+            "backend_fixed_length",
+            "approximate"
+          ],
+          "title": "Output Policy",
+          "type": "string"
+        },
+        "context_policy": {
+          "default": "fixed_input",
+          "enum": [
+            "fixed_input",
+            "live_output"
+          ],
+          "title": "Context Policy",
+          "type": "string"
+        },
+        "mtp": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mtp"
+        },
+        "initial_state": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/InitialStateRecipe"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "ExecutionProfile",
+      "type": "object"
+    },
+    "InitialStateRecipe": {
+      "additionalProperties": false,
+      "description": "Versioned, finite initialization recipe; no runtime cache-hit assertions.",
+      "properties": {
+        "version": {
+          "const": "1",
+          "default": "1",
+          "title": "Version",
+          "type": "string"
+        },
+        "mode": {
+          "default": "cold",
+          "enum": [
+            "cold",
+            "warmup",
+            "session_offset",
+            "explicit_context"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "measurement_start_us": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Measurement Start Us"
+        },
+        "measurement_end_us": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Measurement End Us"
+        },
+        "primer_request_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Primer Request Ids",
+          "type": "array"
+        },
+        "session_turn_offsets": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "title": "Session Turn Offsets",
+          "type": "object"
+        },
+        "random_seed": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Random Seed"
+        },
+        "random_algorithm": {
+          "const": "numpy.PCG64-session-offset-v1",
+          "default": "numpy.PCG64-session-offset-v1",
+          "title": "Random Algorithm",
+          "type": "string"
+        },
+        "offsets_resolved": {
+          "default": false,
+          "title": "Offsets Resolved",
+          "type": "boolean"
+        },
+        "boundary_times": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "title": "Boundary Times",
+          "type": "object"
+        },
+        "context_sequence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Sequence Ids",
+          "type": "array"
+        }
+      },
+      "title": "InitialStateRecipe",
+      "type": "object"
+    },
+    "PrefixDesign": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "const": "synthetic_fixed_input",
+          "title": "Mode",
+          "type": "string"
+        },
+        "shared_input_fraction": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Shared Input Fraction",
+          "type": "number"
+        },
+        "cross_session_share": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Cross Session Share",
+          "type": "number"
+        },
+        "absolute_tolerance": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Absolute Tolerance",
+          "type": "number"
+        },
+        "max_blocks": {
+          "default": 250000,
+          "exclusiveMinimum": 0,
+          "title": "Max Blocks",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mode",
+        "shared_input_fraction",
+        "cross_session_share",
+        "absolute_tolerance"
+      ],
+      "title": "PrefixDesign",
+      "type": "object"
+    },
+    "Preserve": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "joint",
+            "marginals"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "input_edges": {
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "title": "Input Edges",
+          "type": "array"
+        },
+        "output_edges": {
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "title": "Output Edges",
+          "type": "array"
+        },
+        "absolute_tolerance": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Absolute Tolerance",
+          "type": "number"
+        }
+      },
+      "required": [
+        "mode",
+        "input_edges",
+        "output_edges",
+        "absolute_tolerance"
+      ],
+      "title": "Preserve",
+      "type": "object"
+    },
+    "RateSegment": {
+      "additionalProperties": false,
+      "properties": {
+        "start_us": {
+          "minimum": 0,
+          "title": "Start Us",
+          "type": "integer"
+        },
+        "end_us": {
+          "exclusiveMinimum": 0,
+          "title": "End Us",
+          "type": "integer"
+        },
+        "rate": {
+          "minimum": 0,
+          "title": "Rate",
+          "type": "number"
+        },
+        "mixture": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Mixture",
+          "type": "object"
+        }
+      },
+      "required": [
+        "start_us",
+        "end_us",
+        "rate"
+      ],
+      "title": "RateSegment",
+      "type": "object"
+    },
+    "Refine": {
+      "additionalProperties": false,
+      "description": "Absolute Fidelity deltas to reduce, relative to the initial feasible sample.",
+      "properties": {
+        "metrics": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Metrics",
+          "type": "array"
+        },
+        "budget": {
+          "default": 512,
+          "maximum": 10000,
+          "minimum": 1,
+          "title": "Budget",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "metrics"
+      ],
+      "title": "Refine",
+      "type": "object"
+    },
+    "TimeInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "source_unit": {
+          "default": "unknown",
+          "title": "Source Unit",
+          "type": "string"
+        },
+        "resolution_us": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resolution Us"
+        },
+        "clock_domain": {
+          "default": "unknown",
+          "title": "Clock Domain",
+          "type": "string"
+        },
+        "event_semantics": {
+          "default": "unknown",
+          "title": "Event Semantics",
+          "type": "string"
+        },
+        "base": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Base"
+        },
+        "relative": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Relative"
+        },
+        "quantized": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quantized"
+        }
+      },
+      "title": "TimeInfo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "refine": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Refine"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "name": {
+      "default": "workload",
+      "title": "Name",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "target": {
+      "additionalProperties": true,
+      "title": "Target",
+      "type": "object"
+    },
+    "execution": {
+      "$ref": "#/$defs/ExecutionProfile"
+    },
+    "arrival": {
+      "$ref": "#/$defs/ArrivalSpec"
+    },
+    "kind": {
+      "default": "reference",
+      "title": "Kind",
+      "type": "string"
+    },
+    "filters": {
+      "additionalProperties": true,
+      "title": "Filters",
+      "type": "object"
+    },
+    "dependency_policy": {
+      "default": "closure",
+      "enum": [
+        "closure",
+        "reject"
+      ],
+      "title": "Dependency Policy",
+      "type": "string"
+    },
+    "window_us": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Window Us"
+    },
+    "stride_us": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Stride Us"
+    },
+    "candidate_limit": {
+      "default": 10000,
+      "exclusiveMinimum": 0,
+      "title": "Candidate Limit",
+      "type": "integer"
+    },
+    "max_metadata_requests": {
+      "default": 100000,
+      "exclusiveMinimum": 0,
+      "title": "Max Metadata Requests",
+      "type": "integer"
+    },
+    "sampling_method": {
+      "default": "constrained",
+      "enum": [
+        "constrained",
+        "random",
+        "stratified"
+      ],
+      "title": "Sampling Method",
+      "type": "string"
+    },
+    "stratification": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Stratification"
+    },
+    "clone_policies": {
+      "additionalProperties": {
+        "enum": [
+          "isolate",
+          "preserve"
+        ],
+        "type": "string"
+      },
+      "propertyNames": {
+        "enum": [
+          "private_policy",
+          "group_policy",
+          "unknown_policy"
+        ]
+      },
+      "title": "Clone Policies",
+      "type": "object"
+    },
+    "transforms": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Transforms",
+      "type": "array"
+    },
+    "allow_approximate": {
+      "default": false,
+      "title": "Allow Approximate",
+      "type": "boolean"
+    },
+    "length_policy": {
+      "default": "retain_source_semantics",
+      "title": "Length Policy",
+      "type": "string"
+    },
+    "composition_field": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Composition Field"
+    },
+    "selection_space": {
+      "default": "source",
+      "enum": [
+        "source",
+        "planned"
+      ],
+      "title": "Selection Space",
+      "type": "string"
+    },
+    "prefix_design": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PrefixDesign"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "preserve": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Preserve"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "sources",
+    "target"
+  ],
+  "title": "WorkloadSpec",
+  "type": "object"
+}

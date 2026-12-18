@@ -1,0 +1,8 @@
+name: nested-agent
+sources: [data/processed/agent-causal]
+sessions: 1
+selection: {seed: 20261216}
+constraints:
+  - {unit: session, feature: agent_count, estimator: mean, target: [2, 100]}
+execution: {profiles: [prefix_session_dag]}
+arrival: {process: poisson, driver: session, seed: 20261216}

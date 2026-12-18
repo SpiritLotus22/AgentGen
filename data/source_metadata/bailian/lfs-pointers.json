@@ -1,0 +1,23 @@
+{
+  "revision": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+  "pointers": [
+    {
+      "upstream_path": "qwen_coder_blksz_16.jsonl",
+      "oid": "sha256:3d74974cebb7bccb69b1ca6ea210a44d9a3033443c0271ed015327284dea1aff",
+      "size": 132054902,
+      "pointer_file_sha256": "5824588c79ee8ae9b8ca51c106f2ac195b1f8666027229c035b4550df77dd785"
+    },
+    {
+      "upstream_path": "qwen_traceA_blksz_16.jsonl",
+      "oid": "sha256:07cedc9ed8aff301994ac68ed4aede8123b7603673575eeba9dd677de663db17",
+      "size": 56354493,
+      "pointer_file_sha256": "836246f893b2304386bbb4f276214f9531ea93c88b9775ba3b02771e94634d99"
+    },
+    {
+      "upstream_path": "qwen_traceB_blksz_16.jsonl",
+      "oid": "sha256:68e3f98e2d601d60d0abf4b89bc8a3654372abab7b1cde6373a13d0054379d59",
+      "size": 96209982,
+      "pointer_file_sha256": "e5087a9596633d958e4461f6365ba2deb196844844c6ff4ffcb4c69e270dc5b2"
+    }
+  ]
+}

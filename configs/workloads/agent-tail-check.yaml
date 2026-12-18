@@ -1,0 +1,6 @@
+name: observed-context-support
+sources: [data/processed/agent-causal, data/processed/agent-extended]
+sessions: 10
+input_length:
+  p99: {target: 380000, absolute_tolerance: 19000}
+selection: {seed: 20261216}

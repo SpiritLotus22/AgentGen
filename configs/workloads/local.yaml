@@ -1,0 +1,7 @@
+# Draw 4 distinct rows. Verify the finite sample has exactly 512 mean input tokens.
+sources: [data/processed/local-demo]
+requests: 4
+input_length:
+  mean: {target: 512, absolute_tolerance: 0}
+selection: {seed: 17, with_replacement: false}
+arrival: {process: poisson, rate: 2, seed: 17}

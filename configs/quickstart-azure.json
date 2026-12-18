@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "name": "azure-request-quickstart",
+  "sources": ["data/processed/quickstart-azure"],
+  "target": {
+    "count": 64,
+    "sampling_unit": "request",
+    "count_unit": "request",
+    "seed": 7,
+    "with_replacement": false,
+    "min_unique": 64,
+    "constraints": [
+      {"feature": "input_length", "estimator": "mean", "unit": "request", "target": 1000, "absolute_tolerance": 100, "hard": true},
+      {"feature": "output_length", "estimator": "mean", "unit": "request", "target": 250, "absolute_tolerance": 25, "hard": true}
+    ]
+  },
+  "execution": {"profiles": ["length_open_loop"], "output_policy": "fixed_length_for_reference_simulation"},
+  "arrival": {"process": "recorded", "driver": "request", "alignment": "zero", "seed": 7},
+  "kind": "reference",
+  "sampling_method": "constrained",
+  "candidate_limit": 10000,
+  "max_metadata_requests": 100000
+}

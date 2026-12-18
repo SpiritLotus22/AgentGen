@@ -1,0 +1,16 @@
+base:
+  name: azure-correlation
+  sources: [data/processed/quickstart-azure]
+  requests: 100
+  selection: {seed: 20261216, time_limit_s: 12}
+  input_length: {mean: 1100, p90: 1378, p99: 4096}
+  output_length: {mean: 250}
+  joint:
+    isl_osl_correlation: {target: -0.3, absolute_tolerance: 0.03}
+  arrival: {process: poisson, rate: 2, seed: 20261216}
+grid:
+  joint.isl_osl_correlation.target: [-0.3, 0.0, 0.3]
+replicates: 2
+selection_mode: resample
+maximize: pearson
+shortlist: 3

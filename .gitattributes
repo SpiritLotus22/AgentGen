@@ -1,0 +1,4 @@
+# Keep pinned upstream snapshots and hash-sensitive fixtures byte-exact.
+/data/source_metadata/** -text
+/tests/fixtures/** -text
+*.sh text eol=lf

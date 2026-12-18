@@ -1,0 +1,13 @@
+# For tree_6/artifact in the real SQuAD prefix lab.
+method: bootstrap
+rate: 8
+seed: 20261218
+block_gaps: 8
+budget: 256
+prefix:
+  prefix_tokens: 256
+  page_size: 16
+  window_us: 1000000
+bounds:
+  within_window_fraction: [0.75, 1]
+  peak_tokens: [0, 7808]

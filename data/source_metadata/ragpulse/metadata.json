@@ -1,0 +1,47 @@
+{
+  "repo": "flashserve/RAGPulse",
+  "revision": "7da286becf0f049b2bcb1e5a11d9ba8eb638eff4",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1071,
+      "blob": "f5b3f6257bf8bafed1f7fb6e0154f7b01361023e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9615,
+      "blob": "2ab787d2595c0f36c3dbab56269397655fb9a5aa"
+    },
+    {
+      "path": "data/0_trace.jsonl",
+      "bytes": 9961760,
+      "blob": "a058ecc31c56648b20709a8c211f21dd97c7d08b"
+    },
+    {
+      "path": "data/1_sys_prompt.jsonl",
+      "bytes": 1399484,
+      "blob": "3f39300cf035fe37d6808db40f9450d61602c590"
+    },
+    {
+      "path": "data/2_passages.jsonl",
+      "bytes": 352301,
+      "blob": "f1af41bdd95f386146343d2c98d853b697df918d"
+    },
+    {
+      "path": "data/3_history.jsonl",
+      "bytes": 1431176,
+      "blob": "eabbe79a24f7517ea1f0695e8c30e1cb7cdf5c4a"
+    },
+    {
+      "path": "data/4_user_input.jsonl",
+      "bytes": 1333068,
+      "blob": "928b76b6ec5baa27975fc14dc3b80a6f95665a57"
+    },
+    {
+      "path": "data/5_web_search.jsonl",
+      "bytes": 291820,
+      "blob": "c83f95aa4b7e1bfbd7239898a170547c9004636e"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+base:
+  name: fixed-session-prefix
+  sources: [data/processed/agent-causal]
+  sessions: 4
+  selection: {seed: 20261216}
+  session: {mean_requests: 5}
+  prefix:
+    mode: synthetic_fixed_input
+    shared_input_fraction: 0.30
+    cross_session_share: 0.10
+    absolute_tolerance: 0.003
+  arrival: {process: poisson, driver: session, seed: 20261216}
+grid:
+  prefix.shared_input_fraction: [0.30, 0.45]
+  prefix.cross_session_share: [0.10, 0.20]
+selection_mode: fixed
+maximize: cross_session_share

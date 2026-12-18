@@ -1,0 +1,1417 @@
+{
+  "repo": "HarvardMadSys/chutes_workload",
+  "revision": "dad9a641e0c8ae54b1e9704a1e9a254063b02fb1",
+  "info": {
+    "id": 1357629902,
+    "node_id": "R_kgDOUOvJzg",
+    "name": "chutes_workload",
+    "full_name": "HarvardMadSys/chutes_workload",
+    "private": false,
+    "owner": {
+      "login": "HarvardMadSys",
+      "id": 206458167,
+      "node_id": "O_kgDODE5NNw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206458167?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/HarvardMadSys",
+      "html_url": "https://github.com/HarvardMadSys",
+      "followers_url": "https://api.github.com/users/HarvardMadSys/followers",
+      "following_url": "https://api.github.com/users/HarvardMadSys/following{/other_user}",
+      "gists_url": "https://api.github.com/users/HarvardMadSys/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/HarvardMadSys/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/HarvardMadSys/subscriptions",
+      "organizations_url": "https://api.github.com/users/HarvardMadSys/orgs",
+      "repos_url": "https://api.github.com/users/HarvardMadSys/repos",
+      "events_url": "https://api.github.com/users/HarvardMadSys/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/HarvardMadSys/received_events",
+      "type": "Organization",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "html_url": "https://github.com/HarvardMadSys/chutes_workload",
+    "description": "one-year LLM serving trace from Chutes ",
+    "fork": false,
+    "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload",
+    "forks_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/forks",
+    "keys_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/teams",
+    "hooks_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/hooks",
+    "issue_events_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/issues/events{/number}",
+    "events_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/events",
+    "assignees_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/assignees{/user}",
+    "branches_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/branches{/branch}",
+    "tags_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/tags",
+    "blobs_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/tags{/sha}",
+    "git_refs_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/refs{/sha}",
+    "trees_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees{/sha}",
+    "statuses_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/statuses/{sha}",
+    "languages_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/languages",
+    "stargazers_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/stargazers",
+    "contributors_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/contributors",
+    "subscribers_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/subscribers",
+    "subscription_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/subscription",
+    "commits_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/commits{/sha}",
+    "git_commits_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/commits{/sha}",
+    "comments_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/comments{/number}",
+    "issue_comment_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/issues/comments{/number}",
+    "contents_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/contents/{+path}",
+    "compare_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/compare/{base}...{head}",
+    "merges_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/merges",
+    "archive_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/{archive_format}{/ref}",
+    "downloads_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/downloads",
+    "issues_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/issues{/number}",
+    "pulls_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/pulls{/number}",
+    "milestones_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/milestones{/number}",
+    "notifications_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/notifications{?since,all,participating}",
+    "labels_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/labels{/name}",
+    "releases_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/releases{/id}",
+    "deployments_url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/deployments",
+    "created_at": "2026-09-04T22:06:48Z",
+    "updated_at": "2026-11-09T02:27:58Z",
+    "pushed_at": "2026-10-17T02:05:15Z",
+    "git_url": "git://github.com/HarvardMadSys/chutes_workload.git",
+    "ssh_url": "git@github.com:HarvardMadSys/chutes_workload.git",
+    "clone_url": "https://github.com/HarvardMadSys/chutes_workload.git",
+    "svn_url": "https://github.com/HarvardMadSys/chutes_workload",
+    "homepage": "",
+    "size": 12433,
+    "stargazers_count": 42,
+    "watchers_count": 42,
+    "language": "Python",
+    "has_issues": true,
+    "has_projects": true,
+    "has_downloads": false,
+    "has_wiki": true,
+    "has_pages": false,
+    "has_discussions": false,
+    "forks_count": 1,
+    "mirror_url": null,
+    "archived": false,
+    "disabled": false,
+    "open_issues_count": 0,
+    "license": null,
+    "allow_forking": true,
+    "is_template": false,
+    "web_commit_signoff_required": false,
+    "has_pull_requests": true,
+    "pull_request_creation_policy": "all",
+    "topics": [
+      "inference",
+      "llm",
+      "sglang",
+      "traces",
+      "vllm"
+    ],
+    "visibility": "public",
+    "forks": 1,
+    "open_issues": 0,
+    "watchers": 42,
+    "default_branch": "main",
+    "temp_clone_token": null,
+    "custom_properties": {},
+    "organization": {
+      "login": "HarvardMadSys",
+      "id": 206458167,
+      "node_id": "O_kgDODE5NNw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206458167?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/HarvardMadSys",
+      "html_url": "https://github.com/HarvardMadSys",
+      "followers_url": "https://api.github.com/users/HarvardMadSys/followers",
+      "following_url": "https://api.github.com/users/HarvardMadSys/following{/other_user}",
+      "gists_url": "https://api.github.com/users/HarvardMadSys/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/HarvardMadSys/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/HarvardMadSys/subscriptions",
+      "organizations_url": "https://api.github.com/users/HarvardMadSys/orgs",
+      "repos_url": "https://api.github.com/users/HarvardMadSys/repos",
+      "events_url": "https://api.github.com/users/HarvardMadSys/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/HarvardMadSys/received_events",
+      "type": "Organization",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "network_count": 1,
+    "subscribers_count": 0
+  },
+  "tree": {
+    "sha": "dad9a641e0c8ae54b1e9704a1e9a254063b02fb1",
+    "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/dad9a641e0c8ae54b1e9704a1e9a254063b02fb1",
+    "tree": [
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0bf37b896756165ce5a9debc0686126d323987d7",
+        "size": 719,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/0bf37b896756165ce5a9debc0686126d323987d7"
+      },
+      {
+        "path": "Makefile",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b0c59ab493801ba10ba5d588cc5dbd938b60409d",
+        "size": 2774,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/b0c59ab493801ba10ba5d588cc5dbd938b60409d"
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aaf4d51f4310ad0309dd60422fd9eaf95f648f95",
+        "size": 5035,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/aaf4d51f4310ad0309dd60422fd9eaf95f648f95"
+      },
+      {
+        "path": "config",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d35fbe1f1d3e1a00cb32796a250809e02ebce120",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/d35fbe1f1d3e1a00cb32796a250809e02ebce120"
+      },
+      {
+        "path": "config/cachesim.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "996afe36c1ad3d5d6e500fdee800aecd74b3364d",
+        "size": 705,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/996afe36c1ad3d5d6e500fdee800aecd74b3364d"
+      },
+      {
+        "path": "config/figure20.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d7203e7d15ae09360638462b895107d9697f87bd",
+        "size": 4625,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/d7203e7d15ae09360638462b895107d9697f87bd"
+      },
+      {
+        "path": "config/figures.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5e8766e442da2943c567acd65f71d2e283540753",
+        "size": 2774,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/5e8766e442da2943c567acd65f71d2e283540753"
+      },
+      {
+        "path": "config/highlight_models.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6b2bc0fd9bdb2007de1812d21e081741aa35ed7e",
+        "size": 177,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/6b2bc0fd9bdb2007de1812d21e081741aa35ed7e"
+      },
+      {
+        "path": "config/workload.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "30c13f1c86a20aba436beadc038762b2562533cc",
+        "size": 1320,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/30c13f1c86a20aba436beadc038762b2562533cc"
+      },
+      {
+        "path": "data",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "20e6d294a6afb933d7258b937c40550b7c8209ec",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/20e6d294a6afb933d7258b937c40550b7c8209ec"
+      },
+      {
+        "path": "data/caching",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6fbeb59441bf87f79678d80ef38740bfd01c39b4",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/6fbeb59441bf87f79678d80ef38740bfd01c39b4"
+      },
+      {
+        "path": "data/caching/results.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1152f51f8398e41036850415696696d9952d4a83",
+        "size": 20250,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/1152f51f8398e41036850415696696d9952d4a83"
+      },
+      {
+        "path": "data/paper",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3c95d330e031a63d7ec5d4a0ada4ce0b947c031d",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/3c95d330e031a63d7ec5d4a0ada4ce0b947c031d"
+      },
+      {
+        "path": "data/paper/cache",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "98d6776a33356f405468bb1782accc796d014c07",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/98d6776a33356f405468bb1782accc796d014c07"
+      },
+      {
+        "path": "data/paper/cache/_cache_model_metric_autocorr_suite.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "05b46d0d0b167fb284e5a3b39dd7f3b996e73d4d",
+        "size": 1284053,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/05b46d0d0b167fb284e5a3b39dd7f3b996e73d4d"
+      },
+      {
+        "path": "data/paper/cache/avg_hit_rate_by_user_and_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0dabc49c9f1b551fb517d4be9c8103862310e1f8",
+        "size": 1254145,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/0dabc49c9f1b551fb517d4be9c8103862310e1f8"
+      },
+      {
+        "path": "data/paper/cache/daily_requests.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5b5afa9346742177756a5af1133b495cbfc319fe",
+        "size": 5552,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/5b5afa9346742177756a5af1133b495cbfc319fe"
+      },
+      {
+        "path": "data/paper/cache/daily_tokens.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0c431a23944b23b730a87fe7e68588251fe17819",
+        "size": 6095,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/0c431a23944b23b730a87fe7e68588251fe17819"
+      },
+      {
+        "path": "data/paper/cache/daily_unique_users_models.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ad5bfdffa2366cdfe5bfb6030d00933d4d03efcf",
+        "size": 6506,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/ad5bfdffa2366cdfe5bfb6030d00933d4d03efcf"
+      },
+      {
+        "path": "data/paper/cache/duration_p50_by_input_output.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1a9bcc442fa3bb83bcedc58a2f96ff53d93f247f",
+        "size": 107030,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/1a9bcc442fa3bb83bcedc58a2f96ff53d93f247f"
+      },
+      {
+        "path": "data/paper/cache/function_name_daily_requests.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9a3ec89a8d721bfe010ef323e9fdcd188a5987d7",
+        "size": 19057,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/9a3ec89a8d721bfe010ef323e9fdcd188a5987d7"
+      },
+      {
+        "path": "data/paper/cache/highlight_models.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f92d871055664e6d22536d67e30d76e8ff77ae6d",
+        "size": 3951,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f92d871055664e6d22536d67e30d76e8ff77ae6d"
+      },
+      {
+        "path": "data/paper/cache/hour_of_week_requests.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69b6b582dba680ce2e36568fae01bca57cee3535",
+        "size": 3940,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/69b6b582dba680ce2e36568fae01bca57cee3535"
+      },
+      {
+        "path": "data/paper/cache/iat_monthly_per_user.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f84c9a7d484cdc4796c2d9e85ceb2b8dd34014ae",
+        "size": 43240,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f84c9a7d484cdc4796c2d9e85ceb2b8dd34014ae"
+      },
+      {
+        "path": "data/paper/cache/iat_per_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "862d9ef7cf722a9aa7d11e02e3e087f0d8e9edf8",
+        "size": 665084,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/862d9ef7cf722a9aa7d11e02e3e087f0d8e9edf8"
+      },
+      {
+        "path": "data/paper/cache/latency_cdf_by_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3b18b2631801734d61c4334c0735a9ebbda335dc",
+        "size": 15303,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/3b18b2631801734d61c4334c0735a9ebbda335dc"
+      },
+      {
+        "path": "data/paper/cache/model_median_input_output.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "27310b1ce8170118d805ef98010c4ea7f852ed6f",
+        "size": 414116,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/27310b1ce8170118d805ef98010c4ea7f852ed6f"
+      },
+      {
+        "path": "data/paper/cache/model_requests_vs_users.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f40e369a4d8a1e0744c22119b08d8856525af8d5",
+        "size": 398410,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f40e369a4d8a1e0744c22119b08d8856525af8d5"
+      },
+      {
+        "path": "data/paper/cache/monthly_requests_tokens_by_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c8e9f2b90f94d3a264e1675926782332694e3cd1",
+        "size": 479434,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/c8e9f2b90f94d3a264e1675926782332694e3cd1"
+      },
+      {
+        "path": "data/paper/cache/monthly_token_percentiles.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "61893be7c927e02643485f218cc525c853d28a46",
+        "size": 8968,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/61893be7c927e02643485f218cc525c853d28a46"
+      },
+      {
+        "path": "data/paper/cache/pair_iat_quantiles_by_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2175343f027353be3939303230f196ca90cb8a8c",
+        "size": 1894464,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/2175343f027353be3939303230f196ca90cb8a8c"
+      },
+      {
+        "path": "data/paper/cache/prefill_frac_cdf_by_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7f73e03d1ae49f5827905edf893a63ce5b24d067",
+        "size": 7550,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/7f73e03d1ae49f5827905edf893a63ce5b24d067"
+      },
+      {
+        "path": "data/paper/cache/ratio_cdf_by_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bcd9ee2ea79333a4416f655bc457f9aa9a9d2020",
+        "size": 7099,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/bcd9ee2ea79333a4416f655bc457f9aa9a9d2020"
+      },
+      {
+        "path": "data/paper/cache/ratio_cdf_global.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "548068a5125de6f5a77efa01fc1a81367d8534d5",
+        "size": 3745,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/548068a5125de6f5a77efa01fc1a81367d8534d5"
+      },
+      {
+        "path": "data/paper/cache/request_hit_rate_cdf_by_input_length.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3a658451b5a5738ee1f8029cd0edb1b78576512e",
+        "size": 6536,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/3a658451b5a5738ee1f8029cd0edb1b78576512e"
+      },
+      {
+        "path": "data/paper/cache/request_hit_rate_cdf_by_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "439000f70a4e413b8b4f4c09fd3908958277184e",
+        "size": 6966,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/439000f70a4e413b8b4f4c09fd3908958277184e"
+      },
+      {
+        "path": "data/paper/cache/request_hit_rate_cdf_global.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49459cb7c4ac6d3aaf87b625b3d0606dde89daa5",
+        "size": 3561,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/49459cb7c4ac6d3aaf87b625b3d0606dde89daa5"
+      },
+      {
+        "path": "data/paper/cache/token_length_cdf_by_model.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "500a52e597cf217c2bc147aea9cce642fc9c247f",
+        "size": 7937,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/500a52e597cf217c2bc147aea9cce642fc9c247f"
+      },
+      {
+        "path": "data/paper/cache/token_length_cdf_global.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ec98101f057e104e9d1843806c42edea985ec86f",
+        "size": 6207,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/ec98101f057e104e9d1843806c42edea985ec86f"
+      },
+      {
+        "path": "data/paper/cache/ttft_by_input_cached.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "88b102da43984f2e71d2c7f531c603c1b06043a8",
+        "size": 29970,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/88b102da43984f2e71d2c7f531c603c1b06043a8"
+      },
+      {
+        "path": "data/paper/cache/ttft_p50_by_input_output.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4c824727c000fadeed949b76d0a78b287135f0aa",
+        "size": 113329,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/4c824727c000fadeed949b76d0a78b287135f0aa"
+      },
+      {
+        "path": "data/paper/cache/user_requests_distinct_models.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b2423fae3f099d736edbf20f81bca085c634a6b2",
+        "size": 1840446,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/b2423fae3f099d736edbf20f81bca085c634a6b2"
+      },
+      {
+        "path": "data/paper/chute_models.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8e2f347055a2e215cd74a0871bfd9331d4775ad1",
+        "size": 903549,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/8e2f347055a2e215cd74a0871bfd9331d4775ad1"
+      },
+      {
+        "path": "data/routing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3c4f50f74309f96576a4564eb98e9cedfb489e02",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/3c4f50f74309f96576a4564eb98e9cedfb489e02"
+      },
+      {
+        "path": "data/routing/figure20_sweep.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f964f4822603ca3429c9f38757e89736f6267403",
+        "size": 120037,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f964f4822603ca3429c9f38757e89736f6267403"
+      },
+      {
+        "path": "data/trace",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c493d31c0edb6b5fd973aaffad0dad44b8aeb1b2",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/c493d31c0edb6b5fd973aaffad0dad44b8aeb1b2"
+      },
+      {
+        "path": "data/trace/user_cohorts.parquet",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c2cd6dee59c6ed63ebb4ddb296345a79e1034d7e",
+        "size": 2671065,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/c2cd6dee59c6ed63ebb4ddb296345a79e1034d7e"
+      },
+      {
+        "path": "figures",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b9acc0dc1129cad38bcbb18d9950a2eba58217fb",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/b9acc0dc1129cad38bcbb18d9950a2eba58217fb"
+      },
+      {
+        "path": "figures/caching",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9e6b791eacf779e76159d19ed47d7a636a2a25ed",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/9e6b791eacf779e76159d19ed47d7a636a2a25ed"
+      },
+      {
+        "path": "figures/caching/fig_hit_ratio_deepseek_v32.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ccacd885f8f7c735a9aaa9f9e2eebd25e4ae169c",
+        "size": 19395,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/ccacd885f8f7c735a9aaa9f9e2eebd25e4ae169c"
+      },
+      {
+        "path": "figures/caching/fig_hit_ratio_minimax_m25.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e7ee26574fea696157bce48f63f405765463458b",
+        "size": 18888,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/e7ee26574fea696157bce48f63f405765463458b"
+      },
+      {
+        "path": "figures/paper",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3e97c93ecb7964bc0d6ea22a677192790a4c126e",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/3e97c93ecb7964bc0d6ea22a677192790a4c126e"
+      },
+      {
+        "path": "figures/paper/01_workload_overview",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d3870e7bf56705b1521b268ccdb8adce378a6e5b",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/d3870e7bf56705b1521b268ccdb8adce378a6e5b"
+      },
+      {
+        "path": "figures/paper/01_workload_overview/fig_daily_unique_models.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6bb31101cea325efde880a52fceb5f77fdfcefa4",
+        "size": 35153,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/6bb31101cea325efde880a52fceb5f77fdfcefa4"
+      },
+      {
+        "path": "figures/paper/01_workload_overview/fig_function_name_daily_requests.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d71f76491c9ce4445a3e7e9763a2c42750d04bdd",
+        "size": 86461,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/d71f76491c9ce4445a3e7e9763a2c42750d04bdd"
+      },
+      {
+        "path": "figures/paper/01_workload_overview/fig_request_rate_day.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f2c7224df130be47b66c598869b13c170fda218f",
+        "size": 32963,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f2c7224df130be47b66c598869b13c170fda218f"
+      },
+      {
+        "path": "figures/paper/01_workload_overview/fig_seasonality.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d8c23ebc170f819324473cac997716d084d473b3",
+        "size": 20184,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/d8c23ebc170f819324473cac997716d084d473b3"
+      },
+      {
+        "path": "figures/paper/01_workload_overview/fig_token_rate_day.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "085c1c05baeef1b8248e5944094b013a51dc35b2",
+        "size": 31813,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/085c1c05baeef1b8248e5944094b013a51dc35b2"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9a3ba343d680c128e039a06069816630d2f45198",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/9a3ba343d680c128e039a06069816630d2f45198"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_duration_p50_heatmap.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "44161605bb8e2f23060cdc5584e537d0c39f9aaa",
+        "size": 18393,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/44161605bb8e2f23060cdc5584e537d0c39f9aaa"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_latency_e2e_cdf_by_model.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b20216c9f1c36535ccae6b4c00e9776a2049cc79",
+        "size": 19370,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/b20216c9f1c36535ccae6b4c00e9776a2049cc79"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_output_input_ratio_cdf_by_model.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "335aa8cef611f66794a2c00c0a3d635f72d2ec43",
+        "size": 17781,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/335aa8cef611f66794a2c00c0a3d635f72d2ec43"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_prefill_fraction_cdf_by_model.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4f2cad3d44b905a4dd79d55d1d9abf85bf85478f",
+        "size": 17927,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/4f2cad3d44b905a4dd79d55d1d9abf85bf85478f"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_token_length_input_cdf_by_model.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "886edf92ab788927d9b42afcdf2181b4e8d1c200",
+        "size": 17937,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/886edf92ab788927d9b42afcdf2181b4e8d1c200"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_token_length_output_cdf_by_model.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6b0bc3e1d404bd2ac9d43728b6a0c850a2b5c93c",
+        "size": 17971,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/6b0bc3e1d404bd2ac9d43728b6a0c850a2b5c93c"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_ttft_heatmap_input_cached.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c8c7048e667fb9b33dd97897528c8044a01bdac4",
+        "size": 17278,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/c8c7048e667fb9b33dd97897528c8044a01bdac4"
+      },
+      {
+        "path": "figures/paper/02_token_shape_latency/fig_ttft_p50_heatmap_input_output.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2a3682b70fb210f8d17e4e98d63c290f0a0ac61a",
+        "size": 17697,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/2a3682b70fb210f8d17e4e98d63c290f0a0ac61a"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0d7325a31d7fdf8b9c03195dd6779ca1b742963e",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/0d7325a31d7fdf8b9c03195dd6779ca1b742963e"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution/fig_monthly_input_token_intervals.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8318a6170587b90954a82a0dbb7d7db08a8e240a",
+        "size": 12335,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/8318a6170587b90954a82a0dbb7d7db08a8e240a"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution/fig_monthly_output_token_intervals.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7aa63cda6402927dc0e628256507dd38ec78f76e",
+        "size": 12289,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/7aa63cda6402927dc0e628256507dd38ec78f76e"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution/fig_top10_model_monthly_request_share.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2a69f3e6dda0737a2a01c242c480824c85d03f8d",
+        "size": 13864,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/2a69f3e6dda0737a2a01c242c480824c85d03f8d"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution/fig_top10_model_monthly_share_legend.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bffee7a529e84ff2f885c2ee76a8220211789bba",
+        "size": 15755,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/bffee7a529e84ff2f885c2ee76a8220211789bba"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution/fig_top10_model_monthly_token_share.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "21c249e866aca6c5bb8bfddea754fb7fa2ecff73",
+        "size": 13574,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/21c249e866aca6c5bb8bfddea754fb7fa2ecff73"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution/fig_user_release_cohort_input_band.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e29f0d7606efd81ad531cb6e998049ca9ad29152",
+        "size": 14021,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/e29f0d7606efd81ad531cb6e998049ca9ad29152"
+      },
+      {
+        "path": "figures/paper/03_workload_evolution/fig_user_release_cohort_output_band.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "db1c55f81c0bab91f704d27977a136ecea325fb0",
+        "size": 13567,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/db1c55f81c0bab91f704d27977a136ecea325fb0"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ebb6306a55259fc670b46934c09a3bf0badf1375",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/ebb6306a55259fc670b46934c09a3bf0badf1375"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching/fig_iat_monthly_per_user_band.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1c979829a9975dfe405c5932653a6c146df7cfdf",
+        "size": 13205,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/1c979829a9975dfe405c5932653a6c146df7cfdf"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching/fig_iat_pair_ttl_coverage.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3c7c084a8ea8b1b374ac75a81ace51caac70dc4e",
+        "size": 13569,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/3c7c084a8ea8b1b374ac75a81ace51caac70dc4e"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching/fig_model_nreq_vs_avg_hitratio_hexbin.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cb11cf38502c973806dfd1ab068f89ee3d369062",
+        "size": 18250,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/cb11cf38502c973806dfd1ab068f89ee3d369062"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching/fig_per_user_iat_p50_by_model.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47a109b7d379b2cd6342df9047a96cf2c1b5e725",
+        "size": 13072,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/47a109b7d379b2cd6342df9047a96cf2c1b5e725"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching/fig_request_cached_fraction_cdf_by_input.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ef57fa4f5252b7c440c1ad7ca9f040a84c53995e",
+        "size": 14231,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/ef57fa4f5252b7c440c1ad7ca9f040a84c53995e"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching/fig_request_token_hit_rate_cdf_by_model.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b6a5c896d8484d52c8d71fc8299a403a6f13c861",
+        "size": 17084,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/b6a5c896d8484d52c8d71fc8299a403a6f13c861"
+      },
+      {
+        "path": "figures/paper/04_prefix_caching/fig_user_nreq_vs_avg_hitratio_hexbin.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9a9701383cc27aa92595cb6cc5959557b2fbc206",
+        "size": 23979,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/9a9701383cc27aa92595cb6cc5959557b2fbc206"
+      },
+      {
+        "path": "figures/paper/05_load_balancing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "432b914423a6d525cea89a094dacc1aa63d88fd3",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/432b914423a6d525cea89a094dacc1aa63d88fd3"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_active_instances.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "34bf11f8abcc016bdb26eb18499f83aceb372715",
+        "size": 16681,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/34bf11f8abcc016bdb26eb18499f83aceb372715"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_concurrency.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ec60255ca4aeaefd6153f421366d0ea876979aa4",
+        "size": 32154,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/ec60255ca4aeaefd6153f421366d0ea876979aa4"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_decode_p90_vs_load.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1ac8b6509e6ec6e3628c87982a153e59f379925e",
+        "size": 21412,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/1ac8b6509e6ec6e3628c87982a153e59f379925e"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_maxmean_tokens.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dac380b3717c85dc46381e67b1c20406122c52e7",
+        "size": 22757,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/dac380b3717c85dc46381e67b1c20406122c52e7"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_request_rate.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47d25399a63b60778e0558f2a39b524a9dce32b4",
+        "size": 22567,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/47d25399a63b60778e0558f2a39b524a9dce32b4"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_ttft_p90_vs_load.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c669cf03acb354ed1c718c72db35531340b39ed0",
+        "size": 18804,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/c669cf03acb354ed1c718c72db35531340b39ed0"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_user_zoom_min.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "39eec362504a04a3f5f4e2d139bb04e0ac731f2e",
+        "size": 14986,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/39eec362504a04a3f5f4e2d139bb04e0ac731f2e"
+      },
+      {
+        "path": "figures/paper/05_load_balancing/fig_lb_user_zoom_top.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a363bd888c704de1f2ebefc6ec17e0ef2eb66792",
+        "size": 15004,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/a363bd888c704de1f2ebefc6ec17e0ef2eb66792"
+      },
+      {
+        "path": "figures/paper/06_users_models",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "cd4f72455bcd84a2b8b587d117e272e405cb9d15",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/cd4f72455bcd84a2b8b587d117e272e405cb9d15"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_model_heatmap_fixedxy_density.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "18cccd1f3e0599872a20fd093584e888daab8d1e",
+        "size": 17117,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/18cccd1f3e0599872a20fd093584e888daab8d1e"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_model_heatmap_fixedxy_scatter_colored_metrics.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8ccf614d24437034822a4f9a9297fb104430c392",
+        "size": 170099,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/8ccf614d24437034822a4f9a9297fb104430c392"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_model_median_input_output_heatmap.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9f1b07f9eb1335484a5c343ea8649f97cbab2891",
+        "size": 16845,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/9f1b07f9eb1335484a5c343ea8649f97cbab2891"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_model_raster_gpt_oss_20b.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1f478cbdf814c5613e5e1eefef05dc2b7d6c8126",
+        "size": 228839,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/1f478cbdf814c5613e5e1eefef05dc2b7d6c8126"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_model_raster_qwen3_next_80b.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d8d857b6d5b46dd14da711f51e5a971d947779f",
+        "size": 251560,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/7d8d857b6d5b46dd14da711f51e5a971d947779f"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_model_requests_vs_users_density.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "480f2340cdd9df1685e60f98964130db839e0086",
+        "size": 16533,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/480f2340cdd9df1685e60f98964130db839e0086"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_user_median_input_output_heatmap.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f97a2a7b3dd877ef3fd3292011144849239182b7",
+        "size": 19339,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f97a2a7b3dd877ef3fd3292011144849239182b7"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_user_raster_explore.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1a075246ade5aacc8d5f3c5523d936f0a04fe37a",
+        "size": 29143,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/1a075246ade5aacc8d5f3c5523d936f0a04fe37a"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_user_raster_periodic.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "321d1cbddd10e939fe5079907ba646cce56154dc",
+        "size": 30391,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/321d1cbddd10e939fe5079907ba646cce56154dc"
+      },
+      {
+        "path": "figures/paper/06_users_models/fig_user_requests_distinct_models_heatmap.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "96802efd1e825c4187189fc39727c29145fb262a",
+        "size": 20792,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/96802efd1e825c4187189fc39727c29145fb262a"
+      },
+      {
+        "path": "figures/routing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "403d427b16595bf25d6b30526df417a3a0839701",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/403d427b16595bf25d6b30526df417a3a0839701"
+      },
+      {
+        "path": "figures/routing/fig_routing_tradeoff.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e5a5b66c9f227d7ff27c584c0ed37d5fb515cb4d",
+        "size": 29900,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/e5a5b66c9f227d7ff27c584c0ed37d5fb515cb4d"
+      },
+      {
+        "path": "paper",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "809b369309d0861415bef286b3a751d77d87a00f",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/809b369309d0861415bef286b3a751d77d87a00f"
+      },
+      {
+        "path": "paper/01_workload_overview",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8c738ee1a360201c6742edebf9c95649cc741893",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/8c738ee1a360201c6742edebf9c95649cc741893"
+      },
+      {
+        "path": "paper/01_workload_overview/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6895f781cd7b591ddb43e7cc2a5ef2b2a8bb17ac",
+        "size": 2056,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/6895f781cd7b591ddb43e7cc2a5ef2b2a8bb17ac"
+      },
+      {
+        "path": "paper/01_workload_overview/reproduce.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8448a195dc889c02ef8dcc24406ee5512d48d187",
+        "size": 9315,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/8448a195dc889c02ef8dcc24406ee5512d48d187"
+      },
+      {
+        "path": "paper/02_token_shape_latency",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6cf1e5d4d335a4be80005ca289517d5d5a60e530",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/6cf1e5d4d335a4be80005ca289517d5d5a60e530"
+      },
+      {
+        "path": "paper/02_token_shape_latency/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "46c83a5e3c35f4f14e814bc8736da29499f3a5aa",
+        "size": 1765,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/46c83a5e3c35f4f14e814bc8736da29499f3a5aa"
+      },
+      {
+        "path": "paper/02_token_shape_latency/reproduce.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "10b90b1ed4b757455e1dfe10f744e44d3bc7f873",
+        "size": 24798,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/10b90b1ed4b757455e1dfe10f744e44d3bc7f873"
+      },
+      {
+        "path": "paper/03_workload_evolution",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8b210a1c28e5205abad24a05aa8d158b76cdb139",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/8b210a1c28e5205abad24a05aa8d158b76cdb139"
+      },
+      {
+        "path": "paper/03_workload_evolution/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "14d3d915f89d26a082349adebd89f6ceb038e977",
+        "size": 3121,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/14d3d915f89d26a082349adebd89f6ceb038e977"
+      },
+      {
+        "path": "paper/03_workload_evolution/reproduce.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e86559aa9184bf3963f3c87fe92c59d1440009a1",
+        "size": 17471,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/e86559aa9184bf3963f3c87fe92c59d1440009a1"
+      },
+      {
+        "path": "paper/04_prefix_caching",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "fe88c6edd6ff496c6940b4f48a42614b26aa68b7",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/fe88c6edd6ff496c6940b4f48a42614b26aa68b7"
+      },
+      {
+        "path": "paper/04_prefix_caching/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "27f19e61e68a3d62a81980b4bb807db283cbf64e",
+        "size": 2507,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/27f19e61e68a3d62a81980b4bb807db283cbf64e"
+      },
+      {
+        "path": "paper/04_prefix_caching/reproduce.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c437a5f716e03cf12ed41bda64f539073d403ab",
+        "size": 30872,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/7c437a5f716e03cf12ed41bda64f539073d403ab"
+      },
+      {
+        "path": "paper/05_load_balancing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8001b97d77cd5fdd765b64ccb3b626a5b5ddc3aa",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/8001b97d77cd5fdd765b64ccb3b626a5b5ddc3aa"
+      },
+      {
+        "path": "paper/05_load_balancing/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9308f684a918743b3091dc416b635cd0a88532c5",
+        "size": 2669,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/9308f684a918743b3091dc416b635cd0a88532c5"
+      },
+      {
+        "path": "paper/05_load_balancing/reproduce.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2b14bfceadbd7671c991c37c24debedb94429c58",
+        "size": 22048,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/2b14bfceadbd7671c991c37c24debedb94429c58"
+      },
+      {
+        "path": "paper/06_users_models",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "eea836366c466854fadef610be56a4bfac4faa5f",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/eea836366c466854fadef610be56a4bfac4faa5f"
+      },
+      {
+        "path": "paper/06_users_models/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9c22ebca39462c02bdd3cd9e878624e0cb593ebb",
+        "size": 3270,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/9c22ebca39462c02bdd3cd9e878624e0cb593ebb"
+      },
+      {
+        "path": "paper/06_users_models/reproduce.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9faa2e5ff0a5ef2396898fcd87ab5a5cec933851",
+        "size": 32257,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/9faa2e5ff0a5ef2396898fcd87ab5a5cec933851"
+      },
+      {
+        "path": "paper/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "15bc6deee530037879bfe280460677ca1761f9ac",
+        "size": 2347,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/15bc6deee530037879bfe280460677ca1761f9ac"
+      },
+      {
+        "path": "paper/_common.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f3f64ba58e2db956ec00c2b30e1657f721c081dd",
+        "size": 1264,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f3f64ba58e2db956ec00c2b30e1657f721c081dd"
+      },
+      {
+        "path": "paper/_paths.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c1609330703aacb753b6534409f7816977af698f",
+        "size": 1935,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/c1609330703aacb753b6534409f7816977af698f"
+      },
+      {
+        "path": "paper/check_figures.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ef02b05d554745f0abf33ffd5c0ddf8eed7401c4",
+        "size": 1267,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/ef02b05d554745f0abf33ffd5c0ddf8eed7401c4"
+      },
+      {
+        "path": "pipeline",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "7ea7ccb3be6bcfc165d181a0f2e6b6bf518fb34c",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/7ea7ccb3be6bcfc165d181a0f2e6b6bf518fb34c"
+      },
+      {
+        "path": "pipeline/caching",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b827274f068b16e98c445c9ab043e4b988ac1c5a",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/b827274f068b16e98c445c9ab043e4b988ac1c5a"
+      },
+      {
+        "path": "pipeline/caching/build_oracle_traces.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0ed7eae387718e16375c7e4397672499301e32c1",
+        "size": 3861,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/0ed7eae387718e16375c7e4397672499301e32c1"
+      },
+      {
+        "path": "pipeline/caching/patches",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "82f2685bedbec9ed080e6bd1e24e8c7157ccae94",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/82f2685bedbec9ed080e6bd1e24e8c7157ccae94"
+      },
+      {
+        "path": "pipeline/caching/patches/0001-kv-update-obj-size-on-hit.patch",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "45db42b8d8068e735f5f00d4ceb20600f0111c9c",
+        "size": 6431,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/45db42b8d8068e735f5f00d4ceb20600f0111c9c"
+      },
+      {
+        "path": "pipeline/caching/plot_hit_ratio.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6d3c667c9d7817a4a8778e58378b1049ce5d010a",
+        "size": 5715,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/6d3c667c9d7817a4a8778e58378b1049ce5d010a"
+      },
+      {
+        "path": "pipeline/caching/run_cachesim.sh",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "99e853c5ec5801f2074b051b94776e6fa5bb94c2",
+        "size": 7444,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/99e853c5ec5801f2074b051b94776e6fa5bb94c2"
+      },
+      {
+        "path": "pipeline/routing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ff4eaede70637a890441b30f8e4914fbb733cfc0",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/ff4eaede70637a890441b30f8e4914fbb733cfc0"
+      },
+      {
+        "path": "pipeline/routing/build_data.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bbb5fbf972979cab65ff8e8fdf2fb438794ba4e6",
+        "size": 5514,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/bbb5fbf972979cab65ff8e8fdf2fb438794ba4e6"
+      },
+      {
+        "path": "pipeline/routing/plot_tradeoff.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "565bc02f311cddcb94be252f12b396ebd53dea08",
+        "size": 7464,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/565bc02f311cddcb94be252f12b396ebd53dea08"
+      },
+      {
+        "path": "pipeline/routing/run_sweep.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "138d539b8e68d116a5b8862a956c08d601c40bd1",
+        "size": 8728,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/138d539b8e68d116a5b8862a956c08d601c40bd1"
+      },
+      {
+        "path": "pipeline/sessions",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "591c1a4695472fef6e2e92a01c116bdf481c6304",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/591c1a4695472fef6e2e92a01c116bdf481c6304"
+      },
+      {
+        "path": "pipeline/sessions/build_sessions.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b8152cb2f2385489cf3200f74eff44594756ada3",
+        "size": 2435,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/b8152cb2f2385489cf3200f74eff44594756ada3"
+      },
+      {
+        "path": "pyproject.toml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c298053e80e6ac7a76c07c53e7acd361b8d27b5a",
+        "size": 532,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/c298053e80e6ac7a76c07c53e7acd361b8d27b5a"
+      },
+      {
+        "path": "requirements.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "323f2c1536a59016f9b608fceb558674a2b63ad3",
+        "size": 228,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/323f2c1536a59016f9b608fceb558674a2b63ad3"
+      },
+      {
+        "path": "scripts",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c7ef878a79d809510555e836790ee52398849340",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/c7ef878a79d809510555e836790ee52398849340"
+      },
+      {
+        "path": "scripts/build_trace_view.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "20f1f12c34291c1cb73b3617c634d16c30e1abf6",
+        "size": 3541,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/20f1f12c34291c1cb73b3617c634d16c30e1abf6"
+      },
+      {
+        "path": "scripts/fetch_data.sh",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "4d9cdcbf61f11caf2e168bd6bfe341cbabf09cfe",
+        "size": 2133,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/4d9cdcbf61f11caf2e168bd6bfe341cbabf09cfe"
+      },
+      {
+        "path": "scripts/smoke_test.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "4562af4e6aa2d07fc378af57abbd8fc4515ead1b",
+        "size": 8593,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/4562af4e6aa2d07fc378af57abbd8fc4515ead1b"
+      },
+      {
+        "path": "scripts/verify_data.py",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "493d5b3df7404b311f3f6905abf3733183ee3e65",
+        "size": 2282,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/493d5b3df7404b311f3f6905abf3733183ee3e65"
+      },
+      {
+        "path": "src",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e86a8deaf222ed9393d86c140814135b47cb66fa",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/e86a8deaf222ed9393d86c140814135b47cb66fa"
+      },
+      {
+        "path": "src/chutes_sim",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "944747baba6c542aeacb1b42d8cd13cc997794d0",
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/trees/944747baba6c542aeacb1b42d8cd13cc997794d0"
+      },
+      {
+        "path": "src/chutes_sim/__init__.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f760b8f191932a0f52ebe4123b7145e141b5618f",
+        "size": 1074,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f760b8f191932a0f52ebe4123b7145e141b5618f"
+      },
+      {
+        "path": "src/chutes_sim/artifact.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9686aa07a02bfd15e3a215e32eb2991998afc4b1",
+        "size": 2391,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/9686aa07a02bfd15e3a215e32eb2991998afc4b1"
+      },
+      {
+        "path": "src/chutes_sim/cache.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4569c21ef154d9fd7dc1870246ad296d6cfd6325",
+        "size": 4530,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/4569c21ef154d9fd7dc1870246ad296d6cfd6325"
+      },
+      {
+        "path": "src/chutes_sim/config.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2d936d40a53c7b75df88a164d2b0129bbcbabe01",
+        "size": 2755,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/2d936d40a53c7b75df88a164d2b0129bbcbabe01"
+      },
+      {
+        "path": "src/chutes_sim/experiment.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "67f4723e1e176bfcc69e06a10f01ea77a9a0e42f",
+        "size": 9197,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/67f4723e1e176bfcc69e06a10f01ea77a9a0e42f"
+      },
+      {
+        "path": "src/chutes_sim/instance.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bc0ac5d009d1c736ab48b75d502050790b054466",
+        "size": 6167,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/bc0ac5d009d1c736ab48b75d502050790b054466"
+      },
+      {
+        "path": "src/chutes_sim/metrics.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f76d1ff2c2e5d3e4152c9e499ccd72fd23d7a730",
+        "size": 9368,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f76d1ff2c2e5d3e4152c9e499ccd72fd23d7a730"
+      },
+      {
+        "path": "src/chutes_sim/models.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a34a653f4ee83fbd98cdcf79086801998ab08171",
+        "size": 6445,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/a34a653f4ee83fbd98cdcf79086801998ab08171"
+      },
+      {
+        "path": "src/chutes_sim/policies.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f7b08f5609ac291e74fa33c68537d136c0b01b81",
+        "size": 6311,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/f7b08f5609ac291e74fa33c68537d136c0b01b81"
+      },
+      {
+        "path": "src/chutes_sim/runner.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "88741ce31fe354c627032b28a412824710bc6ea8",
+        "size": 6428,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/88741ce31fe354c627032b28a412824710bc6ea8"
+      },
+      {
+        "path": "src/chutes_sim/sessions.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "20c8c5af4916684460580a95a17399600fbc5e93",
+        "size": 8091,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/20c8c5af4916684460580a95a17399600fbc5e93"
+      },
+      {
+        "path": "src/chutes_sim/state.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4582c3f4464ea9290a4057542d7eb23f3e1bd9ae",
+        "size": 1733,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/4582c3f4464ea9290a4057542d7eb23f3e1bd9ae"
+      },
+      {
+        "path": "src/chutes_sim/writer.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ed3bc245d755e70c4428711a1a124dd8811fdcc3",
+        "size": 2158,
+        "url": "https://api.github.com/repos/HarvardMadSys/chutes_workload/git/blobs/ed3bc245d755e70c4428711a1a124dd8811fdcc3"
+      }
+    ],
+    "truncated": false
+  }
+}

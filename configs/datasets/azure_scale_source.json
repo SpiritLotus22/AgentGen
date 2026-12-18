@@ -1,0 +1,20 @@
+{
+  "source": "azure",
+  "source_release": "dataset-llm-2024",
+  "source_url": "https://github.com/Azure/AzurePublicDataset/releases/download/dataset-llm-2024/AzureLLMInferenceTrace_conv_1week.csv",
+  "source_byte_range": [
+    0,
+    41578481
+  ],
+  "rows": 1000000,
+  "source_fields": [
+    "TIMESTAMP",
+    "ContextTokens",
+    "GeneratedTokens"
+  ],
+  "sha256": "2210997eb3f8220939a4d805c4e6b8a74a988dd50bad5c670f797e4b4305c7c0",
+  "bytes": 41578481,
+  "etag": "\"0x8DEC0C583C1F614\"",
+  "selection": "first 1000000 source rows, header retained",
+  "license": "CC-BY-4.0"
+}

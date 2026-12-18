@@ -1,0 +1,26 @@
+{
+  "name": "radix-mooncake",
+  "sources": [
+    "data/processed/mooncake-conversation"
+  ],
+  "target": {
+    "count": 128,
+    "sampling_unit": "request",
+    "count_unit": "sampling_unit",
+    "seed": 20261216,
+    "with_replacement": false
+  },
+  "execution": {
+    "profiles": [
+      "prefix_open_loop"
+    ]
+  },
+  "arrival": {
+    "process": "recorded",
+    "alignment": "zero",
+    "driver": "request",
+    "seed": 20261216
+  },
+  "sampling_method": "random",
+  "max_metadata_requests": 50000
+}

@@ -1,0 +1,5 @@
+# Use only with measured observed_arrival_us in a single clock domain.
+sources: [data/processed/local-recorded]
+sampling_method: random
+target: {count: 4, seed: 17, with_replacement: false}
+arrival: {process: recorded, driver: request, alignment: zero}

@@ -1,0 +1,16 @@
+{
+  "name": "ragpulse-recorded-sessions",
+  "sources": ["data/processed/ragpulse"],
+  "target": {
+    "sampling_unit": "session",
+    "count_unit": "session",
+    "count": 64,
+    "with_replacement": false,
+    "seed": 20261216
+  },
+  "execution": {"profiles": ["length_open_loop"]},
+  "arrival": {"driver": "request", "process": "recorded", "alignment": "zero", "seed": 20261216},
+  "sampling_method": "random",
+  "kind": "reference",
+  "max_metadata_requests": 40000
+}

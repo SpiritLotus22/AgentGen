@@ -1,0 +1,8 @@
+# One verified answer passage plus sampled additional passages per question.
+top_k: 4
+shared_documents: 0
+popularity_exponent: 1.0
+seed: 17
+locality: original
+system_prompt: "Answer the question using the supplied documents."
+max_input_tokens: 4096

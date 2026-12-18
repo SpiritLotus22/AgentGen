@@ -1,0 +1,7 @@
+id,input_length,output_length,provenance
+r1,256,32,synthetic
+r2,768,96,synthetic
+r3,256,32,synthetic
+r4,768,96,synthetic
+r5,256,32,synthetic
+r6,768,96,synthetic

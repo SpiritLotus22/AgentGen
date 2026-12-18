@@ -1,0 +1,209 @@
+[
+  {
+    "source": "mooncake",
+    "raw": "data/raw/mooncake/04e8c66f1357cbaf680bb322e2eb7d73cafeb81c/conversation_trace.jsonl",
+    "revision": "04e8c66f1357cbaf680bb322e2eb7d73cafeb81c",
+    "corpus": "data/processed/mooncake-conversation",
+    "sha256": "b8cbb061a85206d729d91cdc2981f43c9e0d99209dce588d3af5f7934408b9df",
+    "requests": 12031,
+    "sessions": 0
+  },
+  {
+    "source": "chutes",
+    "raw": "data/raw/chutes/54028e725df855b5258bbba18843dbeb-170/row-group-00000.parquet",
+    "revision": "54028e725df855b5258bbba18843dbeb-170",
+    "corpus": "data/processed/chutes-rg0",
+    "sha256": "23cb10b2c72a7f42fe67d7d71f751e141c50833eb71001f3fdd4ea97a8b7fe52",
+    "requests": 1001472,
+    "sessions": 0
+  },
+  {
+    "source": "wildchat",
+    "raw": "data/raw/wildchat/f12f35c1a0a6084770f68fa40a6167d36b1984e1/row-group-00000.parquet",
+    "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+    "corpus": "data/processed/wildchat-rg0",
+    "sha256": "8b5a41dfcd34d816ccd06f3d5843ccca3e2222184dc20213112c451f0f0a8223",
+    "requests": 2767,
+    "sessions": 1000
+  },
+  {
+    "source": "agentx",
+    "raw": "data/raw/agentx/23f152f6f0f9399a85901b89a6458def0ef16729/first-complete-sessions.jsonl",
+    "revision": "23f152f6f0f9399a85901b89a6458def0ef16729",
+    "corpus": "data/processed/agentx-weka7",
+    "sha256": "977b4bb8a616171851e5dc9125ce3359f05c8f2af593f55962b62db51da71d8a",
+    "requests": 1867,
+    "sessions": 7
+  },
+  {
+    "source": "bailian",
+    "raw": "data/raw/bailian/5f7439c51ec248a0c585f7d90a41a6f57773b912/qwen_traceA_blksz_16.jsonl",
+    "revision": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+    "corpus": "data/processed/bailian-tracea",
+    "sha256": "07cedc9ed8aff301994ac68ed4aede8123b7603673575eeba9dd677de663db17",
+    "requests": 43058,
+    "sessions": 23101
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-00.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-00",
+    "sha256": "1225fb0e790435b313928f1efbc3f398fabc9cf0cb31349332729abebbc96b43",
+    "requests": 41975,
+    "sessions": 509
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-01.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-01",
+    "sha256": "e8f52311f48787d5625c5e4cc160eaa9875c5a320900c1d3ed252f53158aa00d",
+    "requests": 31170,
+    "sessions": 473
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-02.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-02",
+    "sha256": "ea51e1e27a0a62cfcb5319fd5c2b852f3bf84c0f120d26521e5607da61fd01b4",
+    "requests": 47513,
+    "sessions": 528
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-03.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-03",
+    "sha256": "8819ce4c7f9b2a38c4e0a2b40a0f2e77833ddccc04bb15ef31a3aa16864fb109",
+    "requests": 38781,
+    "sessions": 489
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-04.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-04",
+    "sha256": "8ec2ab81b891e798982953162d0dd015394171aa1ed6dd8349d74d701deedb52",
+    "requests": 36872,
+    "sessions": 500
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-05.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-05",
+    "sha256": "cf8f98c11e73f3b7b8ec8685499d3a779ff2a53c2b33247bb6de83ef2c9a8d2f",
+    "requests": 54751,
+    "sessions": 489
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-06.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-06",
+    "sha256": "4a757cebd244dbacc8de301e983040eb9f853ca31e4685dd8d7a4f12ae5f7429",
+    "requests": 38536,
+    "sessions": 514
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-07.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-07",
+    "sha256": "6d882738699bbcd7b58dd3ff7c5d983cad51800aef91e78a3105a2e6cc9ab913",
+    "requests": 43684,
+    "sessions": 504
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-08.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-08",
+    "sha256": "4f134f7eaadbc878fe9f4a6ead5ae97e2c0c5fd3ca7a52384b6772c47978efca",
+    "requests": 90230,
+    "sessions": 515
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-09.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-09",
+    "sha256": "11e377af3c4b664eac22817ad5b43b7c23b0fbb59c11cf001b26c55c68064ef2",
+    "requests": 42680,
+    "sessions": 502
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-10.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-10",
+    "sha256": "866aabd3193d7be24b9bb536edf6359690a635a12771cfb1fb5c780e67173b9f",
+    "requests": 31706,
+    "sessions": 484
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-11.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-11",
+    "sha256": "445fc52eceddafb07c3dc49e9eaa9e9011d574ffe59cfb64a6d19c644a1b0ae2",
+    "requests": 32470,
+    "sessions": 475
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-12.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-12",
+    "sha256": "b7298f296e67e9a23f23f96cc474c9254a933487f06a83e5a058d268d73ab3ac",
+    "requests": 38553,
+    "sessions": 518
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-13.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-13",
+    "sha256": "7a7f0f1036a106e4fa815c9ae1a03f613473a9df7641be483dd32a045f79c900",
+    "requests": 27449,
+    "sessions": 521
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-14.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-14",
+    "sha256": "8f9f1b5a6bff5e2ed3345c150f4ed4c2d7040b1875cb0b13be9733456ae3cc12",
+    "requests": 36437,
+    "sessions": 545
+  },
+  {
+    "source": "tracelab",
+    "raw": "data/raw/tracelab/v0.0.2/sessions-15.jsonl.gz",
+    "revision": "v0.0.2",
+    "corpus": "data/processed/tracelab-15",
+    "sha256": "ad8f9d95fa46a684d5b9d8b163b1cc92cb0efafbd97a60d6fe33f6e5d66d5c73",
+    "requests": 32646,
+    "sessions": 492
+  },
+  {
+    "source": "azure",
+    "raw": "data/raw/azure/dataset-llm-2024/first-1000000.csv",
+    "revision": "dataset-llm-2024",
+    "corpus": "data/processed/azure-million",
+    "sha256": "2210997eb3f8220939a4d805c4e6b8a74a988dd50bad5c670f797e4b4305c7c0",
+    "requests": 1000000,
+    "sessions": 0
+  },
+  {
+    "source": "burstgpt",
+    "raw": "data/raw/burstgpt/8345c824bf744e21692186af2835521ba75e5f6d/first-40000.csv",
+    "revision": "8345c824bf744e21692186af2835521ba75e5f6d",
+    "corpus": "data/processed/burstgpt-40k",
+    "sha256": "c6ddd8bec1351ccb6303d72e10c388631a67c4d1570892fa42dbf6f42c17de20",
+    "requests": 40000,
+    "sessions": 0
+  }
+]

@@ -1,0 +1,27 @@
+# Original Azure quickstart target and arrival policy, plus bounded refinement.
+name: azure-request-quickstart
+sources: [data/processed/quickstart-azure]
+target:
+  count: 64
+  sampling_unit: request
+  count_unit: request
+  seed: 7
+  with_replacement: false
+  min_unique: 64
+  constraints:
+    - {feature: input_length, estimator: mean, unit: request, target: 1000, absolute_tolerance: 100, hard: true}
+    - {feature: output_length, estimator: mean, unit: request, target: 250, absolute_tolerance: 25, hard: true}
+execution:
+  profiles: [length_open_loop]
+  output_policy: fixed_length_for_reference_simulation
+arrival: {process: recorded, driver: request, alignment: zero, seed: 7}
+refine:
+  budget: 1024
+  metrics:
+    - input_length.ks
+    - output_length.ks
+    - input_length.p99
+    - output_length.p99
+    - joint.spearman
+    - interarrival_us.ks
+    - interarrival_us.p99

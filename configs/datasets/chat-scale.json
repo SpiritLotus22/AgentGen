@@ -1,0 +1,141 @@
+[
+  {
+    "source": "burstgpt",
+    "raw": "data/raw/burstgpt/8345c824bf744e21692186af2835521ba75e5f6d/after-40000.csv",
+    "revision": "8345c824bf744e21692186af2835521ba75e5f6d",
+    "corpus": "data/processed/burstgpt-after-40k",
+    "sha256": "d60d99db67f286fc2702ad91f895a458e9726b925494197bfd924ebf88f2e26a",
+    "source_sha256": "46fc9480ef0b748ecb2b51d512ff08c196b031782cbe6f78e28044d768e86d5a",
+    "source_bytes": 50853373,
+    "range_inclusive": [
+      1577953,
+      50853372
+    ],
+    "first_data_row_one_based": 40001,
+    "rows": 1389737
+  },
+  {
+    "source": "wildchat",
+    "raw": "data/raw/wildchat/f12f35c1a0a6084770f68fa40a6167d36b1984e1/row-groups-00001-00009.parquet",
+    "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+    "corpus": "data/processed/wildchat-rg1-9",
+    "sha256": "d94786c12d635df5fc36f066ed1d6a6f1dca09eb19341d0c9453f7c98b462227",
+    "source_etag": "\"3a9d8c140e21824ec28550cd3aeb4b5ba219ffdeb354dabe0a0f12ddc5085f0d\"",
+    "rows": 9000,
+    "first_conversation_one_based": 1001,
+    "row_groups": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "http_bytes": 25541010,
+    "ranges": [
+      {
+        "start": 230108593,
+        "end_inclusive": 230174128,
+        "sha256": "31acc734c21c93c3a306a812203dbb375c212d4175fad5babde39757893d7680"
+      },
+      {
+        "start": 229578273,
+        "end_inclusive": 230174120,
+        "sha256": "cd019ef61aa4c02644dc65644a18c28e1a9fd54a05b92765bcc419081edc55ce"
+      },
+      {
+        "start": 4074587,
+        "end_inclusive": 6928591,
+        "sha256": "3f0093a5cdc37056871fa3e9fd0b55db193a646be886053cd75d4d2c5bfe673b"
+      },
+      {
+        "start": 8069905,
+        "end_inclusive": 8069971,
+        "sha256": "e7f87ff37add5b94f33b5f2c242a66d57ca94457a7cde15dea19061847c3c52c"
+      },
+      {
+        "start": 8117593,
+        "end_inclusive": 10850141,
+        "sha256": "0de998f1a17d0cf0c3c7b23fea639d623a33c68e278d52c8b1476240b218ce0a"
+      },
+      {
+        "start": 12170989,
+        "end_inclusive": 14854927,
+        "sha256": "b068f1209f8e4b9b77c837d9ee76c8f57c448fff90040c09d26833c8afe77017"
+      },
+      {
+        "start": 16049154,
+        "end_inclusive": 18733396,
+        "sha256": "3ef16a9c6d86f225c487785ca1e2a19831c792e19f0420d4aecff0b492370b47"
+      },
+      {
+        "start": 19954684,
+        "end_inclusive": 22434337,
+        "sha256": "e20df257357070f46559b743afaae962d125f202cb608a3e25d6d35903d68d3b"
+      },
+      {
+        "start": 23555249,
+        "end_inclusive": 26435227,
+        "sha256": "80db51eff3549cdd1b4649ef42569c1e1d2f2e36d091a59ae1ecbd1a1b20f8bb"
+      },
+      {
+        "start": 27750128,
+        "end_inclusive": 30585267,
+        "sha256": "b72220de87dd209f8e0fbf0da62a244fc552a52f43b82405b97083e42a4d0cff"
+      },
+      {
+        "start": 31794248,
+        "end_inclusive": 34585518,
+        "sha256": "351aa240f41f7b34ef8529caf53c726de727dbd02037b5bde6657bd4f21d8f55"
+      },
+      {
+        "start": 35895463,
+        "end_inclusive": 38833567,
+        "sha256": "e0000a4d488ed7b38154de2d953cdb0b31cb9e957598deaa91dd197b0590219d"
+      },
+      {
+        "start": 12124927,
+        "end_inclusive": 12125008,
+        "sha256": "6c7027fa8243f9b3c58304cb270638ffe1640faaff0d24f9beb4a30f8dd4c817"
+      },
+      {
+        "start": 16003705,
+        "end_inclusive": 16003788,
+        "sha256": "d20a9bd167d42af71066258a5a4019078baacfebb8dea27e6967eb732dd140db"
+      },
+      {
+        "start": 19909051,
+        "end_inclusive": 19909130,
+        "sha256": "a9111716c1470bba2d1d99c6f1ab5b3110293a6e8528c22e1a029a017e339a9a"
+      },
+      {
+        "start": 23507105,
+        "end_inclusive": 23507200,
+        "sha256": "f96d2830405c97ec6e689e2e1232250bbd4d7b77b2bfae1ebc35a67d4f797aff"
+      },
+      {
+        "start": 27701074,
+        "end_inclusive": 27701140,
+        "sha256": "dfaf27480da10a150bcbaa30e43f8a4fb09e2f1a28b5ce59a50be85b4349a608"
+      },
+      {
+        "start": 31746441,
+        "end_inclusive": 31746543,
+        "sha256": "cf53ae8dc189b057e929aca4bfce8975bdb81fe21adbc0d08e6c99182cff527d"
+      },
+      {
+        "start": 35847386,
+        "end_inclusive": 35847463,
+        "sha256": "b4f7a19f7245c7bd3c73838919935515b6caa05fe3d84cc2c679384a9dfe8aaf"
+      },
+      {
+        "start": 40141952,
+        "end_inclusive": 40142035,
+        "sha256": "a49a9df6409db90a3ca055f2c0e5b02c6499045701a3739ff26207ad9b29f300"
+      }
+    ]
+  }
+]

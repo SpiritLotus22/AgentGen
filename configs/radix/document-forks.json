@@ -1,0 +1,20 @@
+{
+  "documents": 3,
+  "anchor_tokens": 16,
+  "prefix_tokens": 2304,
+  "within_us": 250000,
+  "page_size": 16,
+  "capacity_pages": 512,
+  "candidate_budget": 2048,
+  "layouts": [
+    {"name": "balanced", "depth_tokens": 384, "tolerance_tokens": 192, "branch_counts": [4,4,4]},
+    {"name": "deep", "depth_tokens": 1536, "tolerance_tokens": 192, "branch_counts": [4,4,4]},
+    {"name": "skewed", "depth_tokens": 384, "tolerance_tokens": 192, "branch_counts": [8,2,2]},
+    {"name": "wide", "depth_tokens": 384, "tolerance_tokens": 192, "branch_counts": [3,3,3,3]}
+  ],
+  "schedules": [
+    {"name": "grouped", "mean_reuse_distance": [0,0]},
+    {"name": "interleaved", "mean_reuse_distance": [8,8]},
+    {"name": "time-pair", "mean_reuse_distance": [2,2], "within_window_fraction": [0,0.15], "reverse_within_window_fraction": [0.4,1]}
+  ]
+}

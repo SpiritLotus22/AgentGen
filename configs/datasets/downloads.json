@@ -1,0 +1,81 @@
+[
+  {
+    "source": "azure",
+    "revision": "77ed9f007086c68a9780a2091a1259523fef508d",
+    "path": "/data/zkw/infra/servegen/data/raw/azure/77ed9f007086c68a9780a2091a1259523fef508d/AzureLLMInferenceTrace_conv.csv",
+    "source_url": "https://raw.githubusercontent.com/Azure/AzurePublicDataset/77ed9f007086c68a9780a2091a1259523fef508d/data/AzureLLMInferenceTrace_conv.csv",
+    "bytes": 719188,
+    "sha256": "2f1e5b666d4e3055fdbba98598ce2ec307767b9064e03e2fa46676dbcc7d0bf8",
+    "etag": "\"04e8d322165f6f279c3f20aca7386f544402b176b15cbdf9b034ec08b20ecf1a\""
+  },
+  {
+    "source": "mooncake",
+    "revision": "04e8c66f1357cbaf680bb322e2eb7d73cafeb81c",
+    "path": "/data/zkw/infra/servegen/data/raw/mooncake/04e8c66f1357cbaf680bb322e2eb7d73cafeb81c/conversation_trace.jsonl",
+    "source_url": "https://raw.githubusercontent.com/kvcache-ai/Mooncake/04e8c66f1357cbaf680bb322e2eb7d73cafeb81c/FAST25-release/traces/conversation_trace.jsonl",
+    "bytes": 3029533,
+    "sha256": "b8cbb061a85206d729d91cdc2981f43c9e0d99209dce588d3af5f7934408b9df",
+    "etag": "\"43415209aec90288ad6fd42f21f253bb1dd2a8ce9ca6ae8862cf28b3cb89cc31\""
+  },
+  {
+    "source": "freeinference",
+    "revision": "1c66ec06dbe6c25e0810be1ae620cf591a5d21e0",
+    "path": "/data/zkw/infra/servegen/data/raw/freeinference/1c66ec06dbe6c25e0810be1ae620cf591a5d21e0/2026-05-19.jsonl.zst",
+    "source_url": "https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace/resolve/1c66ec06dbe6c25e0810be1ae620cf591a5d21e0/release/2026-05-17_2026-05-23/traces/2026-05-19.jsonl.zst",
+    "bytes": 2493421,
+    "sha256": "b750dada416518328f123dc1cab5d05a219b6467934a9860b79eb2656260df0b",
+    "etag": "\"c35042465233fc950def17778ce69f60cef2df5a1c208022821cf3c9cfb2167f\""
+  },
+  {
+    "source": "agentx",
+    "source_url": "https://huggingface.co/datasets/semianalysisai/cc-traces-weka-062126/resolve/23f152f6f0f9399a85901b89a6458def0ef16729/traces.jsonl",
+    "revision": "23f152f6f0f9399a85901b89a6458def0ef16729",
+    "path": "data/raw/agentx/23f152f6f0f9399a85901b89a6458def0ef16729/first-complete-sessions.jsonl",
+    "sha256": "977b4bb8a616171851e5dc9125ce3359f05c8f2af593f55962b62db51da71d8a",
+    "bytes": 34728312,
+    "source_byte_range": [
+      0,
+      34728312
+    ],
+    "complete_sessions": 7,
+    "requests": 1867,
+    "selection": "first complete JSONL sessions until at least 1500 requests",
+    "etag": "\"3d0b21d711dff6436460ee48d0236ad13d9e836413fc09aa269b332c2aa0cff8\"",
+    "license": "Apache-2.0"
+  },
+  {
+    "source": "wildchat",
+    "source_url": "https://huggingface.co/datasets/allenai/WildChat-1M/resolve/f12f35c1a0a6084770f68fa40a6167d36b1984e1/data/train-00000-of-00014.parquet",
+    "source_revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+    "source_etag": "\"3a9d8c140e21824ec28550cd3aeb4b5ba219ffdeb354dabe0a0f12ddc5085f0d\"",
+    "source_bytes": 230174129,
+    "source_total_rows": 59855,
+    "source_row_groups": 60,
+    "selected_row_groups": [
+      0
+    ],
+    "selected_columns": [
+      "conversation_hash",
+      "conversation",
+      "model",
+      "timestamp",
+      "turn",
+      "language",
+      "redacted"
+    ],
+    "selected_rows": 1000,
+    "path": "data/raw/wildchat/f12f35c1a0a6084770f68fa40a6167d36b1984e1/row-group-00000.parquet",
+    "sha256": "8b5a41dfcd34d816ccd06f3d5843ccca3e2222184dc20213112c451f0f0a8223",
+    "license": "ODC-BY-1.0",
+    "selection": "first original row group; complete conversation rows; required column projection; no clones"
+  },
+  {
+    "source": "bailian",
+    "revision": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+    "path": "/data/zkw/infra/servegen/data/raw/bailian/5f7439c51ec248a0c585f7d90a41a6f57773b912/qwen_traceA_blksz_16.jsonl",
+    "source_url": "https://media.githubusercontent.com/media/alibaba-edu/qwen-bailian-usagetraces-anon/5f7439c51ec248a0c585f7d90a41a6f57773b912/qwen_traceA_blksz_16.jsonl",
+    "bytes": 56354493,
+    "sha256": "07cedc9ed8aff301994ac68ed4aede8123b7603673575eeba9dd677de663db17",
+    "etag": "\"07cedc9ed8aff301994ac68ed4aede8123b7603673575eeba9dd677de663db17\""
+  }
+]

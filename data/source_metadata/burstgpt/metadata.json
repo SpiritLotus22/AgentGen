@@ -1,0 +1,23 @@
+{
+  "source": "burstgpt",
+  "revision": "8345c824bf744e21692186af2835521ba75e5f6d",
+  "license": "CC-BY-4.0",
+  "upstream": {
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/HPMLL/BurstGPT/8345c824bf744e21692186af2835521ba75e5f6d/LICENSE",
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "bytes": 18656
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/HPMLL/BurstGPT/8345c824bf744e21692186af2835521ba75e5f6d/README.md",
+      "sha256": "1a051346ae45de753534448d097eebe5fb1a7bc57cc1809c109079c3af76ed01",
+      "bytes": 4518
+    }
+  },
+  "file": "data/BurstGPT_1.csv",
+  "source_bytes": 50853373,
+  "url": "https://raw.githubusercontent.com/HPMLL/BurstGPT/8345c824bf744e21692186af2835521ba75e5f6d/data/BurstGPT_1.csv",
+  "source_git_blob": "f95dd2c84454b067fdd0973858c55ecfe31bdad7",
+  "selection": "CSV header + first 40000 data rows, bytes 0-1577952 inclusive",
+  "selected_sha256": "c6ddd8bec1351ccb6303d72e10c388631a67c4d1570892fa42dbf6f42c17de20"
+}

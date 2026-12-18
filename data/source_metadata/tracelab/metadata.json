@@ -1,0 +1,22 @@
+{
+  "source": "tracelab",
+  "revision": "v0.0.2",
+  "license": "CC-BY-4.0",
+  "upstream": {
+    "LICENSE-DATASET.md": {
+      "url": "https://raw.githubusercontent.com/uw-syfi/TraceLab/v0.0.2/LICENSE-DATASET.md",
+      "sha256": "1e96a0ec55f98ee0e4e2432626c0201104ebfb7f98cecf0a31d5313ddad92e9a",
+      "bytes": 2061
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/uw-syfi/TraceLab/v0.0.2/README.md",
+      "sha256": "a3c6d004a2c66eb5e059fb392fab4cafc23923fc4b7b6bacb2de8b736ba52bce",
+      "bytes": 19265
+    }
+  },
+  "file": "syfi_coding_trace.jsonl.gz",
+  "source_bytes": 100939722,
+  "sha256": "11ce51ec0a25e3d1d95b025bca2f7d1647e47571eb7cc968acd5fc64d4b4fb65",
+  "url": "https://github.com/uw-syfi/TraceLab/releases/download/v0.0.2/syfi_coding_trace.jsonl.gz",
+  "selection": "complete public JSONL, 16 disjoint session shards"
+}

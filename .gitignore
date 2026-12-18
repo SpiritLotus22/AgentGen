@@ -1,0 +1,44 @@
+# Local archives, development notes and experiment outputs
+/.local-archive/
+/.agents/
+/.codex/
+/spec/
+/docs/DECISIONS.md
+/AGENTS.md
+/GOAL.md
+/START_HERE.md
+/PROGRESS.md
+/audit/
+/reports/
+/outputs/
+/artifacts/
+/aiperf/
+/.tmp/
+/.cache/
+/data/*
+!/data/source_metadata/
+/data/source_metadata/**/*.jsonl
+
+# Python environments, builds and caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+*.pem
+*.key

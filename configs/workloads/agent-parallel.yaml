@@ -1,0 +1,7 @@
+name: concurrent-subagents
+sources: [data/processed/agent-extended]
+sessions: 1
+session: {mean_agents: 6}
+selection: {seed: 20261216}
+execution: {profiles: [prefix_session_dag]}
+arrival: {process: poisson, driver: session, seed: 20261216}

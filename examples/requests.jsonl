@@ -1,0 +1,6 @@
+{"id":"r1","input_length":256,"output_length":32,"provenance":"synthetic"}
+{"id":"r2","input_length":768,"output_length":96,"provenance":"synthetic"}
+{"id":"r3","input_length":256,"output_length":32,"provenance":"synthetic"}
+{"id":"r4","input_length":768,"output_length":96,"provenance":"synthetic"}
+{"id":"r5","input_length":256,"output_length":32,"provenance":"synthetic"}
+{"id":"r6","input_length":768,"output_length":96,"provenance":"synthetic"}

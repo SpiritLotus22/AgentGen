@@ -1,0 +1,61 @@
+{
+  "selection_policy": "first >=1000 requests, retaining final complete observed Session; Azure/Mooncake/Chutes retain first1000 request rows",
+  "sources": [
+    {
+      "source": "azure",
+      "raw": "data/raw/azure/77ed9f007086c68a9780a2091a1259523fef508d/AzureLLMInferenceTrace_conv.csv",
+      "revision": "77ed9f007086c68a9780a2091a1259523fef508d",
+      "corpus": "data/processed/azure-sample",
+      "limit": 1000
+    },
+    {
+      "source": "mooncake",
+      "raw": "data/raw/mooncake/04e8c66f1357cbaf680bb322e2eb7d73cafeb81c/conversation_trace.jsonl",
+      "revision": "04e8c66f1357cbaf680bb322e2eb7d73cafeb81c",
+      "corpus": "data/processed/mooncake-sample",
+      "limit": 1000
+    },
+    {
+      "source": "bailian",
+      "raw": "data/raw/bailian/5f7439c51ec248a0c585f7d90a41a6f57773b912/qwen_traceA_blksz_16.jsonl",
+      "revision": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+      "corpus": "data/processed/bailian-sample",
+      "limit": 1000
+    },
+    {
+      "source": "wildchat",
+      "raw": "data/raw/wildchat/f12f35c1a0a6084770f68fa40a6167d36b1984e1/row-group-00000.parquet",
+      "revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+      "corpus": "data/processed/wildchat-sample",
+      "limit": 1000
+    },
+    {
+      "source": "agentx",
+      "raw": "data/raw/agentx/23f152f6f0f9399a85901b89a6458def0ef16729/first-complete-sessions.jsonl",
+      "revision": "23f152f6f0f9399a85901b89a6458def0ef16729",
+      "corpus": "data/processed/agentx-sample",
+      "limit": 1000
+    },
+    {
+      "source": "freeinference",
+      "raw": "data/raw/freeinference/1c66ec06dbe6c25e0810be1ae620cf591a5d21e0/2026-05-19.jsonl.zst",
+      "revision": "1c66ec06dbe6c25e0810be1ae620cf591a5d21e0",
+      "corpus": "data/processed/freeinference-sample-v1.1",
+      "limit": 1000
+    },
+    {
+      "source": "chutes",
+      "raw": "data/raw/chutes/54028e725df855b5258bbba18843dbeb-170/row-group-00000.parquet",
+      "revision": "54028e725df855b5258bbba18843dbeb-170",
+      "corpus": "data/processed/chutes-sample-v1.1",
+      "limit": 1000
+    }
+  ],
+  "scale": {
+    "source": "azure",
+    "raw": "data/raw/azure/dataset-llm-2024/first-1000000.csv",
+    "revision": "dataset-llm-2024",
+    "corpus": "data/processed/azure-million",
+    "limit": null
+  }
+}

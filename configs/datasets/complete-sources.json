@@ -1,0 +1,35 @@
+{
+  "agentx": {
+    "source": "agentx",
+    "revision": "23f152f6f0f9399a85901b89a6458def0ef16729",
+    "raw": "data/raw/agentx/23f152f6f0f9399a85901b89a6458def0ef16729/v7-last-complete.jsonl",
+    "sha256": "80bf7f1b9ef44e173e99aa5e3ea1f808aefd1b8ab1c88765a3713de892dd7c9f",
+    "corpus": "data/processed/agentx-v7-tail",
+    "requests": 430,
+    "sessions": 7,
+    "bytes": 4352658,
+    "start_byte": 1842798777,
+    "range_bytes": 7340032,
+    "source_bytes": 1847151435
+  },
+  "bailian": {
+    "source": "bailian",
+    "revision": "5f7439c51ec248a0c585f7d90a41a6f57773b912",
+    "raw": "data/raw/bailian/5f7439c51ec248a0c585f7d90a41a6f57773b912/qwen_thinking_blksz_16.jsonl",
+    "sha256": "41ac36d9d1b54d084eeb6b05e9d142ba9d02f8bf79cfc9fff418d8ab7cdee906",
+    "corpus": "data/processed/bailian-thinking",
+    "requests": 10812,
+    "sessions": 9612,
+    "bytes": 27901454
+  },
+  "ragpulse": {
+    "source": "ragpulse",
+    "revision": "7da286becf0f049b2bcb1e5a11d9ba8eb638eff4",
+    "raw": "data/raw/ragpulse/7da286becf0f049b2bcb1e5a11d9ba8eb638eff4/0_trace.jsonl",
+    "sha256": "017b54972ba3c6c4d52c6cc6967f4168630c381ac58a3b5625a45e795ffa13fa",
+    "corpus": "data/processed/ragpulse",
+    "requests": 34987,
+    "sessions": 18691,
+    "bytes": 9961760
+  }
+}

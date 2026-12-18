@@ -1,0 +1,3625 @@
+{
+  "repo": "harvardMadsys/freeinference_agentic_trace",
+  "revision": "1c66ec06dbe6c25e0810be1ae620cf591a5d21e0",
+  "info": {
+    "_id": "6ac31f1b2983b839ba627404",
+    "id": "harvardMadsys/freeinference_agentic_trace",
+    "author": "harvardMadsys",
+    "sha": "1c66ec06dbe6c25e0810be1ae620cf591a5d21e0",
+    "lastModified": "2026-12-10T02:37:10.000Z",
+    "private": false,
+    "gated": false,
+    "disabled": false,
+    "tags": [
+      "license:cc-by-4.0",
+      "size_categories:1M<n<10M",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2612.11778",
+      "arxiv:2608.13573",
+      "region:us",
+      "agents",
+      "llm-inference",
+      "tool-use",
+      "prefix-caching",
+      "traces",
+      "agent"
+    ],
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tFreeInference Agentic Trace\n\t\n\nNew: Interactive Session Explorer! We've launched an interactive session explorer to help you explore the dataset interactively. Try it out here!\nThis dataset contains 16 weeks (2026-05-17 to 2026-09-05) of coding and assistant agents interacting with LLMs through the FreeInference gateway: 12,002 agent sessions from 267 accounts and 14 agent harnesses, with 1,186,582 LLM requests and 1,213,347 tool calls. \nThe dataset accompanies the paper From\u2026 See the full description on the dataset page: https://huggingface.co/datasets/harvardMadsys/freeinference_agentic_trace.",
+    "downloads": 7437,
+    "likes": 55,
+    "cardData": {
+      "license": "cc-by-4.0",
+      "size_categories": [
+        "1M<n<10M"
+      ],
+      "pretty_name": "FreeInference Agentic Trace",
+      "tags": [
+        "agents",
+        "llm-inference",
+        "tool-use",
+        "prefix-caching",
+        "traces",
+        "agent"
+      ],
+      "configs": [
+        {
+          "config_name": "traces",
+          "default": true,
+          "data_files": [
+            {
+              "split": "week_2026_05_17",
+              "path": "viewer/traces/2026-05-17_2026-05-23.parquet"
+            },
+            {
+              "split": "week_2026_05_24",
+              "path": "viewer/traces/2026-05-24_2026-05-30.parquet"
+            },
+            {
+              "split": "week_2026_05_31",
+              "path": "viewer/traces/2026-05-31_2026-06-06.parquet"
+            },
+            {
+              "split": "week_2026_06_07",
+              "path": "viewer/traces/2026-06-07_2026-06-13.parquet"
+            },
+            {
+              "split": "week_2026_06_14",
+              "path": "viewer/traces/2026-06-14_2026-06-20.parquet"
+            },
+            {
+              "split": "week_2026_06_21",
+              "path": "viewer/traces/2026-06-21_2026-06-27.parquet"
+            },
+            {
+              "split": "week_2026_06_28",
+              "path": "viewer/traces/2026-06-28_2026-07-04.parquet"
+            },
+            {
+              "split": "week_2026_07_05",
+              "path": "viewer/traces/2026-07-05_2026-07-11.parquet"
+            },
+            {
+              "split": "week_2026_07_12",
+              "path": "viewer/traces/2026-07-12_2026-07-18.parquet"
+            },
+            {
+              "split": "week_2026_07_19",
+              "path": "viewer/traces/2026-07-19_2026-07-25.parquet"
+            },
+            {
+              "split": "week_2026_07_26",
+              "path": "viewer/traces/2026-07-26_2026-08-01.parquet"
+            },
+            {
+              "split": "week_2026_08_02",
+              "path": "viewer/traces/2026-08-02_2026-08-08.parquet"
+            },
+            {
+              "split": "week_2026_08_09",
+              "path": "viewer/traces/2026-08-09_2026-08-15.parquet"
+            },
+            {
+              "split": "week_2026_08_16",
+              "path": "viewer/traces/2026-08-16_2026-08-22.parquet"
+            },
+            {
+              "split": "week_2026_08_23",
+              "path": "viewer/traces/2026-08-23_2026-08-29.parquet"
+            },
+            {
+              "split": "week_2026_08_30",
+              "path": "viewer/traces/2026-08-30_2026-09-05.parquet"
+            }
+          ]
+        },
+        {
+          "config_name": "requests",
+          "data_files": [
+            {
+              "split": "week_2026_05_17",
+              "path": "release/2026-05-17_2026-05-23/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_05_24",
+              "path": "release/2026-05-24_2026-05-30/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_05_31",
+              "path": "release/2026-05-31_2026-06-06/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_06_07",
+              "path": "release/2026-06-07_2026-06-13/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_06_14",
+              "path": "release/2026-06-14_2026-06-20/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_06_21",
+              "path": "release/2026-06-21_2026-06-27/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_06_28",
+              "path": "release/2026-06-28_2026-07-04/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_07_05",
+              "path": "release/2026-07-05_2026-07-11/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_07_12",
+              "path": "release/2026-07-12_2026-07-18/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_07_19",
+              "path": "release/2026-07-19_2026-07-25/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_07_26",
+              "path": "release/2026-07-26_2026-08-01/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_08_02",
+              "path": "release/2026-08-02_2026-08-08/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_08_09",
+              "path": "release/2026-08-09_2026-08-15/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_08_16",
+              "path": "release/2026-08-16_2026-08-22/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_08_23",
+              "path": "release/2026-08-23_2026-08-29/processed/requests.parquet"
+            },
+            {
+              "split": "week_2026_08_30",
+              "path": "release/2026-08-30_2026-09-05/processed/requests.parquet"
+            }
+          ]
+        },
+        {
+          "config_name": "tool_calls",
+          "data_files": [
+            {
+              "split": "week_2026_05_17",
+              "path": "release/2026-05-17_2026-05-23/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_05_24",
+              "path": "release/2026-05-24_2026-05-30/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_05_31",
+              "path": "release/2026-05-31_2026-06-06/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_06_07",
+              "path": "release/2026-06-07_2026-06-13/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_06_14",
+              "path": "release/2026-06-14_2026-06-20/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_06_21",
+              "path": "release/2026-06-21_2026-06-27/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_06_28",
+              "path": "release/2026-06-28_2026-07-04/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_07_05",
+              "path": "release/2026-07-05_2026-07-11/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_07_12",
+              "path": "release/2026-07-12_2026-07-18/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_07_19",
+              "path": "release/2026-07-19_2026-07-25/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_07_26",
+              "path": "release/2026-07-26_2026-08-01/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_08_02",
+              "path": "release/2026-08-02_2026-08-08/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_08_09",
+              "path": "release/2026-08-09_2026-08-15/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_08_16",
+              "path": "release/2026-08-16_2026-08-22/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_08_23",
+              "path": "release/2026-08-23_2026-08-29/processed/tool_calls.parquet"
+            },
+            {
+              "split": "week_2026_08_30",
+              "path": "release/2026-08-30_2026-09-05/processed/tool_calls.parquet"
+            }
+          ]
+        }
+      ]
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/traces/2026-05-17.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/traces/2026-05-18.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/traces/2026-05-19.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/traces/2026-05-20.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/traces/2026-05-21.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/traces/2026-05-22.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-17_2026-05-23/traces/2026-05-23.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/traces/2026-05-24.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/traces/2026-05-25.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/traces/2026-05-26.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/traces/2026-05-27.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/traces/2026-05-28.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/traces/2026-05-29.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-24_2026-05-30/traces/2026-05-30.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/traces/2026-05-31.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/traces/2026-06-01.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/traces/2026-06-02.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/traces/2026-06-03.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/traces/2026-06-04.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/traces/2026-06-05.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-05-31_2026-06-06/traces/2026-06-06.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/traces/2026-06-07.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/traces/2026-06-08.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/traces/2026-06-09.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/traces/2026-06-10.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/traces/2026-06-11.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/traces/2026-06-12.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-07_2026-06-13/traces/2026-06-13.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/traces/2026-06-14.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/traces/2026-06-15.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/traces/2026-06-16.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/traces/2026-06-17.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/traces/2026-06-18.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/traces/2026-06-19.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-14_2026-06-20/traces/2026-06-20.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-20.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-21.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-22.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-23.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-24.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-25.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-26.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-21_2026-06-27/traces/2026-06-27.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/traces/2026-06-28.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/traces/2026-06-29.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/traces/2026-06-30.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/traces/2026-07-01.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/traces/2026-07-02.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/traces/2026-07-03.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-06-28_2026-07-04/traces/2026-07-04.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-04.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-05.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-06.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-07.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-08.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-09.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-10.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-05_2026-07-11/traces/2026-07-11.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-11.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-12.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-13.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-14.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-15.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-16.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-17.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-12_2026-07-18/traces/2026-07-18.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/traces/2026-07-19.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/traces/2026-07-20.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/traces/2026-07-21.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/traces/2026-07-22.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/traces/2026-07-23.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/traces/2026-07-24.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-19_2026-07-25/traces/2026-07-25.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-07-25.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-07-26.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-07-27.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-07-28.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-07-29.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-07-30.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-07-31.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-07-26_2026-08-01/traces/2026-08-01.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/traces/2026-08-01.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/traces/2026-08-02.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/traces/2026-08-03.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/traces/2026-08-04.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/traces/2026-08-05.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/traces/2026-08-06.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-02_2026-08-08/traces/2026-08-07.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-08.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-09.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-10.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-11.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-12.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-13.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-14.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-09_2026-08-15/traces/2026-08-15.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-15.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-16.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-17.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-18.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-19.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-20.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-21.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-16_2026-08-22/traces/2026-08-22.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/traces/2026-08-23.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/traces/2026-08-24.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/traces/2026-08-25.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/traces/2026-08-26.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/traces/2026-08-27.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/traces/2026-08-28.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-23_2026-08-29/traces/2026-08-29.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/manifest.json"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/processed/requests.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/processed/sessions.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/processed/tables.json"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/processed/tool_calls.parquet"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-08-29.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-08-30.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-08-31.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-09-01.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-09-02.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-09-03.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-09-04.jsonl.zst"
+      },
+      {
+        "rfilename": "release/2026-08-30_2026-09-05/traces/2026-09-05.jsonl.zst"
+      },
+      {
+        "rfilename": "viewer/traces/2026-05-17_2026-05-23.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-05-24_2026-05-30.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-05-31_2026-06-06.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-06-07_2026-06-13.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-06-14_2026-06-20.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-06-21_2026-06-27.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-06-28_2026-07-04.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-07-05_2026-07-11.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-07-12_2026-07-18.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-07-19_2026-07-25.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-07-26_2026-08-01.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-08-02_2026-08-08.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-08-09_2026-08-15.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-08-16_2026-08-22.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-08-23_2026-08-29.parquet"
+      },
+      {
+        "rfilename": "viewer/traces/2026-08-30_2026-09-05.parquet"
+      }
+    ],
+    "createdAt": "2026-10-05T03:52:59.000Z",
+    "usedStorage": 9499744517
+  },
+  "tree": [
+    {
+      "type": "directory",
+      "oid": "fda74136af797cac4d505bd242e75913baea6d18",
+      "size": 0,
+      "path": "release"
+    },
+    {
+      "type": "directory",
+      "oid": "72196326d997858041f40004e0e7d0716165e9bc",
+      "size": 0,
+      "path": "release/2026-05-17_2026-05-23"
+    },
+    {
+      "type": "directory",
+      "oid": "406d2def6dc7e3176e8d897d0eab802d16cbade2",
+      "size": 0,
+      "path": "release/2026-05-17_2026-05-23/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "1a801160127c723a3b25602dded266c74889b512",
+      "size": 0,
+      "path": "release/2026-05-17_2026-05-23/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "389d93aea973a565f510797a7883c488a8a573c6",
+      "size": 0,
+      "path": "release/2026-05-24_2026-05-30"
+    },
+    {
+      "type": "directory",
+      "oid": "4fa5dd1af76b97c0fef91fc73f3cc5bdc29b5064",
+      "size": 0,
+      "path": "release/2026-05-24_2026-05-30/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "5ba9eafb30e0605417e0e8b73d9af6e0b55efa24",
+      "size": 0,
+      "path": "release/2026-05-24_2026-05-30/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "ec70cd7e947242b9db765d6c58318eb05bf05d47",
+      "size": 0,
+      "path": "release/2026-05-31_2026-06-06"
+    },
+    {
+      "type": "directory",
+      "oid": "9494c4f9ef4a3803ffeb79fc65233f392ce072c8",
+      "size": 0,
+      "path": "release/2026-05-31_2026-06-06/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "c8710294c6efd2bcaeee3eb14da25980ece1c84f",
+      "size": 0,
+      "path": "release/2026-05-31_2026-06-06/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "f76f9e801cb88d6c62bbb9ac2b172ac3e9257b22",
+      "size": 0,
+      "path": "release/2026-06-07_2026-06-13"
+    },
+    {
+      "type": "directory",
+      "oid": "37ba1f0bb6d5cfce35bc654e267cfa59872efdac",
+      "size": 0,
+      "path": "release/2026-06-07_2026-06-13/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "24ad4911822322827e715512962836d333e2e6af",
+      "size": 0,
+      "path": "release/2026-06-07_2026-06-13/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "c5b94551a547fca8a085d72ee3509cef85abf09e",
+      "size": 0,
+      "path": "release/2026-06-14_2026-06-20"
+    },
+    {
+      "type": "directory",
+      "oid": "9bc36e729295996d131b71684a24ab0dcaf098f1",
+      "size": 0,
+      "path": "release/2026-06-14_2026-06-20/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "3def473ca9a34405eb051af85c2e08e55ece42fe",
+      "size": 0,
+      "path": "release/2026-06-14_2026-06-20/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "9caac39ce12c11e12161eac3f745ee8c04d6791c",
+      "size": 0,
+      "path": "release/2026-06-21_2026-06-27"
+    },
+    {
+      "type": "directory",
+      "oid": "b0f7d5e17a96d58363e6149827a3098cbd374a5b",
+      "size": 0,
+      "path": "release/2026-06-21_2026-06-27/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "f0d3d6398a6a329cecf2c4723245ab929a6bf63a",
+      "size": 0,
+      "path": "release/2026-06-21_2026-06-27/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "df98bb6108b69d6250c5d98755e7dfa6696bb19e",
+      "size": 0,
+      "path": "release/2026-06-28_2026-07-04"
+    },
+    {
+      "type": "directory",
+      "oid": "22a51fc810b253672af329601532d46a7b396951",
+      "size": 0,
+      "path": "release/2026-06-28_2026-07-04/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "2019f7353df5a6750e5ba85f212ae31e4299eedd",
+      "size": 0,
+      "path": "release/2026-06-28_2026-07-04/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "9887f142bc278e544510da58e254d73b779f9efe",
+      "size": 0,
+      "path": "release/2026-07-05_2026-07-11"
+    },
+    {
+      "type": "directory",
+      "oid": "a2f781fd53d291ffe15d04ba33e64b2f4706fb02",
+      "size": 0,
+      "path": "release/2026-07-05_2026-07-11/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "9da064e53c4c056213692f714a2bd566c8a81aa7",
+      "size": 0,
+      "path": "release/2026-07-05_2026-07-11/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "072551f7bf8ee8b5840796d98e7c13856199ebcb",
+      "size": 0,
+      "path": "release/2026-07-12_2026-07-18"
+    },
+    {
+      "type": "directory",
+      "oid": "b6c6fac6ae2126462da903899eee72e127bd1c93",
+      "size": 0,
+      "path": "release/2026-07-12_2026-07-18/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "e89963247790315c0306127852c786fa1fcce8ec",
+      "size": 0,
+      "path": "release/2026-07-12_2026-07-18/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "fbe4a584b60694b1be17453240ee298d0fd81e9a",
+      "size": 0,
+      "path": "release/2026-07-19_2026-07-25"
+    },
+    {
+      "type": "directory",
+      "oid": "d3f57554bfd9af063018e0aec653609706204ef7",
+      "size": 0,
+      "path": "release/2026-07-19_2026-07-25/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "b6faa06d33313ec0d8bd559110d7c148c11400dc",
+      "size": 0,
+      "path": "release/2026-07-19_2026-07-25/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "25e9806d9a0d602a60be04e3944c17eb7393fe9b",
+      "size": 0,
+      "path": "release/2026-07-26_2026-08-01"
+    },
+    {
+      "type": "directory",
+      "oid": "67f5c12cfbcfd5844d4196ce7bd8db3ad4ac9928",
+      "size": 0,
+      "path": "release/2026-07-26_2026-08-01/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "82dac551b721e3be0a1030ca51900f0688f410cf",
+      "size": 0,
+      "path": "release/2026-07-26_2026-08-01/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "023f3500346303f2708bbc0484ab9b8f703fc7dd",
+      "size": 0,
+      "path": "release/2026-08-02_2026-08-08"
+    },
+    {
+      "type": "directory",
+      "oid": "d701b02f67642192495bb56772a74f08bb82fdf2",
+      "size": 0,
+      "path": "release/2026-08-02_2026-08-08/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "d8d2dccf96d0646f52b8a7bbe5138ba3862fbf28",
+      "size": 0,
+      "path": "release/2026-08-02_2026-08-08/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "44d51c300c537378f9b10333065c6fa53a27b558",
+      "size": 0,
+      "path": "release/2026-08-09_2026-08-15"
+    },
+    {
+      "type": "directory",
+      "oid": "ed510713f5bfcecba916fc2bef3954f34606ccc1",
+      "size": 0,
+      "path": "release/2026-08-09_2026-08-15/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "036c023e58e94ac2f241be32a6632fd4b28d2ebe",
+      "size": 0,
+      "path": "release/2026-08-09_2026-08-15/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "2e588bbf5eb831e29b112484bf721d6ac9ec8f2f",
+      "size": 0,
+      "path": "release/2026-08-16_2026-08-22"
+    },
+    {
+      "type": "directory",
+      "oid": "54c3832ec7f1f9f0341d7678f85a61a5e08b5cd7",
+      "size": 0,
+      "path": "release/2026-08-16_2026-08-22/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "bf6049b5aeaecca8af9adaa22ef256b1aa944c8c",
+      "size": 0,
+      "path": "release/2026-08-16_2026-08-22/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "899f4aef77c9da19d17681f266168e353ea49bf2",
+      "size": 0,
+      "path": "release/2026-08-23_2026-08-29"
+    },
+    {
+      "type": "directory",
+      "oid": "199d5682ab7e6437db8606ec42815c08d2666e79",
+      "size": 0,
+      "path": "release/2026-08-23_2026-08-29/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "9bb7d6d5444194f7e1a9863679bb00f7e85a8df5",
+      "size": 0,
+      "path": "release/2026-08-23_2026-08-29/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "e9673661ece3f1ff3b274bc6e4bbdda2f0818aba",
+      "size": 0,
+      "path": "release/2026-08-30_2026-09-05"
+    },
+    {
+      "type": "directory",
+      "oid": "e162f6aa35f03d1b4419ca7f5220e0d019c150a0",
+      "size": 0,
+      "path": "release/2026-08-30_2026-09-05/processed"
+    },
+    {
+      "type": "directory",
+      "oid": "a82e9b837a172c8d662d2d370b4757e07c067fbf",
+      "size": 0,
+      "path": "release/2026-08-30_2026-09-05/traces"
+    },
+    {
+      "type": "directory",
+      "oid": "a0edeeb5712cde311ecf0fc3f31601e958a73d4f",
+      "size": 0,
+      "path": "viewer"
+    },
+    {
+      "type": "directory",
+      "oid": "2375cebea81dfa1cbc3e01a1d4682d904f629036",
+      "size": 0,
+      "path": "viewer/traces"
+    },
+    {
+      "type": "file",
+      "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "8d55103741cfb8732f1ac327a67e02e239cdd38a",
+      "size": 12968,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "0a13dbb5cfb50c9bce9f3d3a47b98b1d8f3d89f5",
+      "size": 1394,
+      "path": "release/2026-05-17_2026-05-23/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "b967a48791597d816df9dd71e87d2218ef7419c1",
+      "size": 21989656,
+      "lfs": {
+        "oid": "6772d28dee9df407dac2064cf5758a481baf1b8576600965a8cbf47266844d90",
+        "size": 21989656,
+        "pointerSize": 133
+      },
+      "xetHash": "05ced2f8deaed7ff67f36d10d8205c2571cf82c82d6bc38db2a8dceef3fea03d",
+      "path": "release/2026-05-17_2026-05-23/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "145997739abdd2cbbd33fb05986c817ad0be7587",
+      "size": 5014,
+      "lfs": {
+        "oid": "e905f1c1cbb1bac148aaffe7ff21509d4bae74897d87079f056ccf477af53ad8",
+        "size": 5014,
+        "pointerSize": 129
+      },
+      "xetHash": "0a90b61a7632eb20110698bd55412b07d2abddc8fdd6f14494603f694c42ca81",
+      "path": "release/2026-05-17_2026-05-23/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "d335c60dffb3dc93b647e212655fe5f24d9ec2a7",
+      "size": 589,
+      "path": "release/2026-05-17_2026-05-23/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "7fb1bc1a491aea8f3f48f43d8541121ce731e747",
+      "size": 167525,
+      "lfs": {
+        "oid": "80340f7eadd41f84fbce362eab7922cda2c80af836222d16b113aaae1a05e430",
+        "size": 167525,
+        "pointerSize": 131
+      },
+      "xetHash": "a978bb0056426d6bc9a7a321641a355e0b2ce3025f6596b4c7269e7ee2cf1dd8",
+      "path": "release/2026-05-17_2026-05-23/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3a296cb6427568492a8da43300405e64843fb2f2",
+      "size": 484429,
+      "lfs": {
+        "oid": "f768c3a44d6c7eb02340adcb7bceaf5a451e20dc568d7a96d69f78bfb70e09a8",
+        "size": 484429,
+        "pointerSize": 131
+      },
+      "xetHash": "efb7d45b98458989ad12d4afe6a0897227fcc483fdb80f18c2a7a9e4b8770acf",
+      "path": "release/2026-05-17_2026-05-23/traces/2026-05-17.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "29f27cdf2e025075dfa860cb8758621d581bd8ec",
+      "size": 334746,
+      "lfs": {
+        "oid": "553ce7e870a3f33b07f33dd513a20ed8828e6480dff21a63d08584b3a953bc33",
+        "size": 334746,
+        "pointerSize": 131
+      },
+      "xetHash": "78172b1a6b86ed0e3b05cad995b18a689b9c0a1dd8825f06c8a6da757d1d40d2",
+      "path": "release/2026-05-17_2026-05-23/traces/2026-05-18.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "458cbcfd7752f0b0f360a1507906621347c19566",
+      "size": 2493421,
+      "lfs": {
+        "oid": "b750dada416518328f123dc1cab5d05a219b6467934a9860b79eb2656260df0b",
+        "size": 2493421,
+        "pointerSize": 132
+      },
+      "xetHash": "c35042465233fc950def17778ce69f60cef2df5a1c208022821cf3c9cfb2167f",
+      "path": "release/2026-05-17_2026-05-23/traces/2026-05-19.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "cb98248bc755b94bb21895e80971804f0eba188e",
+      "size": 103976,
+      "lfs": {
+        "oid": "ea26af1a19b0b33ee40d89f5007bfd67f66cf4ee574f8b8b2819b6b16865ec38",
+        "size": 103976,
+        "pointerSize": 131
+      },
+      "xetHash": "67d03b5595a902058be380903b860df7b8ec6a4dd1be3829592fe3ae49f8e2d1",
+      "path": "release/2026-05-17_2026-05-23/traces/2026-05-20.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f5f21d99eb72b426cbca340cbacb7f124293453b",
+      "size": 160758,
+      "lfs": {
+        "oid": "e855337d384114d7ffa219ca6fad05774c298b3647cfd1935e1cdc7d0e32ec9e",
+        "size": 160758,
+        "pointerSize": 131
+      },
+      "xetHash": "31cfd073bb92deafd51c63c21408bd279549047486c26566e1e3a36b18e989c2",
+      "path": "release/2026-05-17_2026-05-23/traces/2026-05-21.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "96592b87b3a35685ac9fca6ba2b7fd7b914719c3",
+      "size": 273898,
+      "lfs": {
+        "oid": "452215935300db1df89dfb10e5c85769f8b1d3ff6a10532c8a8abea1378eb6a0",
+        "size": 273898,
+        "pointerSize": 131
+      },
+      "xetHash": "b9b961bb4ec0ee53ba58d5d1937e0ab2f00159c826366e18f4400bddf58e1627",
+      "path": "release/2026-05-17_2026-05-23/traces/2026-05-22.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "8299226e74d5fbcdc6caa7cf74af6a3909fb486f",
+      "size": 168235,
+      "lfs": {
+        "oid": "546fbd81ce41eb0d4804f53268c8bede4bcceaa840212ce64bc1408ef97a3a20",
+        "size": 168235,
+        "pointerSize": 131
+      },
+      "xetHash": "d124456965f898e7eeca9e7d317d06d155f6868b38224c1b919079aff2439995",
+      "path": "release/2026-05-17_2026-05-23/traces/2026-05-23.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "671ad15e6dbf15e932ca79eede8e4e2d30dfb214",
+      "size": 1396,
+      "path": "release/2026-05-24_2026-05-30/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "99de20d5ae179cba21b7bef0e087efa5c8402d13",
+      "size": 24427181,
+      "lfs": {
+        "oid": "a045b793e1de0aed6e877f59e1699b6b496a55b9a522465eacfb9b8d7ad6e4d7",
+        "size": 24427181,
+        "pointerSize": 133
+      },
+      "xetHash": "044f8b2f9d5cab35fdd4afaf19b829a5b2a552b7ccbd3053ae9d0ab2c7cc7861",
+      "path": "release/2026-05-24_2026-05-30/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f863c3255dd2ab8ad582fcdf614ccdda1b1c7a7f",
+      "size": 6029,
+      "lfs": {
+        "oid": "edd9cfed7f4e1e5818dbee32c246ca222d0fd4513408f077dac6f5d02151330d",
+        "size": 6029,
+        "pointerSize": 129
+      },
+      "xetHash": "8bef47008172bbf920fd09cb0cfb0c6962232d2f358512421632014dd73ceb13",
+      "path": "release/2026-05-24_2026-05-30/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7af3ecb481076cd540a943e3d5bd670b0ef20f26",
+      "size": 589,
+      "path": "release/2026-05-24_2026-05-30/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "79ab6fd6e1cf621d4e362be9be80cdc4cd731655",
+      "size": 179107,
+      "lfs": {
+        "oid": "2c6ef1d6a0a51cdf28cf9d5521bb3d589dc62d107e1df2b1cf45bebf76758b84",
+        "size": 179107,
+        "pointerSize": 131
+      },
+      "xetHash": "993fe948a1856d5e280e01371b89cfac1f736329b527820bb57477afb888faf9",
+      "path": "release/2026-05-24_2026-05-30/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5c627aae281d1792871a37ee569a8105042147d5",
+      "size": 1120831,
+      "lfs": {
+        "oid": "acc248f2f6ee358a97d453c2f372e32f5ffdb8de8105bb52078a660776719715",
+        "size": 1120831,
+        "pointerSize": 132
+      },
+      "xetHash": "92835404ecbefb8a657bf505ce7a320daea8784f80e8abee8ff103c2c9fe3fa1",
+      "path": "release/2026-05-24_2026-05-30/traces/2026-05-24.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "e19ec5cf5e9c834069a75e652ee235a7629ccc34",
+      "size": 661566,
+      "lfs": {
+        "oid": "6b3e2d56f2a5a22451d996edb799ca9af0122781129a49178332c2488715479b",
+        "size": 661566,
+        "pointerSize": 131
+      },
+      "xetHash": "a18b3412f4e48602ff9c87913fb53869972f074981d023a2c7dd57434c7c6d23",
+      "path": "release/2026-05-24_2026-05-30/traces/2026-05-25.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "7a2d25debcccaaa990f43770a22eab2d10b8e904",
+      "size": 416309,
+      "lfs": {
+        "oid": "c991804e6750db79351c73cfda3aec871b10887eeb96d9a5355177a2cc6b7b20",
+        "size": 416309,
+        "pointerSize": 131
+      },
+      "xetHash": "1a5ab962d462e3fe86b26e30be9571535c83f939ab43fe3c7228efb508de3d62",
+      "path": "release/2026-05-24_2026-05-30/traces/2026-05-26.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "e7cba325efe84f10baffbd5da3df932d90863682",
+      "size": 634528,
+      "lfs": {
+        "oid": "f765215b40c2b89aa0de09426461ba2295655b1824652d98b762c253e02283d6",
+        "size": 634528,
+        "pointerSize": 131
+      },
+      "xetHash": "d647b4364402e37ee4de27809639cefc11c1c7f88a68f98d6a92cda7603e1f52",
+      "path": "release/2026-05-24_2026-05-30/traces/2026-05-27.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "24fd7e9b82d68cb715ecb0a91ed5f2f14996ed30",
+      "size": 290896,
+      "lfs": {
+        "oid": "fe725b1e0b9883d2fe0e5f9d9f1542a9a04e096c8d3dcf942602bdfc329a4d70",
+        "size": 290896,
+        "pointerSize": 131
+      },
+      "xetHash": "ad3aac0b3a4ccba9dce33cb7ad88b1343ef9778fd0951c98be6cd104c63a5d92",
+      "path": "release/2026-05-24_2026-05-30/traces/2026-05-28.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "77d6899745dcb9372f2466da6a61b507e3f3ce91",
+      "size": 243699,
+      "lfs": {
+        "oid": "21d676f447d7256cb69b2ed1ac2490fc611e23683c0a63bc8694e53cd321a06c",
+        "size": 243699,
+        "pointerSize": 131
+      },
+      "xetHash": "d0684446b5d25a5686d9198c8bfe914f8ed0fce8cb50a1c856a2b14a1d8b8fe5",
+      "path": "release/2026-05-24_2026-05-30/traces/2026-05-29.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b8701bf293230be0a5b8917cee3bd2a642ce26f6",
+      "size": 177310,
+      "lfs": {
+        "oid": "de0416ab00cf4b580b95844558f9f508e657c0108766491df307988447833ce5",
+        "size": 177310,
+        "pointerSize": 131
+      },
+      "xetHash": "b5e32b2fee84e224bcf298af2337e4af257d6a2bebaa542030c39e9d1b76a1aa",
+      "path": "release/2026-05-24_2026-05-30/traces/2026-05-30.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "afe0156d108ff0a22c10fe4a1398d7d37b5afeba",
+      "size": 1391,
+      "path": "release/2026-05-31_2026-06-06/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "a755b2e6789c4885579c14211d8bbab7b64537e8",
+      "size": 16381638,
+      "lfs": {
+        "oid": "bfb76d58fc23d5afe92bdb3f9503cf0c19cb983586744706f47b5f94bd0f2d69",
+        "size": 16381638,
+        "pointerSize": 133
+      },
+      "xetHash": "407be6704fa842320205d4177da5bccc33b07e23bf4612f0ec62079abdba9faa",
+      "path": "release/2026-05-31_2026-06-06/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "45ea47e5af9c3510844072a271ba6fbe2d1d655a",
+      "size": 4013,
+      "lfs": {
+        "oid": "17a5e612765dbe759bdc659d9fefb80b4ab500c7ede979ff4529aedfbb93b89c",
+        "size": 4013,
+        "pointerSize": 129
+      },
+      "xetHash": "11aa5029b8f7dea94d0de271643b9a2c80c2a8acbf46e6f1b75ccb9ab5ff1855",
+      "path": "release/2026-05-31_2026-06-06/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7d85dda297649d4ec7ec8f8a91f9ba511920f655",
+      "size": 586,
+      "path": "release/2026-05-31_2026-06-06/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "1949f4cde424a45249c40a92e93ec727a3394bc7",
+      "size": 100951,
+      "lfs": {
+        "oid": "9ff181f94cb8d9bef95c9d68757c71483c7d128cafd7e2e38ca9c2dd88c4dae9",
+        "size": 100951,
+        "pointerSize": 131
+      },
+      "xetHash": "9bb3038167c91d22b27fe72ba93e4bd0edb6317b26eee495086b3e9ea6264dba",
+      "path": "release/2026-05-31_2026-06-06/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2bed83842f0c8d89d7f32bef8c02bfd2f9dce979",
+      "size": 289794,
+      "lfs": {
+        "oid": "ec6a3baca17702a28dac1b0d53da10798cc5af1b2448617f303a9f07b11e6663",
+        "size": 289794,
+        "pointerSize": 131
+      },
+      "xetHash": "8c49a9ed84763c1a9b3741af0e86b4d8ec67362c41c00288f07df92a8903d614",
+      "path": "release/2026-05-31_2026-06-06/traces/2026-05-31.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "321b47e00590e785fdbe3f341337ba3f44462110",
+      "size": 295304,
+      "lfs": {
+        "oid": "f15e161472df66629ba73f3da0207ea732456068c4079c19df63432585e247a4",
+        "size": 295304,
+        "pointerSize": 131
+      },
+      "xetHash": "053a950d14e5652ddcab62b4574529318ee114fb4e2ff81dbfefe2387ce35a2c",
+      "path": "release/2026-05-31_2026-06-06/traces/2026-06-01.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "48cf691b39d91fb62058155bc31fdff7c3b12f76",
+      "size": 143361,
+      "lfs": {
+        "oid": "fcc19259e5948e0759269059ed58287bbfbc31fdcff97acebaa083e65c7e37da",
+        "size": 143361,
+        "pointerSize": 131
+      },
+      "xetHash": "e99c4ec9ad6145da20f513cf41fb355f1ff4a3a9397b6cdda10735d8daf4acb3",
+      "path": "release/2026-05-31_2026-06-06/traces/2026-06-02.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "decb5660e74b4dc85ea8c8bf16d810757bc2472a",
+      "size": 404013,
+      "lfs": {
+        "oid": "989d1cfb7c4afeee7e759105ed7f58cf4e888821bfabaaa7f70ea4dd2463bacd",
+        "size": 404013,
+        "pointerSize": 131
+      },
+      "xetHash": "9b3be90df7421d2c27cc2649ef1fcf118d7a09b2334df42cb29504dcd29d19b0",
+      "path": "release/2026-05-31_2026-06-06/traces/2026-06-03.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "8ccef9c1866b44c834d05fb138d2d7e0829a4a89",
+      "size": 76734,
+      "lfs": {
+        "oid": "6be5b22564a3f2b10e3db811df6908808592c86826a44f85a385c0cbed18c478",
+        "size": 76734,
+        "pointerSize": 130
+      },
+      "xetHash": "a80e3e1451a82837242037ef0e4862ef8b9c68ca9f3b3ba7d33bf268ee61a4e9",
+      "path": "release/2026-05-31_2026-06-06/traces/2026-06-04.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "1a1d837580d87ded31a597d4cb0e357c9db51a68",
+      "size": 257521,
+      "lfs": {
+        "oid": "36e9719dbdd784a882798be6c486415b2fd9df62c339d7174bc78fff29096420",
+        "size": 257521,
+        "pointerSize": 131
+      },
+      "xetHash": "f66596632e7c0d135882cb12bc0103bf376a78f0d665a86b2be7febd35805ca1",
+      "path": "release/2026-05-31_2026-06-06/traces/2026-06-05.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f65cd78f271832ed10e2e39a396d46286e5961e8",
+      "size": 103727,
+      "lfs": {
+        "oid": "ac71d23c0c190c399e90c031d918af982d985ea82dcb8989d9ddc7735328e97a",
+        "size": 103727,
+        "pointerSize": 131
+      },
+      "xetHash": "b5b25383b9f40749f00a4beabbe1d2dc206de5e563c99c1831ddc709e8a31aca",
+      "path": "release/2026-05-31_2026-06-06/traces/2026-06-06.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "eb5bc5287b543e3388d95faa4e0adb51d41766a4",
+      "size": 1392,
+      "path": "release/2026-06-07_2026-06-13/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "21bcaf0d7b69bae3fbc98a069c84260b99ea26f1",
+      "size": 7885194,
+      "lfs": {
+        "oid": "81c8642eed8141a6911d9321be96454d1620acf4d4e36faa50a80c8c59ca80c5",
+        "size": 7885194,
+        "pointerSize": 132
+      },
+      "xetHash": "a35efbae22662983ce0b02488757ca33cd2bdc5d16d25ac03401c89a015bb337",
+      "path": "release/2026-06-07_2026-06-13/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6b58a2d501ca1c9b6d1337e0f2bdd6a66bd72cef",
+      "size": 3528,
+      "lfs": {
+        "oid": "5025c78dc15fc8e9bb422fc6cd994ac2c80e992f597a88a0f6bf3c3210b6a18e",
+        "size": 3528,
+        "pointerSize": 129
+      },
+      "xetHash": "48e0a635af3ec85fcf2281c214c1b669e5ea56be4147648ce7aac5ce403942c9",
+      "path": "release/2026-06-07_2026-06-13/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "228d691d440d63a42d6df911ccf284d861487ee0",
+      "size": 585,
+      "path": "release/2026-06-07_2026-06-13/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "731c72a1d24bf629b506c4a2c80b80311b5ce259",
+      "size": 102254,
+      "lfs": {
+        "oid": "c1bdcc4242885f2b9351cd311bfe8decacf995a206d17ba013c27714d53a8bf9",
+        "size": 102254,
+        "pointerSize": 131
+      },
+      "xetHash": "9814a4abf60f41c028a82d73d432a41d9da52670cd8e2b7487e54212534b291a",
+      "path": "release/2026-06-07_2026-06-13/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "add6242b51ef7d2826a67d309e623b792192d902",
+      "size": 334465,
+      "lfs": {
+        "oid": "d83862e54d1106ffa45f54827cc09cbb762784af898c54d0487378e35d6307ed",
+        "size": 334465,
+        "pointerSize": 131
+      },
+      "xetHash": "983ab47805bac752899c75ff019e5aa07e1e1ed5a5ae5e66701ae85b6e394fd3",
+      "path": "release/2026-06-07_2026-06-13/traces/2026-06-07.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "cf77299a9b4852bbaa04f28df4d8e5cdfdcaae43",
+      "size": 321824,
+      "lfs": {
+        "oid": "514b809beb3328bc033a11eab064d05d4a645e41d5b0715fca58a29510a2adbf",
+        "size": 321824,
+        "pointerSize": 131
+      },
+      "xetHash": "625a9e6af2733f0c57300dfd0a5c23a32060a044d0577667dd8e12581592c27d",
+      "path": "release/2026-06-07_2026-06-13/traces/2026-06-08.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "ec3083ce3e7a11a303fe46eaf64c869c2a9a1687",
+      "size": 209637,
+      "lfs": {
+        "oid": "caadcd4ec0a48b32d14df51cc2dbbcff8efc86bd62c532cd58fb9c09ce779529",
+        "size": 209637,
+        "pointerSize": 131
+      },
+      "xetHash": "c0f760d2fef0d1d568cb4c7d0943f7db52c201457e8ee37f6e600d678719c011",
+      "path": "release/2026-06-07_2026-06-13/traces/2026-06-09.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "c007b8393f3e6402bce356e089ccc0a1d9effa68",
+      "size": 206210,
+      "lfs": {
+        "oid": "44c9d9c7defb1ad5e0094639c4196c68932979f1adda479f1247a7ee7ea6c24a",
+        "size": 206210,
+        "pointerSize": 131
+      },
+      "xetHash": "df16ffb42cff760931556f1ebb690b31004d9f07c69226f7d49419f3321f9559",
+      "path": "release/2026-06-07_2026-06-13/traces/2026-06-10.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f16a1d2a43f729ab04db33717e24e558b38c7916",
+      "size": 197921,
+      "lfs": {
+        "oid": "5784672e984f0b8296b594961e874b33232134cf27fbf6ee83ec87413e0a2d36",
+        "size": 197921,
+        "pointerSize": 131
+      },
+      "xetHash": "f6d670fd271b31c00f5f44ea0c60f7b5c4e1de2aae6d2033abe9eaf3a1736a66",
+      "path": "release/2026-06-07_2026-06-13/traces/2026-06-11.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b97ed634f50ddaf093fd8acf9a89dd6ae439da3d",
+      "size": 172078,
+      "lfs": {
+        "oid": "43594449e8035ec5bbaf187c36215727cdaf309dc996bb684fb37b4943ae6554",
+        "size": 172078,
+        "pointerSize": 131
+      },
+      "xetHash": "67f3cc3fdbaacd53b1d87254374e9f93e7e82d5bf73e87369097d3cbd2ed0520",
+      "path": "release/2026-06-07_2026-06-13/traces/2026-06-12.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "409e80a3a5444faf4ae30f77f9c70ef39699639f",
+      "size": 133304,
+      "lfs": {
+        "oid": "5df863987fdf0d73825192eae43f588b058e705b34a6bdbb1161b1a9b462ca2b",
+        "size": 133304,
+        "pointerSize": 131
+      },
+      "xetHash": "8d95a1c435c5299ddcfcf05d4b04b479c86201e4f4ffe60cacb66b19105aaad7",
+      "path": "release/2026-06-07_2026-06-13/traces/2026-06-13.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "c83f4690f827ed8ca3e7ee888dadcd999e669699",
+      "size": 1455,
+      "path": "release/2026-06-14_2026-06-20/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "3d19462a2b29fe4600213b494a0dbe654f65eb02",
+      "size": 58290653,
+      "lfs": {
+        "oid": "1e3ee32ffe76fce288ea4b71c79fd6af34c97c7dc9bef3050269276ae370576f",
+        "size": 58290653,
+        "pointerSize": 133
+      },
+      "xetHash": "d7b12c8ce1e5a5a881069abc8404635b4a70bea6328194174bebe10d7be9d0c9",
+      "path": "release/2026-06-14_2026-06-20/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "dc0cd5a0941aee1c3c782a2a3925c079336e46aa",
+      "size": 11704,
+      "lfs": {
+        "oid": "66799ec7bed41d89596389911ef5bb7e4745be640cfb52ee6fdf298dfa94c667",
+        "size": 11704,
+        "pointerSize": 130
+      },
+      "xetHash": "285fc31a725dc7106dbe589cd984dfcfb822492e72a795fa99a77ddb0a55a52d",
+      "path": "release/2026-06-14_2026-06-20/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "cf58e03143a057a8b0d56c58b168f668efce964a",
+      "size": 590,
+      "path": "release/2026-06-14_2026-06-20/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "bf87ff28e3d4d679a6a8589e678e1f25007f3e65",
+      "size": 507460,
+      "lfs": {
+        "oid": "7311d18b7da84bcbe67d7aa6262fcd9583cec7f7dee73d010ed14fecc079a272",
+        "size": 507460,
+        "pointerSize": 131
+      },
+      "xetHash": "517e7a3923bcbc8e8165a149dc3a7de74e1b198d9ce18bac0ddf6270d8cec71c",
+      "path": "release/2026-06-14_2026-06-20/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c91cb26f8e6cad553c9d20ca4621fc5d11cff002",
+      "size": 295951,
+      "lfs": {
+        "oid": "1adc4846f156d8823cc348a538bd27cc5b066d2592f15b34c0647aeb251f3098",
+        "size": 295951,
+        "pointerSize": 131
+      },
+      "xetHash": "2e70d7bc15dd868b8185a22807596e661e38b6ea8c7adf8d6405c52b9e7920e2",
+      "path": "release/2026-06-14_2026-06-20/traces/2026-06-14.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "156728ff4e64c15ec2c251f9a147463fd7e416da",
+      "size": 239054,
+      "lfs": {
+        "oid": "6c3502f6a5b64e79a0e8c02df0480979263f42b35e1e7a09491ae3f14f97c00f",
+        "size": 239054,
+        "pointerSize": 131
+      },
+      "xetHash": "efbd839317145b9f25baaf65a9bf6bbb6b07955309d81cb51d840e99ff20323c",
+      "path": "release/2026-06-14_2026-06-20/traces/2026-06-15.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "9ff86aa8b7ef453f2425419d808b7e733ce21044",
+      "size": 296606,
+      "lfs": {
+        "oid": "e59b1cafb3adb0766792678b137bf194273dfe709469ea6c1c987539732c2674",
+        "size": 296606,
+        "pointerSize": 131
+      },
+      "xetHash": "4f01df4d1a359eeeec6baaa3d0be9bb2080a9f10decc22a1a2495da7f5a31452",
+      "path": "release/2026-06-14_2026-06-20/traces/2026-06-16.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "c70d346c58ff1eb1c821ee700e8db377d9677133",
+      "size": 376521,
+      "lfs": {
+        "oid": "be64625cd124b9f84fa6b633e0769cf06f67e36096399a94015d1338d7651e64",
+        "size": 376521,
+        "pointerSize": 131
+      },
+      "xetHash": "c2c2b6d438c531294745dd1d1f6a825bb921a74ac88b685fd665997cc5c23677",
+      "path": "release/2026-06-14_2026-06-20/traces/2026-06-17.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f01636f138b4c79cbaab147d706b4106141e796e",
+      "size": 1189237,
+      "lfs": {
+        "oid": "fdaad506e9a8d0dbe5c43df14973b9128173c6d9881edf4cea00baf168fabca8",
+        "size": 1189237,
+        "pointerSize": 132
+      },
+      "xetHash": "660e8843a25795af86500532fb569acff5e6357b22214852fffdecd15004f522",
+      "path": "release/2026-06-14_2026-06-20/traces/2026-06-18.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "1407c174f391777f55491e34f69d7d5faed4a009",
+      "size": 1077545,
+      "lfs": {
+        "oid": "9dd4fe50e297b56177cedb47138ad4061e75ff92d29bd5329692e305e3325ebb",
+        "size": 1077545,
+        "pointerSize": 132
+      },
+      "xetHash": "a777c7822e87503b5a9691b7f19541ac0b0efaa0c99eacbd0471a3418f481ba3",
+      "path": "release/2026-06-14_2026-06-20/traces/2026-06-19.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "e17a80a863a295c53f8520878d20f1122c5515f1",
+      "size": 3565991,
+      "lfs": {
+        "oid": "edd4cc748f5d94a5adea3292d852d52e6a68534db6fad247bcc3790931b33f3c",
+        "size": 3565991,
+        "pointerSize": 132
+      },
+      "xetHash": "4b7b64c2b88ba383914d9d1ae4326faf3a8ab6e277001bc7ad1f8971507de9ec",
+      "path": "release/2026-06-14_2026-06-20/traces/2026-06-20.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "6fb89f8f3834bfb5b5118502c2a3358b89ceab1e",
+      "size": 1627,
+      "path": "release/2026-06-21_2026-06-27/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "bd4dfed5f3b10ae9a990b6f709188a727b598ec4",
+      "size": 101883471,
+      "lfs": {
+        "oid": "82e639ac17c4560e05c5f4cbc4b24cad9fb8f006c5f8b8a79fff1f8fcf27d4a8",
+        "size": 101883471,
+        "pointerSize": 134
+      },
+      "xetHash": "b8133406cc72e05564449ac253ce7016f5454a18227097bc1129de0002ef23fa",
+      "path": "release/2026-06-21_2026-06-27/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "2aadaa038a00e24f05e46c90bb6ebb935200d92a",
+      "size": 17300,
+      "lfs": {
+        "oid": "8edb18feeb8cc7d014e8824f2e3e0714d0e255a0e1e9888cb0951677657d48dd",
+        "size": 17300,
+        "pointerSize": 130
+      },
+      "xetHash": "e50c15c6de49c60c2def55304f09e811783a00b7770994e51b2e3f0b756a4a21",
+      "path": "release/2026-06-21_2026-06-27/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "0eb7c168ac06dd2cac623734a582b59d9203d347",
+      "size": 591,
+      "path": "release/2026-06-21_2026-06-27/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "def44651b0f2a48eff6ffb70d5f9cf00e4233a92",
+      "size": 757720,
+      "lfs": {
+        "oid": "81568effa216f996c5f558a29e5f125353642e34383221a09acdce4bbe7b2e8a",
+        "size": 757720,
+        "pointerSize": 131
+      },
+      "xetHash": "f2ebf479e3a08fac79e06db7542a5d806c6f86b9123a5b025ae707cef1436810",
+      "path": "release/2026-06-21_2026-06-27/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "14df7baa30fabfce10429890ac900ef96ed3d50a",
+      "size": 59726,
+      "lfs": {
+        "oid": "be2875ee6b0a324df65865797ff50d3b5df0958bb5c19fba4598b24932b3dcea",
+        "size": 59726,
+        "pointerSize": 130
+      },
+      "xetHash": "1fca55f0d13d648f93d274780c2a4ebd4c226160de5f3f728ae2eef42c2a0c18",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-20.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "78b76df4a23aa0730519e801445688cd12072b43",
+      "size": 1957597,
+      "lfs": {
+        "oid": "6febe1f01df542cae13daa2e509d22d1a86b78b22bfad21ef4f44b027c549e53",
+        "size": 1957597,
+        "pointerSize": 132
+      },
+      "xetHash": "3aa34c06d1180f699659278d0fc4cad9ec14e6fe7f69d7d887b4232c862032d4",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-21.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "a6e32123ff89b2d3c1a299be3a82107662b1a193",
+      "size": 895137,
+      "lfs": {
+        "oid": "d4ba4ae06c01609e12ef3ef2517d4b5ee44b21ecc61656df1a40c7c4df00a601",
+        "size": 895137,
+        "pointerSize": 131
+      },
+      "xetHash": "eb17075592df320b3f2b613e0e045b5c5efd91d18525b5c3c5e456c9eb79404a",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-22.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "5b3c34a2d777eb5ac4d488aa55840189cc7ba50f",
+      "size": 2174857,
+      "lfs": {
+        "oid": "93a9d9cdda249325bbd6026d866dd2352909e6467d90619c955cfd4bbf8f3a1a",
+        "size": 2174857,
+        "pointerSize": 132
+      },
+      "xetHash": "a89f3bad2d52866f55dca4b9cc883956093535e2d33e1e22a94a2aa31d9ced0d",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-23.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "2f46234b10cda4d0208eafe3766102be3e92a8f8",
+      "size": 2529886,
+      "lfs": {
+        "oid": "2ee616fbd75431f43a180af3c6dcd256926471d85274ba4a4a3f7b2e122c264e",
+        "size": 2529886,
+        "pointerSize": 132
+      },
+      "xetHash": "956f3eb72f21b0d4a51c4a6ec7b5ed86a2a0e0439c37bcc0718050b03ad83c2e",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-24.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "d9572594efe366ffc66f97ef194924c50c9dd610",
+      "size": 1069840,
+      "lfs": {
+        "oid": "2518a321519a284268f8e8def57cbdb8b79217eb27accefa66c47ff7fbf46f55",
+        "size": 1069840,
+        "pointerSize": 132
+      },
+      "xetHash": "a01e6b12896b3eecae0c44047212babe3b2e0450e38ff16964ba0ad6e16f1b7b",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-25.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b4e93bba836968ff1c22d893e3c636f5915d754d",
+      "size": 1740686,
+      "lfs": {
+        "oid": "30f66d4b3424e08f4764630cbbe60ba07947d503ed54398ed5d0a5ab384369a2",
+        "size": 1740686,
+        "pointerSize": 132
+      },
+      "xetHash": "04cf26ba2ec87d9a2f5a00fd4f84aca020cedee943555e6e563ff81b42a9369e",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-26.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "5b2941463e007dd3bbc563a1fac0e3eb7ab8bcff",
+      "size": 1904273,
+      "lfs": {
+        "oid": "cbb6601922053a385b4c762323adec536e0b695b18e5869cb67c3af4ffa0205a",
+        "size": 1904273,
+        "pointerSize": 132
+      },
+      "xetHash": "0b28ee92133633479134e5b998f7793e2423f752a3f3f48b13c71d820226dd6d",
+      "path": "release/2026-06-21_2026-06-27/traces/2026-06-27.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "46c8b8da0789b620dac19aafde4069b561d05eca",
+      "size": 1459,
+      "path": "release/2026-06-28_2026-07-04/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "aec8d7a965fbc04d71afa1780f5959dfff677abc",
+      "size": 185210734,
+      "lfs": {
+        "oid": "d146b14e3353a675b0c9427ee013df5fd022370ce57649df29ee2e8c7bb72efc",
+        "size": 185210734,
+        "pointerSize": 134
+      },
+      "xetHash": "a86b1ecd1a5e0ce4a6769cfbd176a41aa232a7dcb47571f505e4d09122302af1",
+      "path": "release/2026-06-28_2026-07-04/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e335228070f94226051ba47a5ebf1cb81bc5e06f",
+      "size": 16375,
+      "lfs": {
+        "oid": "5c35b06ae9fd0d1225b40cc9a9bc183d2baaaf316cf11cf9d8f15cbb60a44f10",
+        "size": 16375,
+        "pointerSize": 130
+      },
+      "xetHash": "4e0fd534d57abe505e41df29444221126d686616b97f868aa93a08bd0a48a036",
+      "path": "release/2026-06-28_2026-07-04/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "75289f90530c75a41b3955413059c1d461eb6dc6",
+      "size": 591,
+      "path": "release/2026-06-28_2026-07-04/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "c6b234aeb3a36cf32b01a4a7d1445a97d63d3990",
+      "size": 828097,
+      "lfs": {
+        "oid": "cf933102c42e8644ca2ce682d1102fee6892a1f5b11f097a611bb3c9095a8e92",
+        "size": 828097,
+        "pointerSize": 131
+      },
+      "xetHash": "055e70b6611ebe97c26af130740ba7ad4ff349138f118389b7a55cb80720fc8b",
+      "path": "release/2026-06-28_2026-07-04/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "fb7ad692b6ce247f62ddfa8c42bceb8ab886f0d2",
+      "size": 2293650,
+      "lfs": {
+        "oid": "4a3d98d6db0ae5756d6a0792ffb31ed6905d225dbc7a8f730339daead1844dc7",
+        "size": 2293650,
+        "pointerSize": 132
+      },
+      "xetHash": "cbf32ae8e05505ba67a29df52ac2f98e6edb74ae7cdafa488297e9065a1c8388",
+      "path": "release/2026-06-28_2026-07-04/traces/2026-06-28.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "2c4d94a50f84d64cbafa228b7755e855d7914f5b",
+      "size": 2626040,
+      "lfs": {
+        "oid": "e381a1068b3f11469f4772ff854b0129c19da3d03470143b17dea171c87c4ee2",
+        "size": 2626040,
+        "pointerSize": 132
+      },
+      "xetHash": "59ce58a60deb411e0c8717916dbe5200c1b6f6c1f7d89528424f558e5ea2b7e8",
+      "path": "release/2026-06-28_2026-07-04/traces/2026-06-29.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b75383376ed9faa38621d44bdba3c3085955fe53",
+      "size": 1582532,
+      "lfs": {
+        "oid": "1ed3d6d3ab8a96006307c6913673970f4ea0d42ca3c2eccc9e844b977ea188be",
+        "size": 1582532,
+        "pointerSize": 132
+      },
+      "xetHash": "0dd93a914a313e79e8e1518c72f93c8814ce5b2923b49c43333b70aaaa274b46",
+      "path": "release/2026-06-28_2026-07-04/traces/2026-06-30.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "fbf832ecd4309949c04c84e759ffd10e6f80e8b5",
+      "size": 1514722,
+      "lfs": {
+        "oid": "fed6a44bd2471f8aa5737a4c0f7b322ecba6506d129fa19a265f5d6f16edf988",
+        "size": 1514722,
+        "pointerSize": 132
+      },
+      "xetHash": "f1b28a8bbb57dc965378a6c31668cf98f62892ea2278d3d3c4f62feedf9ff858",
+      "path": "release/2026-06-28_2026-07-04/traces/2026-07-01.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "3d619be5eeabfad67eef00cf345a8546d07f693a",
+      "size": 1438725,
+      "lfs": {
+        "oid": "20a571648b9cb180f5337f6693deedf0f1d5212e22881e0d80a11a85f8081c58",
+        "size": 1438725,
+        "pointerSize": 132
+      },
+      "xetHash": "714ae8da4d69c2ef65467f5204cacfb4d354831a897dad12e5794513b2367998",
+      "path": "release/2026-06-28_2026-07-04/traces/2026-07-02.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "95e7584b00ca30d942f395b5882ce0dfb85ac768",
+      "size": 1847590,
+      "lfs": {
+        "oid": "d366ba32d1a0d235d1f2db3848c4130c96d5240cc2015f678bb430907820f89c",
+        "size": 1847590,
+        "pointerSize": 132
+      },
+      "xetHash": "d1eeb5e37e17022899d913d309f380bc1d52eae4dbf2a48314181b3fc9fe344e",
+      "path": "release/2026-06-28_2026-07-04/traces/2026-07-03.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "7441ce5f2275f5d8e6eb3da5c33a7276ba2f39d9",
+      "size": 1933199,
+      "lfs": {
+        "oid": "2ec926432ee3f84d933afb9a7f5b329ad764c1e4b4fd33a9ff65e2ba6d85df0f",
+        "size": 1933199,
+        "pointerSize": 132
+      },
+      "xetHash": "cd8593869cb791aab183493a804c907c326703c1110395a2906514d039e4356d",
+      "path": "release/2026-06-28_2026-07-04/traces/2026-07-04.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "44ad7b7dbeed461353c83d76db4467cb72bd9d43",
+      "size": 1626,
+      "path": "release/2026-07-05_2026-07-11/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "582359c610b294c65400fd5392e9b9fc995dcb09",
+      "size": 177354609,
+      "lfs": {
+        "oid": "502b4635f3d9b87b42523c181c0dcef4e91f918b8c104cc628e79bd42affaa20",
+        "size": 177354609,
+        "pointerSize": 134
+      },
+      "xetHash": "c0f1861cbb9162bef847218a16c666d87fedf5a5395176b6f4f8070d230c87a5",
+      "path": "release/2026-07-05_2026-07-11/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "52d31567a6b10dfeaaa9d87f74a81947abd63189",
+      "size": 23675,
+      "lfs": {
+        "oid": "e9cd6df3a3be20b43eaafb182cec592b283c70046a1d296801f4883f395ed743",
+        "size": 23675,
+        "pointerSize": 130
+      },
+      "xetHash": "609c66844517ace8acd78b64c2ddd2951fcbb01fb518077b6f90d6df86895b4f",
+      "path": "release/2026-07-05_2026-07-11/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "75a3b984b343eb00e2be53fb29524cbf14959481",
+      "size": 592,
+      "path": "release/2026-07-05_2026-07-11/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "2350cd425d4802f441fc7fcb0914bf6fbee0ed70",
+      "size": 1014252,
+      "lfs": {
+        "oid": "c84c790b85faf38304da734a6ef834ab4634d7ae840f7ab404eb7b8ce4c5d3eb",
+        "size": 1014252,
+        "pointerSize": 132
+      },
+      "xetHash": "5812ee635cb1b19cba675f2de5466467cfb9145659ee21d3e8611064032deff5",
+      "path": "release/2026-07-05_2026-07-11/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e649e6679d15d98ae52a0f46de38890711a09b98",
+      "size": 93491,
+      "lfs": {
+        "oid": "3fcf425d2dafb6e12d53783595af22cd3168d5a6bfda64d9868f275bb5edc004",
+        "size": 93491,
+        "pointerSize": 130
+      },
+      "xetHash": "39e277dc1dff3332f9e3e16d6ddd4a3eace66929bfaa5394994178deeb74956a",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-04.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "517dbee62401e65d9b1beab1e807f253b5018e5c",
+      "size": 2249536,
+      "lfs": {
+        "oid": "70ba80123bb2f69df6c9d03b0972ffc148a1e4f12dd35ebadc98692c7be5803f",
+        "size": 2249536,
+        "pointerSize": 132
+      },
+      "xetHash": "18bcc4ab09961276d92595d9ab9751ba95d231e2dbd9119be9e032c6b2a5899b",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-05.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "d875a820f936306591d7ec48400f22412b3ee155",
+      "size": 4589545,
+      "lfs": {
+        "oid": "f52e6a38ffe5c463433bf4e99981dac551de34e066eca1d426af9a1f27587447",
+        "size": 4589545,
+        "pointerSize": 132
+      },
+      "xetHash": "b82ba480b32bb0b8434c3c04c108db0ce02af9195c7c5c7073db4d624c475c02",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-06.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "026338c9b461b97948859092f04e06f280a8a567",
+      "size": 2120463,
+      "lfs": {
+        "oid": "1ef04b653e21d171fec2a148fc75c8a4a8e48d7ba52db39e0d22ad12d5f019f9",
+        "size": 2120463,
+        "pointerSize": 132
+      },
+      "xetHash": "7faaa67f20eb148c1f2a01e1eb105120e64b2f98b0c2258c247e61dea205cc43",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-07.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "bfc2d419c6e6c4137b17e1a6111e7b65e9fb47fa",
+      "size": 1583947,
+      "lfs": {
+        "oid": "ac5d2f5710541a6fced46c9240d5438eda31a46228df39dbba4b2723de08df10",
+        "size": 1583947,
+        "pointerSize": 132
+      },
+      "xetHash": "8211482ac8db5628ab827f47f16ac52a7d69af8725bc2a24d5be53d5f26d5c3a",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-08.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "1188cbf6746a298ed803256513941dae6e3123df",
+      "size": 1947245,
+      "lfs": {
+        "oid": "a3fad35c86a558aac8a886633c7709b1ab16460d0b3de44d942101fb8e766426",
+        "size": 1947245,
+        "pointerSize": 132
+      },
+      "xetHash": "05fbb888ac32a285c12bc66a31ffa0e52468c7218c9da4a0c213fe8e7ccd3b1c",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-09.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "67971e72c40f842f6c7c5fc78948901f74cd0082",
+      "size": 1211154,
+      "lfs": {
+        "oid": "df5b8203df156ea9470bee4dd4e4b7bc3786b84ae718f37a3459ac2f2c99f44d",
+        "size": 1211154,
+        "pointerSize": 132
+      },
+      "xetHash": "6751297a81cc8d69ce85416a88484a20dbe8264db9f2412dca508a5b9542e618",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-10.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "737a202bd1802439796919d83c380783d6460d75",
+      "size": 1496130,
+      "lfs": {
+        "oid": "3981f7e8a1f2b40fc8cfed1e2a85774c51e76640786d2ccf69216bde9ba72e93",
+        "size": 1496130,
+        "pointerSize": 132
+      },
+      "xetHash": "409b4125a61b3a4923140df29de58eb17dbb89817b1b3410673d5e2fb0da544e",
+      "path": "release/2026-07-05_2026-07-11/traces/2026-07-11.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f13d82ba5d6687a203534b94d70f55f7d196d78e",
+      "size": 1631,
+      "path": "release/2026-07-12_2026-07-18/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "ade14141142ea33259515328727cbbd255f9d1a6",
+      "size": 390981191,
+      "lfs": {
+        "oid": "b479e68289f78cc184c650996d0d7cbc07fa5169a5ccc6a6dc8939d2e536b024",
+        "size": 390981191,
+        "pointerSize": 134
+      },
+      "xetHash": "6f576ac25f547eee5a6646ba08da277c4b1fb95ab68c3b63aaffa5f32a7411a7",
+      "path": "release/2026-07-12_2026-07-18/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5a435a1dc806288052ca19a08836fd25abb3771c",
+      "size": 23873,
+      "lfs": {
+        "oid": "f89255cc32b3ca04c134d659928c1e7393ce11856faa69e02b55481efe7a81de",
+        "size": 23873,
+        "pointerSize": 130
+      },
+      "xetHash": "48b3da2c1cc440c4edab0e4cc2b08afd6642b36840f7de9daf6e5bb3d30f2d66",
+      "path": "release/2026-07-12_2026-07-18/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6ae93ff55b77dcaac83de8b919fa69b690836d5d",
+      "size": 592,
+      "path": "release/2026-07-12_2026-07-18/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "e10fd84e56d254ad3ea1beaa7b9e991b9ccbbe61",
+      "size": 1257667,
+      "lfs": {
+        "oid": "10cb1574a45c41da82cbf5da75b8e323fdd3d40d09ad424c563ec5de68b03197",
+        "size": 1257667,
+        "pointerSize": 132
+      },
+      "xetHash": "4c97fe13449afafae7d6af13f2b66f3e5b0aafb602b06a98a80e61085662a16d",
+      "path": "release/2026-07-12_2026-07-18/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "11d3cdeef403a7314ba1e55f1e349db8dcbbfe7c",
+      "size": 242700,
+      "lfs": {
+        "oid": "497fe1b39c1f35bf31904ffc55b3aefceb2bd22f736a77f421bfacfc60862875",
+        "size": 242700,
+        "pointerSize": 131
+      },
+      "xetHash": "f3afca379d62ebf05429d723a192ce1cce4e6ec4bb1aa5bae27d6b286be6fe61",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-11.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "4e4694881b21cf290c0fa3530fb3cff9fd6efab7",
+      "size": 2393715,
+      "lfs": {
+        "oid": "891ce3f05c0c019034fb6bb2a8aca244f6c78a084594a119dfcdc5e95ab578bb",
+        "size": 2393715,
+        "pointerSize": 132
+      },
+      "xetHash": "d74db3af96017e1f8c856339ca5fe922e08109c7d2942ca970575b29bcecb47d",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-12.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "50f1d874deae98e9a7bf66fcb71168e81c004b23",
+      "size": 2170688,
+      "lfs": {
+        "oid": "b2a0a1ed33ef1fb9813e25dde36de6790e85ddbf03180e648a595b0e1b1f5213",
+        "size": 2170688,
+        "pointerSize": 132
+      },
+      "xetHash": "45d3f9224d8f45b7489b9130c63e2ff715ed2e38ab32a2a57975bf5d351bae85",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-13.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "699d6a0510ff9118ac549325ed12e2a9ee4e1b34",
+      "size": 2721980,
+      "lfs": {
+        "oid": "6da00371bd451f55ebe02f83e9a0da2811798d3a26338ac95f772d089207026d",
+        "size": 2721980,
+        "pointerSize": 132
+      },
+      "xetHash": "b3e39f0c8dda9384c5473eebeb8d3b444891923b51b05bba5bfceb39599429c0",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-14.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "e3d19248eea7e804c2bef34c9bfa4adec9ed49a3",
+      "size": 3074767,
+      "lfs": {
+        "oid": "19c2eaecd028ad1e5ee0009998a657e82ea798e91e6e87cd97f99a32cf0daf20",
+        "size": 3074767,
+        "pointerSize": 132
+      },
+      "xetHash": "fb69df74e3920313b1c0693e5cfd048752055177f202b337a293cc5d4e954f23",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-15.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b0b8f1e86fb4fb06553912b6addc57d0db5ea445",
+      "size": 3152877,
+      "lfs": {
+        "oid": "5c380a0dea7e8c033170ff746423cf299c3b8dfc87ffff86d07d932115d24653",
+        "size": 3152877,
+        "pointerSize": 132
+      },
+      "xetHash": "79c5b65b438925bce22e012325cca18d0e2ec0f979cae76b89c1bbffc888ed3a",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-16.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f71d034d10b9059717e6055b78107d6393eb82a6",
+      "size": 5997120,
+      "lfs": {
+        "oid": "41ac35166cecfd83f9676b411ac4645eaed66c50b2c912e4a932beac31ad5b59",
+        "size": 5997120,
+        "pointerSize": 132
+      },
+      "xetHash": "34ee66c985e17c2f32e5b366dd7d7bd2dd7e02353cdbc8dc10345b99f83e8925",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-17.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "0b7db552751455b1072ae66d5dd7d8db1047bd86",
+      "size": 3527161,
+      "lfs": {
+        "oid": "72929264b31af06aa3b4dbcbb1a92555456aeb9d5aaf35d18342de30bacf549a",
+        "size": 3527161,
+        "pointerSize": 132
+      },
+      "xetHash": "817864ff04870f7b5d39e21e31f31ac90092580f3bc7e5a36d1d5b060960fa76",
+      "path": "release/2026-07-12_2026-07-18/traces/2026-07-18.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "9816be6a78befc96dc5966252f94978410d6fdb5",
+      "size": 1467,
+      "path": "release/2026-07-19_2026-07-25/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "56ba8649596171f7ae72a911b5fe3c466657ebd8",
+      "size": 496767884,
+      "lfs": {
+        "oid": "764616d813311357fd19cc99ecd2e167fcbf14132f9fa8fbfcb1fc19595ccef9",
+        "size": 496767884,
+        "pointerSize": 134
+      },
+      "xetHash": "8541f40d2cab37eccd6f302f22e03d8b4f7033117f467391e16a9fb4061a1ceb",
+      "path": "release/2026-07-19_2026-07-25/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a5e6a9034ce1b688d83cffb3c4ec8b7d55728c38",
+      "size": 22709,
+      "lfs": {
+        "oid": "2ab636a3df9016620d597f298c7458b7e6fc4c01f27d83a12ce47854b6897ed4",
+        "size": 22709,
+        "pointerSize": 130
+      },
+      "xetHash": "9439d9c63cbc7a043c85675a7ed43d95b3d29e339dd33123b908b8ae6cc27b96",
+      "path": "release/2026-07-19_2026-07-25/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "79c5f6d93a53e31f6a46666d2e571f8c22487e99",
+      "size": 592,
+      "path": "release/2026-07-19_2026-07-25/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "57464e1a47929a23dfc970f641cc2037bfa77f86",
+      "size": 1410014,
+      "lfs": {
+        "oid": "fc1c01bbcbc0708f050b1b320c0fbc089e3f9f0d34b9d6dfd132a1dc68357f17",
+        "size": 1410014,
+        "pointerSize": 132
+      },
+      "xetHash": "d0b5fb75e98f2a88153d743b47427f9c5cf54be7cad53696106ac8c5f42dbbe0",
+      "path": "release/2026-07-19_2026-07-25/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "689ae4e0f7c807d9d191ad2c178c013e20ac71cb",
+      "size": 7628227,
+      "lfs": {
+        "oid": "b9efeabae591c5cfe4f3205295b2f34cd4e024d60f2b88e89edb50ce62497da2",
+        "size": 7628227,
+        "pointerSize": 132
+      },
+      "xetHash": "fef97dac6877c086773610cf45e0d2c2c2b9e44e0ae5745f820db64a3fd4c86b",
+      "path": "release/2026-07-19_2026-07-25/traces/2026-07-19.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "a4760705a77de8406fb7c00f46ae27efa63b07d6",
+      "size": 4082346,
+      "lfs": {
+        "oid": "9995182bba52dcbf95acb3a5a284fd2fc2156db3372c577c76638e8833050561",
+        "size": 4082346,
+        "pointerSize": 132
+      },
+      "xetHash": "be37fdd4b3e659e9cdc2a32f03e4579020fb3543aaa7793c10dff1019f5504fa",
+      "path": "release/2026-07-19_2026-07-25/traces/2026-07-20.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "4a79cb5fbd5fd4d902047f77bc20f136b429dc18",
+      "size": 2688616,
+      "lfs": {
+        "oid": "07a606cb806fd6b129e23614cda164a331e0f69d3e884aa5484ffec185ad4d02",
+        "size": 2688616,
+        "pointerSize": 132
+      },
+      "xetHash": "50d5c8a49566865ec234dde0e6b235ba2433fb55fccc795b1fffaf377378e5b2",
+      "path": "release/2026-07-19_2026-07-25/traces/2026-07-21.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b821bc346d07a45672d3d6e29b907c1f5ea2a964",
+      "size": 5852718,
+      "lfs": {
+        "oid": "4d47f2563dd80ebcf919534ee449e72fcbf521ac246e09bda5cc458e6e8973bc",
+        "size": 5852718,
+        "pointerSize": 132
+      },
+      "xetHash": "940f5874a92ca78633386328bc4ee1e4e3b424cf1169f1c2a79eaed0150a101e",
+      "path": "release/2026-07-19_2026-07-25/traces/2026-07-22.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f077976b6a32d6e972cb6bfe7a77d0af4ba1ceba",
+      "size": 1981017,
+      "lfs": {
+        "oid": "c4b5e5a967c912c8581c04a3a7dfce2c4870718f1163d5c6c8d1932ba0b97671",
+        "size": 1981017,
+        "pointerSize": 132
+      },
+      "xetHash": "705ffaa1f8680f7e792357d8f4f493b50764036ffd191eb7b3c2fb30b21dcca7",
+      "path": "release/2026-07-19_2026-07-25/traces/2026-07-23.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "52c1bbdc35f9f6d93351cfd909b8afeff31cc916",
+      "size": 3166099,
+      "lfs": {
+        "oid": "53981e5a32e79dd48d45a766621fd52f681b57c271c7e66be799da5e365ca383",
+        "size": 3166099,
+        "pointerSize": 132
+      },
+      "xetHash": "970d748a8c8d3e39277eafac7eb85614b1ea2e67899f085cc2e651c44eeef001",
+      "path": "release/2026-07-19_2026-07-25/traces/2026-07-24.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "4ea9a051e94865601a9a082625063eb8df0a1be2",
+      "size": 2163343,
+      "lfs": {
+        "oid": "79d9704ce29a1d57fd030b5e3b3c541b2409e1d1f275a8610466499cd20b337d",
+        "size": 2163343,
+        "pointerSize": 132
+      },
+      "xetHash": "f54c5008b145618a203355e4f83bdf06944a48e6b8bc9b5aed2d8e796335ca7a",
+      "path": "release/2026-07-19_2026-07-25/traces/2026-07-25.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "35d2409cebfd449902480f9f2d516779274dffe5",
+      "size": 1634,
+      "path": "release/2026-07-26_2026-08-01/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "98a57fc34e40e89933bf5655529723c895d8928a",
+      "size": 406018741,
+      "lfs": {
+        "oid": "16466f33e7fec987a621a1374baf272d7d9943fd5062ab2cb7ee2ad113a29eaf",
+        "size": 406018741,
+        "pointerSize": 134
+      },
+      "xetHash": "804644cabfd107a13fe28e0403951bfd8fcceb5f3af1c32b37f3dff65d82671e",
+      "path": "release/2026-07-26_2026-08-01/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "17270cc261f0841e873b95deaeeb55cd999a4ea1",
+      "size": 29092,
+      "lfs": {
+        "oid": "2e0427b19b38a0ef56543979a4bb0c3934415071ec6331be53bf5b2004b30684",
+        "size": 29092,
+        "pointerSize": 130
+      },
+      "xetHash": "f3867bd5ef792c920336ca67d8513f4d510ebd7b0dfb7985c91afa9fabcafd8a",
+      "path": "release/2026-07-26_2026-08-01/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "118f59c2d3bd51126acbcdf8133093edb8567f7c",
+      "size": 593,
+      "path": "release/2026-07-26_2026-08-01/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "36f30a65ef14846894faabe59ee2307b1d8b8321",
+      "size": 1413998,
+      "lfs": {
+        "oid": "ea63ebe870d2c551b0f0cbfa9a84ccc4d7e0ec3513ba331b00583857470eb07b",
+        "size": 1413998,
+        "pointerSize": 132
+      },
+      "xetHash": "fad2413b290901a51c8a6402d80a2386125ea43dbb320c226191a5e85b8a568f",
+      "path": "release/2026-07-26_2026-08-01/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "fac24d3231508a1a3b2e39192d3ca00b83da2de1",
+      "size": 30132,
+      "lfs": {
+        "oid": "c6a759f00cd3198caf5c644301493811656f23c0827a2bc430a8785a727c1cc4",
+        "size": 30132,
+        "pointerSize": 130
+      },
+      "xetHash": "9c880a75fd94261b9d5e6817f876a8b546258aa8494b1c1c4650dc4b3b93f3b4",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-07-25.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "e2fea266cfec2b9641e7e78ca212da04dc9afacb",
+      "size": 5933700,
+      "lfs": {
+        "oid": "b8dd86205a328ac7ffa734c6c58ae7865e36c73483a68e96a419849c4ab2b477",
+        "size": 5933700,
+        "pointerSize": 132
+      },
+      "xetHash": "eb55de3bd5a260a23ba779b4399f48c655078da5bb222455865fafa7bbb0b6ad",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-07-26.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "a20428e22ca5ccecbb151d624c84f048e47e733c",
+      "size": 4150319,
+      "lfs": {
+        "oid": "12351c2f5b1ef9a5472bfab54df3464ec98d02165ac4c0808dad9f56c7d31c20",
+        "size": 4150319,
+        "pointerSize": 132
+      },
+      "xetHash": "f24f3b22edaee9297d82c3c458f9d69f2df47df23b8ef3fcf8c868047ba6a4a7",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-07-27.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "09b8bea91b69bef5586d841072407c544a9a3abd",
+      "size": 4453741,
+      "lfs": {
+        "oid": "0ecccb887eace42f9422d74b067ea3133aabe66bc9a508c38a9f34d31f7803c6",
+        "size": 4453741,
+        "pointerSize": 132
+      },
+      "xetHash": "a3150158fb6284d3d23b43182b1b1a0dac2fb3dd23fc63a4207739f034e213bb",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-07-28.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "d6b1c2a8f1f71a67e53151858c8f68f702c072ad",
+      "size": 3532195,
+      "lfs": {
+        "oid": "065bec109de5fe8b4a18a81d504fa75defbd5d6253302c2ba159d2b5ae01bcec",
+        "size": 3532195,
+        "pointerSize": 132
+      },
+      "xetHash": "dfec997e9298d2119054349d49b36c9a3936c07f9724ebdc6e370c9e4f9cbc8c",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-07-29.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "c5d742d2679264580d8baec2f3708df73d1fdd24",
+      "size": 4336958,
+      "lfs": {
+        "oid": "7debd60a1988b21378cd7477b48ac523aa98ca624144c47889e209d370f809aa",
+        "size": 4336958,
+        "pointerSize": 132
+      },
+      "xetHash": "7d7cf5f91b24f051bfac906f213bab155a5bb687cbcd1b29614ab3b028cc320a",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-07-30.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "5bcc3b8aad071f5ebc386c146ac0acf3b7c48b28",
+      "size": 2185751,
+      "lfs": {
+        "oid": "2d154163d37ba3bca94940e7f9551b37c193e629a24c66b4b25bd765a9837bed",
+        "size": 2185751,
+        "pointerSize": 132
+      },
+      "xetHash": "99e582da0e21dcfbfe21c4b4c832c1bb33bd33629cb87337b6a02bc2efbba371",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-07-31.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "eb96f7720e6802da73ad832ffcc4bb405562f0de",
+      "size": 2722812,
+      "lfs": {
+        "oid": "a30e959af3fcea688504912cfae872ea7d3205c2525db900171801473b87853d",
+        "size": 2722812,
+        "pointerSize": 132
+      },
+      "xetHash": "b9ca565f2a47afc9579dbe0449ba5c1f7d37ea917f2b1f5c99f0787f5218f193",
+      "path": "release/2026-07-26_2026-08-01/traces/2026-08-01.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "89cd05a3fbccee8433a514cd5a6c628d3e0f69e3",
+      "size": 1468,
+      "path": "release/2026-08-02_2026-08-08/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "3eac1739543016c691172bb067feaa7349a7cb9f",
+      "size": 584823311,
+      "lfs": {
+        "oid": "f1cdcf63fb579b2c51de3a56025cb3a03d06bc1e45e82a0a79cb53d4c5ac7820",
+        "size": 584823311,
+        "pointerSize": 134
+      },
+      "xetHash": "f8dfe63d3d87c16a951571cfd8bc1cf4411b0aa321b6467d1702a7b74b28b5ab",
+      "path": "release/2026-08-02_2026-08-08/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "786e5f5489896b92b4ae2802abe09a8f1e44f672",
+      "size": 23573,
+      "lfs": {
+        "oid": "1b06a5fe0a2228aa01734ac9bbc7ece3cecf414bc0bce88dc55cbb7039784621",
+        "size": 23573,
+        "pointerSize": 130
+      },
+      "xetHash": "ad39fb639f675b648751c116b1a3526431180f80a6d7c7e45ca6949cb8d07612",
+      "path": "release/2026-08-02_2026-08-08/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3004134183be4b4172a8a9c7c3f51b1548400d7e",
+      "size": 592,
+      "path": "release/2026-08-02_2026-08-08/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "1c485a67e6a839dd39ae7492fbb7cd43d932047e",
+      "size": 1471404,
+      "lfs": {
+        "oid": "4896a7b8f5b2e9285f8fdd467ca6f438c273f47e54a5c36402e66d7bb4d226ea",
+        "size": 1471404,
+        "pointerSize": 132
+      },
+      "xetHash": "9f2d9258055f2bf3bb7300f4b6d99e12e4c115027118e8afb8dbbb4907db110b",
+      "path": "release/2026-08-02_2026-08-08/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b5f55c61be7bdfbdd83959bfccc5064dad65a630",
+      "size": 42628,
+      "lfs": {
+        "oid": "04a4228452be4ec37fdac07f48a6cd443a4befd12ff99e329ca2542f15a84a21",
+        "size": 42628,
+        "pointerSize": 130
+      },
+      "xetHash": "adbfcab92e268040ae02dc4b61008be4cd80923c5fd3a701e36b199ee1984fb4",
+      "path": "release/2026-08-02_2026-08-08/traces/2026-08-01.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "11cd4964360cd9960ccd1491497d4b006fdc7a1e",
+      "size": 3865439,
+      "lfs": {
+        "oid": "b274cdffeb4a83607fabd7b26da261b9b4bd39124c5758f8852bb12e8d73713d",
+        "size": 3865439,
+        "pointerSize": 132
+      },
+      "xetHash": "e97191590aaa919b3a9484ad50574aa19858dbd4606304e9adfbe15c94e52fc0",
+      "path": "release/2026-08-02_2026-08-08/traces/2026-08-02.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "cdc8f8df0975f87d9e26281321688d1d2528d9ec",
+      "size": 5823932,
+      "lfs": {
+        "oid": "89425ae29bbdc78759f850873892c030d239e56664af82c6b1fafa1922d8e1be",
+        "size": 5823932,
+        "pointerSize": 132
+      },
+      "xetHash": "5ed67e7c508157238e02b385bb2d6af7de1b9a0e1b250b9a6fb7000d2ffd8881",
+      "path": "release/2026-08-02_2026-08-08/traces/2026-08-03.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "0f22a88129550a01752d15e02f8e92bea409c4cb",
+      "size": 8350325,
+      "lfs": {
+        "oid": "9672cb76de5be056a6d16b02c61e5716ddc9a61d1dcb919d0b0a24d2d236f6f8",
+        "size": 8350325,
+        "pointerSize": 132
+      },
+      "xetHash": "3a51d4a2d9ae1d0b40c93d98dcf0a8066ae2e7410ddff6740a386493111c622d",
+      "path": "release/2026-08-02_2026-08-08/traces/2026-08-04.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b9ad58f869186287e61cb4f4cd126f397558a31f",
+      "size": 4960867,
+      "lfs": {
+        "oid": "26c0b2ff7e6d0cc5855ab2e902acb5f17c6531542ad66d76c8d0e3859fbf3110",
+        "size": 4960867,
+        "pointerSize": 132
+      },
+      "xetHash": "3ba14937f9fc651d9f095fbf41f5d14dcd84bf322b7df38b12de016a3a657305",
+      "path": "release/2026-08-02_2026-08-08/traces/2026-08-05.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f996f0f0525f554b6e35f284896bcfe69b950dd1",
+      "size": 5294154,
+      "lfs": {
+        "oid": "8f40813f618d940bdd7585477a0825a949583bf1f43a237cb73be4ef2c16293a",
+        "size": 5294154,
+        "pointerSize": 132
+      },
+      "xetHash": "3b4713c95b470db099a247d54d1e08ba290a946c99d116333725cb3c7d5e03c1",
+      "path": "release/2026-08-02_2026-08-08/traces/2026-08-06.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "665172f338011ff104006622a5efc04464ecc160",
+      "size": 1164738,
+      "lfs": {
+        "oid": "e7a7a24a63f8219e6665752de5656513f1e6734c24b49036b4441f43cec73915",
+        "size": 1164738,
+        "pointerSize": 132
+      },
+      "xetHash": "c088a03f2d499415a7a2d30c5f721ce9bb342af06d61df6e7fa00556ab9a3a15",
+      "path": "release/2026-08-02_2026-08-08/traces/2026-08-07.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "96afdb1ad4be5690639daf59adf0722a5801de52",
+      "size": 1641,
+      "path": "release/2026-08-09_2026-08-15/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "5e34af01aa5d040f4268753260e5dc13d1a41fbf",
+      "size": 1439923172,
+      "lfs": {
+        "oid": "cb11c50b6dc9f35d8cff5385768a77c8618c3aff03113f28e7ac8c17a5ffbae7",
+        "size": 1439923172,
+        "pointerSize": 135
+      },
+      "xetHash": "9338aaf0b24c66dc4e25dcc8d3c48d2cf4da7dd98878aa763bf2c8cc1ea4565d",
+      "path": "release/2026-08-09_2026-08-15/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "69a00313140904c8e66e235cfbb5412877673a8e",
+      "size": 36480,
+      "lfs": {
+        "oid": "1b39f1c9ca957544f9fad4b89072e53a1cb91336d00579c9cb93ff33d4b46c0f",
+        "size": 36480,
+        "pointerSize": 130
+      },
+      "xetHash": "596d0dbfc445a7c0cf31be67cd83c408d134ecfaab06743a70f6f25e485fc515",
+      "path": "release/2026-08-09_2026-08-15/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "acafaa3308b493638e27840e3ed6d2da84b90f29",
+      "size": 596,
+      "path": "release/2026-08-09_2026-08-15/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "7183b8108a0690d2da8f6859e616902e0e927663",
+      "size": 3221784,
+      "lfs": {
+        "oid": "ed9f8188078164a1a5a3139bbd3b323ac62f778112457d2a8bbb111533c21c71",
+        "size": 3221784,
+        "pointerSize": 132
+      },
+      "xetHash": "8c72ad58b00d117a1908f4e158be4e6416ac69cc4549c101ca8015cf4f7db01c",
+      "path": "release/2026-08-09_2026-08-15/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "cca646cac64a4bbf1229492c72d2bea10d9d868f",
+      "size": 63169,
+      "lfs": {
+        "oid": "b51b572f16a0e0ba7aeda83960711f686961c98f5f49178410cf20813a9ffe04",
+        "size": 63169,
+        "pointerSize": 130
+      },
+      "xetHash": "8abb6a1016c017d7e7d6bbce2b1996c8b3dc39817dcdb937b4b1ff46098fb48c",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-08.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "9892d5f0b6f4117aa5f3c348b4340263486f6cb4",
+      "size": 13392505,
+      "lfs": {
+        "oid": "0dfe12e82802a51e75acb4618a1e8a59a57cc531cc3223b83a86f910a743a46a",
+        "size": 13392505,
+        "pointerSize": 133
+      },
+      "xetHash": "2f495bf65e6ea8ac0a5bb4bddffaf07dea1c8169ce5f075489a8ebdefcd67c20",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-09.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "ba759dc6643e5c0fc4bd7dfbd731b27b478ee7bf",
+      "size": 10407395,
+      "lfs": {
+        "oid": "5020d5097b620ea954473ee3d8a57f47684efafc7da68115df3876efa4d106c2",
+        "size": 10407395,
+        "pointerSize": 133
+      },
+      "xetHash": "df4214aab10a72d635495b23f68a3d07e181bc77b726a8d2e0526efd26dbf587",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-10.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "a33d40619b86a978022666ca214c319f0a2dea4e",
+      "size": 9422474,
+      "lfs": {
+        "oid": "458220979f63e1b2c33e7844f4a72bfcc1807e9679204ca35b10c5c2336a7d76",
+        "size": 9422474,
+        "pointerSize": 132
+      },
+      "xetHash": "76a93b178e574d8c538be43472cd55a7e8bc953cca1357c4b68c6d074722b792",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-11.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "4c1c13dba0aaf65a6d4014b5e31318bbb4f96c76",
+      "size": 6801473,
+      "lfs": {
+        "oid": "491a18f558da713a2b24290db29e3d4217a6a88e32894dfdd25ad712f1d304f8",
+        "size": 6801473,
+        "pointerSize": 132
+      },
+      "xetHash": "70f57399f495aa07ed7e33f16d3c8b4ac633e390def6d2762a136a7cd61f9629",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-12.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "8941678ae152886fae5fff06905ae9c12e8b80f9",
+      "size": 9465119,
+      "lfs": {
+        "oid": "d91d1b9847f810e69580317ad29d123a19495e13195c3f82ef9780d6f09c5d35",
+        "size": 9465119,
+        "pointerSize": 132
+      },
+      "xetHash": "b3716a7d4e54ad8cc437e8645a2c3c51f9441a9437492969ba52b8f931b199a1",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-13.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f519f5d7201e5d23601d5c971a73f58078c4ef29",
+      "size": 7205644,
+      "lfs": {
+        "oid": "d89b01d962476ea47a3e9412e443f52547670ba16f73d80c5bbeddab57721bda",
+        "size": 7205644,
+        "pointerSize": 132
+      },
+      "xetHash": "0a8ba985482dea032f87f32b8501d4c9ec464bd71e622c4356507a5ff55c57d4",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-14.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "c70a1ee00daeda5a5557656cf7ed6f865bb7fbff",
+      "size": 6055725,
+      "lfs": {
+        "oid": "b23802d112a9f8b391c7321e8bfdd1ce87c650345b9d901f19f70ecb92a05bc6",
+        "size": 6055725,
+        "pointerSize": 132
+      },
+      "xetHash": "825a3ea605a633fa989929f184c62650636d79826452a95683805226a6424dbf",
+      "path": "release/2026-08-09_2026-08-15/traces/2026-08-15.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "93f9a2d35f30b0e03397d755ea4e8bf7a206fac6",
+      "size": 1641,
+      "path": "release/2026-08-16_2026-08-22/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "35c430661d8233f21791bcf20528ca5a1aaaec40",
+      "size": 1241233966,
+      "lfs": {
+        "oid": "b707132fd02d13cd9ac3570990eea566933344d308990e6669ae4f686ddc9856",
+        "size": 1241233966,
+        "pointerSize": 135
+      },
+      "xetHash": "7fac0175422d93fbc3174f9e24ce670146a469389836a7184764194af48eb94a",
+      "path": "release/2026-08-16_2026-08-22/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "22e6eebca5cc95669bbcf0a1398a7cf77202c4e3",
+      "size": 35189,
+      "lfs": {
+        "oid": "ae029860e6b36c2dbfe3e8612789b22011abfb49707db65e2681424371d54064",
+        "size": 35189,
+        "pointerSize": 130
+      },
+      "xetHash": "124586e9d5bd97aba7637fa0f0e0316a7ea5445b2400e049d3872cdd25374ded",
+      "path": "release/2026-08-16_2026-08-22/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "1512cc758bd5d3d8fa112d74b3721a7bbf5dd3ad",
+      "size": 596,
+      "path": "release/2026-08-16_2026-08-22/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "a85c268d911a6450e7cb7fbf952245a509611fe5",
+      "size": 2787902,
+      "lfs": {
+        "oid": "6f8d9aa988d4335d86941b570bf7f1f1f150412b1c51bd0c1e0f5f17e9f92b76",
+        "size": 2787902,
+        "pointerSize": 132
+      },
+      "xetHash": "d7d0c1d677e0d0d09cb21432affad009ad235b64096b642a536d259f6ea12085",
+      "path": "release/2026-08-16_2026-08-22/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7a95021c2d50c12ed4a009b509c600db04ac7535",
+      "size": 64438,
+      "lfs": {
+        "oid": "9f39b6844ad8cc786e5f43c1d87ad0d25aec169e49528984ae5f4fa8249bc77f",
+        "size": 64438,
+        "pointerSize": 130
+      },
+      "xetHash": "57fa94d0ce762e979c278f7f43b84beec0941ce1a63b15023ad7919a18a12037",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-15.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "9ac4b564a6d0a470ee2f68d19f1191a4cd6c16df",
+      "size": 8967698,
+      "lfs": {
+        "oid": "961763e7053efce8c438228ae71bea6427f4098a056da84f30f40f5b5203f011",
+        "size": 8967698,
+        "pointerSize": 132
+      },
+      "xetHash": "556cbcc8f878d3cd2278d6cb1fcd098b34751e192b625cd604c05d810e8891e4",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-16.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "2657d7e65f2700fc37ab683acc5ff1ec58e9d39c",
+      "size": 8879787,
+      "lfs": {
+        "oid": "7bb5954ecb7c963f6f9894dec3f2aa9368fa02b688389a9b66915b038ebe09cb",
+        "size": 8879787,
+        "pointerSize": 132
+      },
+      "xetHash": "389f2392568a4978af36d81c4152788773e743ae2d8a1f524d51dc9455dd9ef8",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-17.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "f74da8882af1ba5c720985e5e36f6fdd4f72849c",
+      "size": 9424934,
+      "lfs": {
+        "oid": "1413fff00674a67a2810747af549e0f73828cb0b6189fafaf132320741e10dcb",
+        "size": 9424934,
+        "pointerSize": 132
+      },
+      "xetHash": "3b6ab185b76feea3487c7a7609fee957c016eb6ef0f6e6c00bf8e62cc5e61442",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-18.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "99553ac17ff5597206c45c9888b01883cf2fe548",
+      "size": 8400083,
+      "lfs": {
+        "oid": "c6637398ad3bb960679d116e5605fb3544b4a8fcd7e6f38dc841735b74d77b98",
+        "size": 8400083,
+        "pointerSize": 132
+      },
+      "xetHash": "193c2c62785a4d1826671f521e29ea8098ef28dd398df6c061f66100e1da5de1",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-19.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "541286cb73efb7dabf99a8f52da195393f8822b8",
+      "size": 9088255,
+      "lfs": {
+        "oid": "9ffbdc9ad8d95f49835640b1e2ba32bfe0dcb6684fd9d044c69549b1e0be3895",
+        "size": 9088255,
+        "pointerSize": 132
+      },
+      "xetHash": "967a028aaeeede79c09f39576d44118204ca5f112a35771ccbea395a235641a8",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-20.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "c9506e3882d0577e5c42ff479517bcdb573c838f",
+      "size": 7875345,
+      "lfs": {
+        "oid": "99c1bd79687491bd558ebb34344b44a250cc028fb9ffe42415b0f4059165bc90",
+        "size": 7875345,
+        "pointerSize": 132
+      },
+      "xetHash": "56682c568a5a48c06b64089e430e4610e9784f638731df619f6664e279fe2cc7",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-21.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "847fad39e42c096a8c2faec2dcef47b12f02f1eb",
+      "size": 6098184,
+      "lfs": {
+        "oid": "eed6fca47e09f9fd4d42ca105f628d2bd1c074f3097f36cfa0d26aa02af8abf4",
+        "size": 6098184,
+        "pointerSize": 132
+      },
+      "xetHash": "12fecd699af5d606a50ce82020c79a234040f0328dd7d621a56074d9c84e3506",
+      "path": "release/2026-08-16_2026-08-22/traces/2026-08-22.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "90fd60b4026ebc8ed89e479e42b68be80b00ec03",
+      "size": 1475,
+      "path": "release/2026-08-23_2026-08-29/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "83f936c14744ba2245f82bab47e809f98d10e0db",
+      "size": 1378069346,
+      "lfs": {
+        "oid": "27bd0ad8367a4176d5bff29e88820ccc0cda814f882a3c05ecc99da08931d23f",
+        "size": 1378069346,
+        "pointerSize": 135
+      },
+      "xetHash": "f38b9f9c367e3e46fc57070a703c3298646931b61ca35645ebaca8d390cd3f79",
+      "path": "release/2026-08-23_2026-08-29/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c5911b50271ed83f21691cab5d9f2aa8cbf3311b",
+      "size": 37254,
+      "lfs": {
+        "oid": "0a512113c530dab4b4b9b8bdfe17e42b7e6c7902bc8544568d635c8ca6e2b9d2",
+        "size": 37254,
+        "pointerSize": 130
+      },
+      "xetHash": "877492378a3c7e3150797058d23522e9d26afa23a63c59b53c58693469b054fd",
+      "path": "release/2026-08-23_2026-08-29/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "29f00eb8392a49dede05d35c2f33c77de32f01f4",
+      "size": 596,
+      "path": "release/2026-08-23_2026-08-29/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "75f078525fc11e4c7542c51074eda94f051fae54",
+      "size": 3051788,
+      "lfs": {
+        "oid": "77a82630078933807f2280da14bcbc6753d24a2c1f1f3ae55c151f42d652632e",
+        "size": 3051788,
+        "pointerSize": 132
+      },
+      "xetHash": "323c8876d803946cd7cc3e52d2f45a8517b4066bcdaa7d785b9a7fec70cb8b9f",
+      "path": "release/2026-08-23_2026-08-29/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5c3b891d279e4f52b03dd5678577e0abc29213e2",
+      "size": 9506013,
+      "lfs": {
+        "oid": "fb4887c6ee6a7eff3fdb225c2e7d6b0872468ac5138a1fa5c022657e4b551a8a",
+        "size": 9506013,
+        "pointerSize": 132
+      },
+      "xetHash": "3c04e4781390dfcda683b4451bf48071bb034c96c61a3664bb10e7173ad803bf",
+      "path": "release/2026-08-23_2026-08-29/traces/2026-08-23.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "43eada8cef0d545a2887c3b82f11c585ae1a52d6",
+      "size": 7200147,
+      "lfs": {
+        "oid": "7d2a9802dc0c7838588e6edec8967a9cbe990ad4b003d74f827b5c1d15d10923",
+        "size": 7200147,
+        "pointerSize": 132
+      },
+      "xetHash": "eb11c52061f291ac293d2432952ba950bb8b8ec1a71faa1c4c4cbf8ef482b48a",
+      "path": "release/2026-08-23_2026-08-29/traces/2026-08-24.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "ecf1bf05577f163c648dfa346b0768b207130b75",
+      "size": 11850982,
+      "lfs": {
+        "oid": "f48952f2a694d5f72ad5f30136b5107262ef29da8b5cb75c4b50c796f4f1aa75",
+        "size": 11850982,
+        "pointerSize": 133
+      },
+      "xetHash": "a600620241798798dec07ed08540e5e09416ea52eaf107fa7413872cf457ddca",
+      "path": "release/2026-08-23_2026-08-29/traces/2026-08-25.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "cc1a3e9fb6cb9620e67ac18c5bc6a9ce8f2844b0",
+      "size": 13690940,
+      "lfs": {
+        "oid": "77d427eced1c7b8a02f5fa42dc6a0545d611fd8475869f532fafe6a8688a5b62",
+        "size": 13690940,
+        "pointerSize": 133
+      },
+      "xetHash": "9088748351c19d2c3bd07a348499310469bbbefb6fa6f8c59bea032ddeac4c34",
+      "path": "release/2026-08-23_2026-08-29/traces/2026-08-26.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "a029893c4664804015f6731d4daaaaf6039a3eb7",
+      "size": 7991127,
+      "lfs": {
+        "oid": "221a1f9cff16ee9389eaea089458a032439bf867e47d83802fe0663d11762195",
+        "size": 7991127,
+        "pointerSize": 132
+      },
+      "xetHash": "edd3fbf8a509be1eb8135aa77d104ee65ae66ae05d2a949b6304b280cd3c86ed",
+      "path": "release/2026-08-23_2026-08-29/traces/2026-08-27.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "398fb80e8bdc60265544fd843680620037b83895",
+      "size": 7391725,
+      "lfs": {
+        "oid": "de9055426b8e0487cc64ffb7ae8943116cca291d8b1280b321dea8bf21098ba4",
+        "size": 7391725,
+        "pointerSize": 132
+      },
+      "xetHash": "fdbb9f7c3d162302a111e29abe59a9cf4c8336c30586a4f1e0bc1adeeb120d08",
+      "path": "release/2026-08-23_2026-08-29/traces/2026-08-28.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "01d655ae7158ca4cd31a91090964dacff3b7874d",
+      "size": 7146192,
+      "lfs": {
+        "oid": "36bcc29cd9c54e730e0c0313e053c2acaaa07be02c9d5405f09be2bb314e46c0",
+        "size": 7146192,
+        "pointerSize": 132
+      },
+      "xetHash": "a4ea2685ca066e06ba9ab801b43f1fcf2f8ab390a67ff29de8b126df20764f4a",
+      "path": "release/2026-08-23_2026-08-29/traces/2026-08-29.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "ccb5586746039ead2366999eeb5b3d114902946d",
+      "size": 1641,
+      "path": "release/2026-08-30_2026-09-05/manifest.json"
+    },
+    {
+      "type": "file",
+      "oid": "197fe690dc3f980446dc906e9ee80d2e7ba8af64",
+      "size": 1817646481,
+      "lfs": {
+        "oid": "e8f4f987f00442348ac09b1d6dc8865cf3dde299944423d54402f620244d3a6a",
+        "size": 1817646481,
+        "pointerSize": 135
+      },
+      "xetHash": "2aa898e8e50203390e57ec5bb8550a9adacb1a21919207d31ea4220d417fccd7",
+      "path": "release/2026-08-30_2026-09-05/processed/requests.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3e67c4c479fce956a25ba85c78c64391f94cc4f6",
+      "size": 46146,
+      "lfs": {
+        "oid": "d782ad98880f8024874ceae02e87053b6214e956e7b145a4abdbfa60d9db5871",
+        "size": 46146,
+        "pointerSize": 130
+      },
+      "xetHash": "9bb648db916fc0770a2439129ff741915c945188c53ddf141c42d27e77a2bd85",
+      "path": "release/2026-08-30_2026-09-05/processed/sessions.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "41206cf3a3e346bbb1dbb713338340a144946409",
+      "size": 596,
+      "path": "release/2026-08-30_2026-09-05/processed/tables.json"
+    },
+    {
+      "type": "file",
+      "oid": "179a23a31724eeed67559b585c19392e94087443",
+      "size": 3690034,
+      "lfs": {
+        "oid": "ea4deb14fba800423428ee8204a2f2dd29854d5339d4be88896c0bc672f15a07",
+        "size": 3690034,
+        "pointerSize": 132
+      },
+      "xetHash": "c5f89792a91db329978f14ca8ffa92f71a54cf4e0dd76918925fee1f0e4831ce",
+      "path": "release/2026-08-30_2026-09-05/processed/tool_calls.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b391cf90c1b03b31ef9c7d2ad50ed5a0567ed808",
+      "size": 167924,
+      "lfs": {
+        "oid": "559e4e8d3ec51275a7278b1ac1f5760bd49cd7c97b761122bee655667bd5eb02",
+        "size": 167924,
+        "pointerSize": 131
+      },
+      "xetHash": "1fd92a07037bae83dc368c8d97e08bd9750cfecb0569d5068351d11a7887b0bc",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-08-29.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "baed67e77af745d4544cdb8b86191e0d60ecc1e2",
+      "size": 15754355,
+      "lfs": {
+        "oid": "ed887579fc11e6c983a3b23cd40b8e4688b9209cccfa7c9d2130208c1f81b4cd",
+        "size": 15754355,
+        "pointerSize": 133
+      },
+      "xetHash": "d50f31832b089c7d4ae0ab4585611b149f26cb1b5ee4195463cc59f69eeaa6bb",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-08-30.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "5a404ae716353d1a89193401c66f3e8ffaac10f1",
+      "size": 14465103,
+      "lfs": {
+        "oid": "a9c633db1892a19646db8b462fc280ad892b0f1401d73a214a4a965d4764d919",
+        "size": 14465103,
+        "pointerSize": 133
+      },
+      "xetHash": "258578d8d46f2ead5eeb43814db61312160bacfd21d8b62c045eb3d0ad7901e5",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-08-31.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "8b69629d1adaf859d192501e1e6bb6d9d1c5fb07",
+      "size": 10381012,
+      "lfs": {
+        "oid": "e73649253f159ae41cd5ebb10bf09927268e84342fc2f5a7378c66568b99e566",
+        "size": 10381012,
+        "pointerSize": 133
+      },
+      "xetHash": "493b8570c0b9b6fffb444e831953ed86c39d082b2cb738ace0952e3cbb460c4b",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-09-01.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "8c7775374f59502b10582df7a71dac10861e135f",
+      "size": 10634027,
+      "lfs": {
+        "oid": "977771949e102613f028d8ea5d9623dab8bbff8c1da33b03a21e84bea2bb9e08",
+        "size": 10634027,
+        "pointerSize": 133
+      },
+      "xetHash": "6cccd57c35b5f5497bc8cf699ee10b185ff66b7838b8fc511d247bf2fdf16008",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-09-02.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "dadf6c545b85b236dd96c2f13ca66c28795850f1",
+      "size": 10332453,
+      "lfs": {
+        "oid": "237eae0d607724ebddf1e28bb72465df7853aaeebaf4438f0c391acee2c56810",
+        "size": 10332453,
+        "pointerSize": 133
+      },
+      "xetHash": "979615109dea578a9b86926cd05e061d8da277750b6163b7240c945ddd9cb506",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-09-03.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "b8b42c7e07328fa02d1b4e0727b5518689ecb7b7",
+      "size": 13786301,
+      "lfs": {
+        "oid": "ec7396e4ba225bd677a7bab1aa11e96f426c5cb14ff6f3c214a6bf3b50fa5436",
+        "size": 13786301,
+        "pointerSize": 133
+      },
+      "xetHash": "808eaf1a353f63cb5ef4502cc0e3de819b6ea5f7d41f74a30f946e901392f54d",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-09-04.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "aef7c5167dd83a3a4cf09f9208172c20aabd1ae4",
+      "size": 9064146,
+      "lfs": {
+        "oid": "734c58573334a58e8259f01421bfbfcd51933ac8b6df1980c10a495ed04ec794",
+        "size": 9064146,
+        "pointerSize": 132
+      },
+      "xetHash": "79a76933f5d2e621606cf3d0da6daa089e172f8d62ac8e50ae40a46f3e6edcb1",
+      "path": "release/2026-08-30_2026-09-05/traces/2026-09-05.jsonl.zst"
+    },
+    {
+      "type": "file",
+      "oid": "4ebc46d5407fbbffc441d8d04fa49a1e864b84ff",
+      "size": 1125642,
+      "lfs": {
+        "oid": "d70242e451322b6970cc1ded7f3f9f24649f4e40bcb790b8ed098e84dcdf0190",
+        "size": 1125642,
+        "pointerSize": 132
+      },
+      "xetHash": "9ae972a3ba54edb581a48863658397582ab266b9d04c974954bf7176a6788474",
+      "path": "viewer/traces/2026-05-17_2026-05-23.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "fec5475cf3da97c9e9821fc968aea16f7b643ab0",
+      "size": 1403236,
+      "lfs": {
+        "oid": "8ad64e1e3f13aa07edd571efe3b4951cdf9aa45b3a6c640217bfc76aa76d3466",
+        "size": 1403236,
+        "pointerSize": 132
+      },
+      "xetHash": "fba17052f319fb21d03a51c3792dc42d972d34108843c645fc54a4abbbccfda6",
+      "path": "viewer/traces/2026-05-24_2026-05-30.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f9eef403a41ed2bdaa356cdc5c20181eb5ae4aef",
+      "size": 757426,
+      "lfs": {
+        "oid": "b6761f58fe3e98f6a586b2068cd6d20f0151310d6bcc0a47a6297e017036a97f",
+        "size": 757426,
+        "pointerSize": 131
+      },
+      "xetHash": "2f8bfcdfe2ea0f1f3042001f74667ffd6c3c3791d39c86a435f4bd6c3a3fe09a",
+      "path": "viewer/traces/2026-05-31_2026-06-06.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "578e6cbc1163223d4a67ed97754177bebb32abe1",
+      "size": 745770,
+      "lfs": {
+        "oid": "da32659aea15c913abdc0b2f1b3d788d066695eee5ae384d01f14ad72b9c3242",
+        "size": 745770,
+        "pointerSize": 131
+      },
+      "xetHash": "fc032d5c605aea96274eba8e1a97388a6d77057db61c0b8d42fd6c9856a82bc1",
+      "path": "viewer/traces/2026-06-07_2026-06-13.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "13e1179ba24981c698c6b3b2a416c5ad647c993e",
+      "size": 3066511,
+      "lfs": {
+        "oid": "b4dc1da0d7ad56a382a99c8510d0a3358f8ba759861c8f65a3af7a14785ec8cb",
+        "size": 3066511,
+        "pointerSize": 132
+      },
+      "xetHash": "c16d6a7361473440454a9aa97b1fda96e2dd858a0d15caf1459ce1a2688e9daf",
+      "path": "viewer/traces/2026-06-14_2026-06-20.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "8ab5d795b3c17c4189bc2e61a885edc7b763493e",
+      "size": 4988500,
+      "lfs": {
+        "oid": "0a1a16d539539378d1eb1feb5e988365daf50eab85123b7d35e8b2f8fa4dba75",
+        "size": 4988500,
+        "pointerSize": 132
+      },
+      "xetHash": "19a6ad5bd22f377b3b2808452cb299f55ac155e1f0bb17bfb366259b450de17a",
+      "path": "viewer/traces/2026-06-21_2026-06-27.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "16547bd7ae6cedfd97345291813d877f504ce198",
+      "size": 5179726,
+      "lfs": {
+        "oid": "48d4a70f706aa04dfa381e8058ffa86d1c181b04098809174c21d339e1dcfeb4",
+        "size": 5179726,
+        "pointerSize": 132
+      },
+      "xetHash": "4084ce7007ffbb4a42c82a747de7abffc64c92b7c596b00c1139c5936090351c",
+      "path": "viewer/traces/2026-06-28_2026-07-04.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e33c45939a2624a98942a64d83081f93d4a8eecf",
+      "size": 6711425,
+      "lfs": {
+        "oid": "b2bf420f882cbbf0d526051143038111030275393d851513eedec5b45f70c982",
+        "size": 6711425,
+        "pointerSize": 132
+      },
+      "xetHash": "7f337bbcc211e82c9689d53d143da25341c6e5eed05351a680b2569c9c98fd3e",
+      "path": "viewer/traces/2026-07-05_2026-07-11.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "b1586a20a85674873f282cd94887d34fa0c8e1c2",
+      "size": 7800022,
+      "lfs": {
+        "oid": "c5807bce3c9d129932ef1ddaa10223dc43a1ecca1d3c12daefe4b92143f28a6d",
+        "size": 7800022,
+        "pointerSize": 132
+      },
+      "xetHash": "61ea92a03227f16d1e41ca109bcbd3dc290c977ebfc08989798531f721dd6559",
+      "path": "viewer/traces/2026-07-12_2026-07-18.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "1d8e1582b8d276b59384dc1054cb8d1780594871",
+      "size": 8240524,
+      "lfs": {
+        "oid": "f4362b79ea559a4129e3462248c2519e80ffd01bc61ce64227a08d8089b77dc6",
+        "size": 8240524,
+        "pointerSize": 132
+      },
+      "xetHash": "0e1e66ebd7e91d65bcfe7543b497e1cf547b70dceb8467bf3f1cb4a2f0c14846",
+      "path": "viewer/traces/2026-07-19_2026-07-25.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "f49a2f9b33dfdf204fa27d77864df2046e6b399d",
+      "size": 9165927,
+      "lfs": {
+        "oid": "19d1051bc179b4607b1b36a4ff8728db3c6f06ba50bf7764e310ca8da8779f03",
+        "size": 9165927,
+        "pointerSize": 132
+      },
+      "xetHash": "328b66e0c4614de9430eaadc0950ab9e7b7eb8eb5c5376ff3990ac68b8f2637d",
+      "path": "viewer/traces/2026-07-26_2026-08-01.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "a0b6e3bd6214a8350b8746dac5ec093d55f13d95",
+      "size": 8534495,
+      "lfs": {
+        "oid": "16e6ebc0ff92d95e25fb43363621069a1801f80e76c7ea2e260fd79cd53b3fe7",
+        "size": 8534495,
+        "pointerSize": 132
+      },
+      "xetHash": "0dbf97c5dcc66bacf4e4c35a757d81b2e90f652362998e0aeec07ebd2bc2a60b",
+      "path": "viewer/traces/2026-08-02_2026-08-08.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "d312865baa2a3e1548045982b14e7d2d12fcb6dc",
+      "size": 16324367,
+      "lfs": {
+        "oid": "095f1602492671998aaf49b1b051f9c3346f355718e7a4736b932a4081b57039",
+        "size": 16324367,
+        "pointerSize": 133
+      },
+      "xetHash": "57de037081a2081fb4b7ff42145fe4c4c236b7a02094325405525b7e293063cf",
+      "path": "viewer/traces/2026-08-09_2026-08-15.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "0c09587d2091ff6b9b89ca374f34d19165f33f45",
+      "size": 14722695,
+      "lfs": {
+        "oid": "c5d10e467e188975898bfd5d4b35f03cd4b16671054b7c8dd0b7c87534289c19",
+        "size": 14722695,
+        "pointerSize": 133
+      },
+      "xetHash": "4e99c9f65a9b24efd7f4e8b110ab3df6cc67c092906e54a6fa77de3953f71914",
+      "path": "viewer/traces/2026-08-16_2026-08-22.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "9d39ff44a3bee407f30add352d39fbff37d6aef6",
+      "size": 16182643,
+      "lfs": {
+        "oid": "dbd900226072343f23f45ec2d52d03c19eca31dabf0e99ab6265d7e958dcb93c",
+        "size": 16182643,
+        "pointerSize": 133
+      },
+      "xetHash": "a292d342170de9400bb9a3c5b1d56f6e7012ed9054aba6a168b829e5b19de534",
+      "path": "viewer/traces/2026-08-23_2026-08-29.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "4978a43acf8df4b3d7794bf234066c797592fd97",
+      "size": 19877091,
+      "lfs": {
+        "oid": "d02d2c5b76d118126a5885b1a8dd22cbfc070dd0b271444d3851a7a5a631d4f4",
+        "size": 19877091,
+        "pointerSize": 133
+      },
+      "xetHash": "2ed52a69c32187b483d3a632f19fb17de34bb53e94f3e64a131a589f98bf0070",
+      "path": "viewer/traces/2026-08-30_2026-09-05.parquet"
+    }
+  ]
+}

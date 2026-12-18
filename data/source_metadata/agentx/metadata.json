@@ -1,0 +1,182 @@
+{
+  "repo": "semianalysisai/cc-traces-weka-062126",
+  "revision": "23f152f6f0f9399a85901b89a6458def0ef16729",
+  "info": {
+    "_id": "6a3823e86e621593a39dde2b",
+    "id": "semianalysisai/cc-traces-weka-062126",
+    "author": "semianalysisai",
+    "sha": "23f152f6f0f9399a85901b89a6458def0ef16729",
+    "lastModified": "2026-06-21T17:48:50.000Z",
+    "private": false,
+    "gated": false,
+    "disabled": false,
+    "tags": [
+      "task_categories:text-generation",
+      "license:apache-2.0",
+      "size_categories:n<1K",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "region:us",
+      "llm",
+      "inference",
+      "benchmarking",
+      "kv-cache",
+      "agentic",
+      "multi-turn",
+      "claude",
+      "subagents"
+    ],
+    "description": "\n\t\n\t\t\n\t\n\t\n\t\tsemianalysisai/cc-traces-weka-062126\n\t\n\nWekaTrace corpus derived from SemiAnalysis Claude Code proxy traces. Built 2026-06-21 17:48:24 UTC via utils/agentic/build_weka_hf_dataset.py.\n\n\t\n\t\t\n\t\n\t\n\t\tFilters\n\t\n\n\nTrace version: exactly v7\nmin Anthropic requests per session: 20\nClaude Code CLI \u2265 2.1.139 (every row)\npeak concurrent sub-agent groups \u2264 10\nNon-image rows only (image content excluded at source)\nClassifier calls excluded (max_tokens<=64 AND no tools \u2192 SUGGESTION MODE, title-gen\u2026 See the full description on the dataset page: https://huggingface.co/datasets/semianalysisai/cc-traces-weka-062126.",
+    "downloads": 87965,
+    "likes": 20,
+    "cardData": {
+      "license": "apache-2.0",
+      "pretty_name": "CC Traces \u2014 Weka, With Subagents, v7 only (Jun 21 2026)",
+      "task_categories": [
+        "text-generation"
+      ],
+      "tags": [
+        "llm",
+        "inference",
+        "benchmarking",
+        "kv-cache",
+        "agentic",
+        "multi-turn",
+        "claude",
+        "subagents"
+      ],
+      "size_categories": [
+        "n<1K"
+      ],
+      "configs": [
+        {
+          "config_name": "default",
+          "data_files": [
+            {
+              "split": "train",
+              "path": "traces.jsonl"
+            }
+          ]
+        }
+      ]
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "plots/distributions_linear.png"
+      },
+      {
+        "rfilename": "plots/distributions_log.png"
+      },
+      {
+        "rfilename": "plots/subagent_distributions_linear.png"
+      },
+      {
+        "rfilename": "plots/subagent_distributions_log.png"
+      },
+      {
+        "rfilename": "stats.txt"
+      },
+      {
+        "rfilename": "traces.jsonl"
+      }
+    ],
+    "createdAt": "2026-06-21T17:48:24.000Z",
+    "usedStorage": 2684454950
+  },
+  "tree": [
+    {
+      "type": "directory",
+      "oid": "1237d56f2046dbd174a640e0034cc8ec6dfb3b3b",
+      "size": 0,
+      "path": "plots"
+    },
+    {
+      "type": "file",
+      "oid": "a545d70d645793bd59e0135acecf83d12f885286",
+      "size": 2553,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "43f4a625a90e113d079dacb5f8235a4c7d9f6979",
+      "size": 3577,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "b27d530ac867978ef8d9c165f2977b8057b0fc85",
+      "size": 212749,
+      "lfs": {
+        "oid": "8d7e5a8ab9a6022354e507b7c3a73020cac815c46b8cc8b92487d086f357b213",
+        "size": 212749,
+        "pointerSize": 131
+      },
+      "xetHash": "f6c52f392f2fac3e0eaff97f9d47fdca9dde1e225b91a868853e7564f748f4b8",
+      "path": "plots/distributions_linear.png"
+    },
+    {
+      "type": "file",
+      "oid": "487a7607390d5729b36b76659077173944d1123d",
+      "size": 211604,
+      "lfs": {
+        "oid": "725fe3e4df8f40dd7ade07a9e40fdf3c8d218c09bfe50c8cf4eb3c5fa2c6572d",
+        "size": 211604,
+        "pointerSize": 131
+      },
+      "xetHash": "27ba3e87ae2cee6606bff313921ffb67e95cc3d24959d60fbf1a2a4c40db5842",
+      "path": "plots/distributions_log.png"
+    },
+    {
+      "type": "file",
+      "oid": "dbedd77707d0692bd6f93f7b614d6494759d3bef",
+      "size": 199155,
+      "lfs": {
+        "oid": "fa2184b0806d96e4fa2afa537492030827a10f314499607e76b1ce1092f1f11c",
+        "size": 199155,
+        "pointerSize": 131
+      },
+      "xetHash": "2f0e8083f9efbdd500dd3301bda5d64f83c70394b4bfd2a831c2124adc173787",
+      "path": "plots/subagent_distributions_linear.png"
+    },
+    {
+      "type": "file",
+      "oid": "42a21344f4b1eb392d538aa58f19c322dae0dec0",
+      "size": 200595,
+      "lfs": {
+        "oid": "5b3ba49085e6fb465131c09168dcf96541db294a38f3ca97ed1eb9381ee60e0a",
+        "size": 200595,
+        "pointerSize": 131
+      },
+      "xetHash": "283b2828cdfd368856bc491eaca87de3822561eb65c8e9f8839a9250fc0d9bc1",
+      "path": "plots/subagent_distributions_log.png"
+    },
+    {
+      "type": "file",
+      "oid": "3f27b960b286b730b906cadd14e19a1f87800b1e",
+      "size": 237,
+      "path": "stats.txt"
+    },
+    {
+      "type": "file",
+      "oid": "39dbf23a21d1f597abab0e0c40624c918bbcfeb6",
+      "size": 1847151435,
+      "lfs": {
+        "oid": "29b6a19e751ff5230771519aab755f80a0f43a4ba9cf96b72d3a6a437ec99276",
+        "size": 1847151435,
+        "pointerSize": 135
+      },
+      "xetHash": "3d0b21d711dff6436460ee48d0236ad13d9e836413fc09aa269b332c2aa0cff8",
+      "path": "traces.jsonl"
+    }
+  ]
+}

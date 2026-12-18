@@ -1,0 +1,232 @@
+{
+  "$defs": {
+    "Constraint": {
+      "description": "A statistic on an explicitly declared finite population.",
+      "properties": {
+        "feature": {
+          "title": "Feature",
+          "type": "string"
+        },
+        "estimator": {
+          "title": "Estimator",
+          "type": "string"
+        },
+        "target": {
+          "title": "Target"
+        },
+        "unit": {
+          "default": "request",
+          "title": "Unit",
+          "type": "string"
+        },
+        "condition": {
+          "additionalProperties": true,
+          "title": "Condition",
+          "type": "object"
+        },
+        "hard": {
+          "default": true,
+          "title": "Hard",
+          "type": "boolean"
+        },
+        "absolute_tolerance": {
+          "default": 0.0,
+          "title": "Absolute Tolerance",
+          "type": "number"
+        },
+        "relative_tolerance": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Relative Tolerance"
+        },
+        "p": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "P"
+        },
+        "min_coverage": {
+          "default": 1.0,
+          "title": "Min Coverage",
+          "type": "number"
+        },
+        "min_count": {
+          "default": 1,
+          "title": "Min Count",
+          "type": "integer"
+        },
+        "options": {
+          "additionalProperties": true,
+          "title": "Options",
+          "type": "object"
+        },
+        "weight": {
+          "default": 1.0,
+          "title": "Weight",
+          "type": "number"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "allowed_provenance": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Allowed Provenance"
+        }
+      },
+      "required": [
+        "feature",
+        "estimator",
+        "target"
+      ],
+      "title": "Constraint",
+      "type": "object"
+    }
+  },
+  "description": "Finite selection policy; count_unit defaults to candidate occurrences.",
+  "properties": {
+    "count": {
+      "title": "Count",
+      "type": "integer"
+    },
+    "sampling_unit": {
+      "default": "request",
+      "title": "Sampling Unit",
+      "type": "string"
+    },
+    "count_unit": {
+      "default": "sampling_unit",
+      "title": "Count Unit",
+      "type": "string"
+    },
+    "constraints": {
+      "items": {
+        "$ref": "#/$defs/Constraint"
+      },
+      "title": "Constraints",
+      "type": "array"
+    },
+    "with_replacement": {
+      "default": false,
+      "title": "With Replacement",
+      "type": "boolean"
+    },
+    "max_copies": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Max Copies"
+    },
+    "min_unique": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Min Unique"
+    },
+    "max_duplicate_fraction": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Max Duplicate Fraction"
+    },
+    "max_weight": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Max Weight"
+    },
+    "ess_floor": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ess Floor"
+    },
+    "seed": {
+      "default": 0,
+      "title": "Seed",
+      "type": "integer"
+    },
+    "time_limit_s": {
+      "default": 30.0,
+      "title": "Time Limit S",
+      "type": "number"
+    },
+    "candidate_budget": {
+      "default": 10000,
+      "title": "Candidate Budget",
+      "type": "integer"
+    },
+    "allow_overlap": {
+      "default": false,
+      "title": "Allow Overlap",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "count"
+  ],
+  "title": "TargetSpec",
+  "type": "object"
+}

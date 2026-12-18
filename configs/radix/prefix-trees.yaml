@@ -1,0 +1,7 @@
+# Six stable groups. All layouts use the same seven passages per request.
+top_k: 7
+shared_documents: 6
+prefix_trees: [[6], [2, 3], [3, 2]]
+seed: 19
+locality: original
+max_input_tokens: 4096

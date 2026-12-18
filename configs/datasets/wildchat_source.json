@@ -1,0 +1,49 @@
+{
+  "source": "wildchat",
+  "source_url": "https://huggingface.co/datasets/allenai/WildChat-1M/resolve/f12f35c1a0a6084770f68fa40a6167d36b1984e1/data/train-00000-of-00014.parquet",
+  "source_revision": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+  "source_etag": "\"3a9d8c140e21824ec28550cd3aeb4b5ba219ffdeb354dabe0a0f12ddc5085f0d\"",
+  "source_bytes": 230174129,
+  "source_total_rows": 59855,
+  "source_row_groups": 60,
+  "selected_row_groups": [
+    0
+  ],
+  "selected_columns": [
+    "conversation_hash",
+    "conversation",
+    "model",
+    "timestamp",
+    "turn",
+    "language",
+    "redacted"
+  ],
+  "selected_rows": 1000,
+  "path": "data/raw/wildchat/f12f35c1a0a6084770f68fa40a6167d36b1984e1/row-group-00000.parquet",
+  "sha256": "8b5a41dfcd34d816ccd06f3d5843ccca3e2222184dc20213112c451f0f0a8223",
+  "license": "ODC-BY-1.0",
+  "selection": "first original row group; complete conversation rows; required column projection; no clones",
+  "http_ranges": [
+    {
+      "start": 230108593,
+      "end_inclusive": 230174128,
+      "sha256": "31acc734c21c93c3a306a812203dbb375c212d4175fad5babde39757893d7680"
+    },
+    {
+      "start": 229578273,
+      "end_inclusive": 230174120,
+      "sha256": "cd019ef61aa4c02644dc65644a18c28e1a9fd54a05b92765bcc419081edc55ce"
+    },
+    {
+      "start": 4,
+      "end_inclusive": 2937408,
+      "sha256": "265c6b90f8790ace2eca59ecfe11472d65dc83e600010ae8791af4efe9c7048c"
+    },
+    {
+      "start": 4027054,
+      "end_inclusive": 4027133,
+      "sha256": "486c15e80074e661eb309a0a7074df677742f9443bb650a40042b4ea9828c5fa"
+    }
+  ],
+  "http_bytes_read": 3598869
+}

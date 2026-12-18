@@ -1,0 +1,48 @@
+{
+  "source": "chutes",
+  "source_url": "https://harvardsys-datasets.s3.us-east-1.amazonaws.com/2026_chutes_anonymized/chutes_trace.parquet",
+  "source_etag": "\"54028e725df855b5258bbba18843dbeb-170\"",
+  "source_bytes": 91044147663,
+  "source_total_rows": 6122413756,
+  "source_row_groups": 6114,
+  "selected_row_groups": [
+    0
+  ],
+  "selected_columns": [
+    "invocation_id",
+    "function_name",
+    "chute_id",
+    "user_id",
+    "rehash_round",
+    "instance_id",
+    "started_at",
+    "completed_at",
+    "it",
+    "ot",
+    "ct",
+    "ttft"
+  ],
+  "selected_rows": 1001472,
+  "path": "data/raw/chutes/54028e725df855b5258bbba18843dbeb-170/row-group-00000.parquet",
+  "sha256": "23cb10b2c72a7f42fe67d7d71f751e141c50833eb71001f3fdd4ea97a8b7fe52",
+  "license": "CC-BY-4.0",
+  "selection": "first original row group; deterministic column projection, no cloned records",
+  "http_ranges": [
+    {
+      "start": 91044082127,
+      "end_inclusive": 91044147662,
+      "sha256": "eb37670c4fa461580655dc896e859f890869646d33914082f6c096b39cdcae67"
+    },
+    {
+      "start": 91036375862,
+      "end_inclusive": 91044147654,
+      "sha256": "3a4c7fbe48cd6b89b1c6e72b18856d10b7da02e237365947cfddb7ae8bb8e172"
+    },
+    {
+      "start": 4,
+      "end_inclusive": 15143428,
+      "sha256": "825bb07c521bdd5d72b4348da0cd742dfaa6cfc18a848485f6953e9556fe0992"
+    }
+  ],
+  "http_bytes_read": 22980754
+}

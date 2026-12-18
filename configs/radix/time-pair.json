@@ -1,0 +1,15 @@
+{
+  "anchor_tokens": 16,
+  "prefix_tokens": 2304,
+  "within_us": 250000,
+  "branch_depth_tokens": [192, 576],
+  "fanout": 3,
+  "hot_counts": [4,4,4,4,4,4,4,4,4],
+  "mean_reuse_distance": [2, 2],
+  "within_window_fraction": [0, 0.15],
+  "reverse_within_window_fraction": [0.4, 1],
+  "page_size": 16,
+  "capacity_pages": 512,
+  "candidate_budget": 2048,
+  "seed": 20261216
+}
