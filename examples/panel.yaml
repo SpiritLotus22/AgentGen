@@ -1,0 +1,17 @@
+# Session-level sampling. Preserve ISL/OSL, execution edges and known pages.
+count: 48
+seed: 20261221
+offset: 0
+page_tokens: 512
+context_limit: 524288
+on_overflow: exclude_session
+reference:
+  sessions_per_second: 2
+  seed: 21101
+  service_us: 1000000
+cases:
+  fast: {tool_scale: 0.1}
+  slow: {tool_scale: 10}
+  shorter: {think_scale: "1/2"}
+  serial: {behavior: {tool_lanes: 1}}
+  limited: {behavior: {prefix_limit_tokens: 65536}}

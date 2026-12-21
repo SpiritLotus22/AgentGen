@@ -1,0 +1,10 @@
+# First seed meeting every bound, before any simulated service.
+seed: 20261221
+count: 48
+page_tokens: 512
+context_limit: 524288
+on_overflow: exclude_session
+match:
+  budget: 256
+  max_cdf_gap: {isl: 0.05, osl: 0.05, requests_per_session: 0.10}
+  max_p99_relative_error: {isl: 0.10, osl: 0.10}

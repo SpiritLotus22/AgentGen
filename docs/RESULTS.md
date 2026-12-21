@@ -1,5 +1,7 @@
 # 导入运行结果，比较同一批请求
 
+使用 SessionPlan 并随前序完成释放后续请求时，见[闭环会话对照](SESSION_AUDIT.md)。
+
 在仓库根目录激活环境后运行 `python examples/results.py`。示例在 `outputs/` 下创建一个小型 Artifact、两份合成日志和两个结果目录。三条请求的 TTFT 差值依次为 +20、−50、−90 微秒，平均 −40 微秒。第二条只生成一个 Token，故只有两对有效 TPOT。示例不连接外部服务。
 
 ## 接入自己的 runner

@@ -176,7 +176,19 @@ def summarize(command: str, report: dict) -> dict:
         for k in ("status", "artifact", "semantic_hash", "path", "revision", "counts", "hint")
         if k in report
     }
-    if command == "retime":
+    if command == "panel":
+        if "search" in report:
+            result["search"] = report["search"]
+        result["cdf_gaps"] = report["cdf_gaps"]
+        result["selection"] = report["selection"]
+        result["cases"] = {
+            name: {
+                k: row[k]
+                for k in ("requests", "changed_tools", "changed_transitions", "repeated_pages")
+            }
+            for name, row in report["cases"].items()
+        }
+    elif command == "retime":
         for key in ("driver", "rate_unit", "reference_rate", "before", "actual", "search"):
             result[key] = report[key]
     elif command == "fidelity":

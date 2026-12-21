@@ -2,6 +2,8 @@
 
 `agentgen calibrate` 把实验目标编译成 `WorkloadSpec`，按允许的顺序尝试变形，输出一份通过复验的 Artifact。`agentgen sweep` 组合实验点，保存每次尝试的状态、漂移和来源重叠。两个入口都使用现有 Corpus、求解器和 Artifact。原有 `generate`、`family` 继续接受原格式。
 
+多轮会话的外部执行结果可按[首 Token 与会话进度](SESSION_IMPACT.md)核对局部等待、依赖释放和整条会话跨度。
+
 ## 先跑 Azure
 
 按 [README](../README.md) 建立环境和 `data/processed/quickstart-azure`。图形需要 `report` extra。每次构造选新的输出目录。以下命令从项目根目录执行。

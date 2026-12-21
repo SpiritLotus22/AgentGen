@@ -4,6 +4,8 @@ from .adapters import get_adapter, ingest, list_sources, register
 from .aiperf_results import import_aiperf_results
 from .analysis import analyze, compare, corpus_statistics
 from .artifact import Artifact
+from .behavior import Behavior, SessionPlan, compile_sessions
+from .behavior_plot import plot_behavior
 from .cache_results import import_cache_results
 from .cache_study import CacheCase, CacheStudy, study_cache
 from .calibration import Design, calibrate, compile_design
@@ -45,6 +47,7 @@ from .schema import CorpusData, ExecutionProfile, InitialStateRecipe
 from .selection_plot import plot_selection_report
 from .serving import export_serving, read_serving
 from .serving_client import run_serving
+from .session_driver import SessionDriver
 from .sweep import Sweep, plot_sweep, sweep
 from .targets import Constraint, SamplingUnit, TargetSpec
 from .token_trace import export_token_trace, read_token_trace
@@ -52,6 +55,7 @@ from .validation import validate_data
 
 __all__ = [
     "Artifact",
+    "Behavior",
     "CacheCase",
     "CacheStudy",
     "ChatFamily",
@@ -71,6 +75,8 @@ __all__ = [
     "Retime",
     "RunHeader",
     "SamplingUnit",
+    "SessionDriver",
+    "SessionPlan",
     "Sweep",
     "TargetSpec",
     "WorkloadSpec",
@@ -82,6 +88,7 @@ __all__ = [
     "compare",
     "compare_results",
     "compile_design",
+    "compile_sessions",
     "construct",
     "control_prefix",
     "corpus_statistics",
@@ -104,6 +111,7 @@ __all__ = [
     "load_canonical",
     "materialize_inputs",
     "open_canonical",
+    "plot_behavior",
     "plot_selection_report",
     "plot_statistics",
     "plot_sweep",

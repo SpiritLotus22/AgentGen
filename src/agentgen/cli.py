@@ -277,6 +277,14 @@ def parser() -> Parser:
     design.add_argument("output")
     design.add_argument("--dry-run", action="store_true")
     design.add_argument("--report")
+    panel = commands.add_parser(
+        "panel", help="compare whole-session samples and paired behavior changes"
+    )
+    panel.add_argument("path", help="source Corpus directory")
+    panel.add_argument("config")
+    panel.add_argument("--figure", help="new .png, .svg or .pdf with a JSON sidecar")
+    panel.add_argument("--report")
+    _output_options(panel)
     sweep = commands.add_parser(
         "sweep", help="scan a controlled design grid and compare validated Artifacts"
     )
@@ -641,6 +649,10 @@ def dispatch(args: argparse.Namespace) -> dict:
 
             result["figure"] = visualize_selection(result["artifact"], args.figure)
         return result
+    if command == "panel":
+        from .panel_report import panel_report
+
+        return panel_report(Corpus(args.path), _config(args.config), figure=args.figure)
     if command == "sweep":
         from .sweep import sweep
 

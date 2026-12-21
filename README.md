@@ -100,6 +100,9 @@ agentgen validate "$run/artifact"
 | 用 SQL 查 Corpus，或用 Python 读写工作负载 | [CLI 与 Python API](docs/USAGE.md) · [示例代码](examples/quickstart.py) |
 | 控制分位数、联合分布、会话和前缀，扫描多组参数 | [calibrate 与 sweep](docs/EXPERIMENTS.md) · [可运行配置](configs/workloads/) |
 | 量化生成前后的差异，检查对照实验保留了哪些特征 | [Fidelity 报告](docs/FIDELITY.md) · [排程对照配置](configs/radix/fidelity.yaml) |
+| 无放回抽取完整 Session，检查采样偏差、等待长尾和请求峰值 | [配对抽样与离线示例](docs/SESSION_PANEL.md) |
+| 在全量执行中单独统计样本，复用原始根时钟进行独立回放 | [会话位置与外部测量](docs/SESSION_PROJECTION.md) · [示例](examples/projection.py) |
+| 对同一批 Session 改变工具耗时、轮间隔、并行度和前缀复用，按完成事件释放后继 | [会话行为对照与分布图](docs/BEHAVIOR.md) |
 | 让满足约束的样本更接近来源分布 | [多目标保真采样](docs/FIDELITY.md#生成时减少多项偏差) · [Azure](configs/workloads/azure-refine.yaml) · [完整 Agent 会话](configs/workloads/agent-refine.yaml) |
 | 固定请求和顺序，控制到达率、突发程度和前缀回访时间 | [时间重采样](docs/RETIME.md) · [Azure](configs/workloads/retime-azure.yaml) · [SQuAD](configs/workloads/retime-prefix.yaml) |
 | 构造输入 Token、比较访问顺序和页容量 | [Token 与 Radix 实验](docs/TOKEN_TRACE.md) |
