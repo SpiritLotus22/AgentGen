@@ -4,6 +4,11 @@ AgentGen 用公开 Trace、真实文本和显式合成的数据构造 LLM Servin
 
 Python 包、导入名和命令名均为 `agentgen`，支持 Python 3.11–3.13。
 
+| 报告 | 在线阅读 | 下载 |
+|---|---|---|
+| AgentGen 功能交付报告 | [功能、采样效果与验收示例](docs/reports/agentgen.md) | [PDF](docs/reports/agentgen.pdf) |
+| 分离式推理中 Worker 晚绑定的收益边界 | [Prefill 耗时假设如何影响仿真结果](docs/reports/worker-binding.md) | [PDF](docs/reports/worker-binding.pdf) |
+
 ## 跑通第一个例子
 
 在仓库根目录执行以下命令。安装完成后，[离线示例](examples/quickstart.py) 无需下载数据或模型，也不需要 GPU。
